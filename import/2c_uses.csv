@@ -1,0 +1,2829 @@
+recipeId,ingredientName,quantity,unit,raw
+recipe_00_001,vegetable oil,0.333333,cup,⅓ cup (80 ml) vegetable oil
+recipe_00_001,unsweetened chocolate,2,oz,2 ounces (55 g) unsweetened chocolate
+recipe_00_001,granulated sugar,1,cup,1 cup granulated sugar (or ½ cup)
+recipe_00_001,egg,1,,1 egg
+recipe_00_001,wheat flour,1.25,cup,1¼ cups (300 g) whole wheat flour
+recipe_00_001,salt,0.5,tsp,½ teaspoon salt
+recipe_00_001,baking soda,0.5,tsp,½ teaspoon baking soda
+recipe_00_001,vanilla extract,0.5,tsp,½ teaspoon vanilla extract
+recipe_00_001,water,0.75,cup,¾ cup (180 ml) water
+recipe_00_001,semi-sweet chocolate piece,0.75,cup,¾ cup (180 g) semi-sweet chocolate pieces (such as chocolate chips)
+recipe_00_001,nut,0.5,cup,½ cup (120 g) chopped nuts
+recipe_00_001,cream cheese or sour cream,4,oz,4 ounces (115 g) cream cheese or sour cream (optional)
+recipe_00_002,butter,1,cup,1 cup (240 g / 8.5 oz) butter
+recipe_00_002,milk,1,cup,1 cup (240 ml / 8.1 oz) milk
+recipe_00_002,vanilla extract,1,tsp,1 teaspoon vanilla extract
+recipe_00_002,white granulated sugar,2,cup,2 cups (450 g / 16 oz) white granulated sugar
+recipe_00_002,all-purpose flour,3,cup,3 cups (400 g / 14 oz) all-purpose flour
+recipe_00_002,baking powder,3,tsp,3 teaspoons baking powder
+recipe_00_002,pinches of salt,3,,3 pinches of salt
+recipe_00_002,egg,4,,4 eggs
+recipe_00_051,potato,1,,"1 potato, chopped"
+recipe_00_051,parsnip,0.5,,"½ parsnip, chopped | ½ parsnip, diced"
+recipe_00_051,turnip or rutabaga,0.5,,"½ small turnip or rutabaga, chopped"
+recipe_00_051,soy margarine,1,tbsp,1 tablespoon soy margarine
+recipe_00_051,olive oil,1,tbsp,1 tablespoon olive oil
+recipe_00_051,garlic,2,clove,"2 cloves garlic, crushed"
+recipe_00_051,carrot,1,,"1 carrot, finely diced"
+recipe_00_051,leek,1,,"1 leek, cut into fine rings"
+recipe_00_051,mushroom,5,,"5 mushrooms, sliced"
+recipe_00_051,dried tvp,0.25,cup,¼–½ cup dried TVP (textured vegetable protein)
+recipe_00_051,marmite or vegemite,0.5,tbsp,½ tablespoon Marmite or Vegemite
+recipe_00_051,boiling water,200,ml,200 ml (¾ cup) boiling water
+recipe_00_051,heaped tablespoon flour,2,,2 heaped tablespoon flour
+recipe_00_051,heaped tablespoon wholegrain mustard,2,,"2 heaped tablespoon wholegrain mustard (try a green peppercorn mustard, if available)"
+recipe_00_051,rich,200,ml,"200 ml (¾ cup) rich, dark ale (try a nice Porter)"
+recipe_00_051,black pepper,,,Black pepper to taste
+recipe_00_052,butter,0.5,cup,½ cup (120 ml) butter
+recipe_00_052,white granulated sugar,1,cup,1 cup (240 ml) white granulated sugar
+recipe_00_052,egg,1,,1 egg
+recipe_00_052,egg yolk,2,,2 egg yolks
+recipe_00_052,vanilla,1,tsp,1 tsp vanilla
+recipe_00_052,lemon rind,2,tsp,"2 tsp lemon rind, grated"
+recipe_00_052,cornstarch,1.5,cup,1½ cup (360 ml) cornstarch
+recipe_00_052,flour,0.5,cup,½ cup (120 ml) flour
+recipe_00_052,baking powder,1,tsp,1 tsp baking powder
+recipe_00_052,salt,0.25,tsp,¼ tsp salt
+recipe_00_052,dulce de leche,,,Dulce de leche
+recipe_00_054,semolina,2.5,cup,2½ cups semolina
+recipe_00_054,plain flour,0.5,cup,½ cup plain flour
+recipe_00_054,instant yeast,15,g,15 g instant yeast
+recipe_00_054,white granulated sugar,15,g,15 g white granulated sugar
+recipe_00_054,table salt,7,g,7 g table salt
+recipe_00_054,egg,1,,1 egg
+recipe_00_054,water,4,cup,4 cups warm water
+recipe_00_054,baking powder,0.5,tsp,½ tsp baking powder
+recipe_00_061,wheat flour,,,Wheat flour
+recipe_00_061,instant yeast,,,Instant yeast
+recipe_00_061,salt,,,Salt
+recipe_00_061,baking powder,,,Baking powder
+recipe_00_061,water,,,Water
+recipe_00_061,vegetable oil,,,Vegetable oil
+recipe_00_062,butter,16,tbsp,"16 Tbsp (8 oz / 227 g) unsalted butter, room temperature"
+recipe_00_062,white granulated sugar,1.5,cup,1½ cups (300 g) white granulated sugar
+recipe_00_062,ea standard egg,6,,"6 ea. (300 g) standard eggs, room temperature"
+recipe_00_062,vanilla extract,1,tsp,1 tsp vanilla extract
+recipe_00_062,almond flour or finely-ground almond,2,cup,2 cups (300 g) almond flour or finely-ground almonds
+recipe_00_062,all-purpose flour,0.75,cup,¾ cup (105 g) all-purpose flour
+recipe_00_062,powdered sugar,,,"Powdered sugar, for decoration"
+recipe_00_064,blanched almond,0.5,lb,½ pound blanched almonds
+recipe_00_064,white granulated sugar,0.75,lb,¾ pound white granulated sugar
+recipe_00_064,spoonfuls rosewater,2,,2–3 spoonfuls rosewater
+recipe_00_064,grain musk,1,,1 grain musk (substitute edible musk essence)
+recipe_00_064,grain ambergri,1,,1 grain ambergris (no modern substitute)
+recipe_00_064,fine lemon zest,,,Fine lemon zest
+recipe_00_090,plain flour,2,cup,2 cups plain (non-self raising) flour
+recipe_00_090,white or brown sugar,1,cup,1 cup white or brown sugar
+recipe_00_090,rolled or instant oats,2,cup,2 cups rolled or instant oats
+recipe_00_090,desiccated coconut flake,1,cup,1 cup desiccated coconut flakes
+recipe_00_090,golden syrup,4,tbsp,"4 tablespoons golden syrup, corn syrup, or honey"
+recipe_00_090,butter or margarine,225,g,225 grams butter or margarine
+recipe_00_090,baking soda,1,tsp,1 teaspoon baking soda
+recipe_00_090,water,2,tbsp,2 tablespoons of water
+recipe_00_091,plain flour,1,cup,"1 cup plain flour, sifted"
+recipe_00_091,rolled oats,1,cup,1 cup rolled oats
+recipe_00_091,desiccated coconut,1,cup,1 cup desiccated coconut
+recipe_00_091,brown sugar,1,cup,1 cup brown sugar
+recipe_00_091,butter,0.5,cup,½ cup butter
+recipe_00_091,golden syrup,2,tbsp,2 tbsp golden syrup
+recipe_00_091,bicarbonate of soda,1,tsp,1 tsp bicarbonate of soda
+recipe_00_091,boiling water,2,tbsp,2 tbsp boiling water
+recipe_00_092,uncooked white rice,1.5,cup,1½ cups uncooked white rice
+recipe_00_092,grated coconut,1.5,cup,1½ cups fresh grated coconut
+recipe_00_092,sugar,1,tbsp,1 tablespoon sugar
+recipe_00_092,salt,1,tsp,"1 teaspoon salt, or to taste"
+recipe_00_092,white rice,2,tbsp,"2 tablespoons white rice, cooked"
+recipe_00_092,water,,,"water for soaking rice, and 2 to 2½ cups for grinding"
+recipe_00_092,yeast or kefir,0.5,tsp,"½ teaspoon yeast or kefir, to start the ferment (optional)"
+recipe_00_093,butter,5,oz,5 ounces (145 g) butter
+recipe_00_093,egg,2,,2 eggs
+recipe_00_093,caster sugar,8,oz,8 ounces (230 g) caster sugar
+recipe_00_093,almond essence,1,tsp,1 teaspoon almond essence
+recipe_00_093,self-raising flour,8,oz,8 ounces (230 g) self-raising flour
+recipe_00_093,teaspoons baking powder,1.5,,1½ level teaspoons baking powder
+recipe_00_093,approx pounds peeled cooking apple,,,approx. ¾ pounds (330 g) peeled cooking apples (e.g. Bramleys)
+recipe_00_093,icing sugar to dredge,,,icing sugar to dredge
+recipe_00_097,white granulated sugar,2,cup,2 cups (450 g / 16 oz) white granulated sugar
+recipe_00_097,zest of 1 lemon,,,Zest of 1 lemon
+recipe_00_097,egg,4,,4 eggs
+recipe_00_097,vegetable oil,1,cup,1 cup (250 ml / 8.5 fl oz) vegetable oil
+recipe_00_097,vanilla,1,tsp,1 tsp vanilla
+recipe_00_097,flour,2,cup,2 cups (275 g / 9.7 oz) flour
+recipe_00_097,allspice,0.5,tsp,½ tsp allspice
+recipe_00_097,nutmeg,0.5,tsp,½ tsp nutmeg
+recipe_00_097,baking powder,2,tsp,2 tsp baking powder
+recipe_00_097,baking soda,2,tsp,2 tsp baking soda
+recipe_00_097,salt,1,tsp,1 tsp salt
+recipe_00_097,cinnamon,1,tsp,1 tsp cinnamon
+recipe_00_097,tart apple,3,,"3 large tart apples, grated"
+recipe_00_097,raisin,0.5,cup,½ cup (40 g / 1.4 oz) raisins
+recipe_00_098,butter,0.5,cup,½ cup (118 ml / 108 g) butter
+recipe_00_098,white granulated sugar,1,cup,1 cup (237 ml / 225 g) white granulated sugar
+recipe_00_098,egg,2,,2 eggs
+recipe_00_098,white all-purpose flour,1,cup,1 cup (110 g) white all-purpose flour
+recipe_00_098,baking soda,1,tsp,1 teaspoon baking soda
+recipe_00_098,ground cinnamon,1,tsp,1 teaspoon ground cinnamon
+recipe_00_098,ground nutmeg,0.5,tsp,½ teaspoon ground nutmeg
+recipe_00_098,add 2 cups chopped apple,,,Add 2 cups (½ lb / 227 g) chopped apples
+recipe_00_098,whipped cream,,,Whipped cream
+recipe_00_122,butter,0.5,cup,"½ cup (1 stick/125 g/4.4. oz) butter, plus extra for greasing"
+recipe_00_122,white sugar,1,cup,1 cup (225 g/7.9 oz) white sugar
+recipe_00_122,raisin,1.5,cup,1½ cups (125 g/4.4 oz) raisins
+recipe_00_122,all-purpose flour,1.75,cup,1¾ cups (250 g/8.8 oz) all-purpose flour
+recipe_00_122,ground clove,0.5,tsp,½ teaspoon ground cloves
+recipe_00_122,ground allspice,0.5,tsp,½ teaspoon ground allspice
+recipe_00_122,ground cinnamon,0.5,tsp,½ teaspoon ground cinnamon
+recipe_00_122,ground almond,0.5,cup,½ cup (125 g/4.4 oz) ground almonds
+recipe_00_122,baking soda,1,tsp,1 teaspoon baking soda
+recipe_00_122,water,1,tbsp,1 tablespoon hot water
+recipe_00_122,unsweetened applesauce,1,cup,1 cup (275 g/9.7 oz) unsweetened applesauce
+recipe_00_156,white sugar,2,cup,2 cups (470 ml) white sugar
+recipe_00_156,flour,1.75,cup,1 ¾ cup (415 ml) flour
+recipe_00_156,baking cocoa powder,1.75,cup,1 ¾ cups (415 ml) baking cocoa powder
+recipe_00_156,baking soda,1.5,tsp,1 ½ teaspoon (7 ml) baking soda
+recipe_00_156,baking powder,1.5,tsp,1 ½ teaspoon (7 ml) baking powder
+recipe_00_156,salt,1,tsp,1 teaspoon salt (5ml)
+recipe_00_156,egg,2,,2 eggs
+recipe_00_156,milk,1,cup,1 cup (235 ml) milk
+recipe_00_156,vegetable oil,0.5,cup,½ cup (120 ml) vegetable oil
+recipe_00_156,vanilla extract,2,tsp,2 teaspoons (10 ml) vanilla extract
+recipe_00_156,boiling water,1,cup,1 cup (235 ml) boiling water | ⅛ cup (30 ml) boiling water
+recipe_00_156,cocoa,0.125,cup,⅛ cup (30 ml) cocoa
+recipe_00_156,dark chocolate,7,oz,7 oz (200 g) dark chocolate
+recipe_00_156,powdered sugar,0.0625,cup,1/16 cup (15 ml) powdered sugar
+recipe_00_156,whipping cream,0.666667,cup,⅔ cup (156 ml) whipping cream
+recipe_00_160,flour,250,g,250 g (1 cup) flour
+recipe_00_160,medium-soft butter,100,g,100 g (0.4 cups) medium-soft butter (leave it out for a half-hour before making the crust)
+recipe_00_160,egg,1,,1 egg
+recipe_00_160,water,,,Lukewarm water
+recipe_00_160,salt,1,pinch,1 pinch of salt
+recipe_00_160,aubergine,1,,1–2 aubergines (eggplants)
+recipe_00_160,onion,1,,1–2 onions
+recipe_00_160,tomato,4,,4 tomatoes
+recipe_00_160,mushroom,150,g,150 g (0.6 cups) of mushrooms
+recipe_00_160,grated cheese,,,Grated cheese
+recipe_00_160,milk,,,Milk
+recipe_00_160,egg yolk,1,,1 egg yolk
+recipe_00_160,cream,,,Fresh cream
+recipe_00_181,shortcrust pastry,225,g,225 g (8 oz) shortcrust pastry
+recipe_00_181,streaky bacon,225,g,"225 g (8 oz) streaky bacon, rinds removed and chopped"
+recipe_00_181,standard egg,3,,3 standard eggs
+recipe_00_181,salt,,,Salt
+recipe_00_181,black pepper,,,Black pepper
+recipe_00_181,mixed herb,1,pinch,1 pinch mixed herbs (optional)
+recipe_00_181,milk or beaten egg to glaze,,,Milk or beaten egg to glaze
+recipe_01_019,banana,3,,"3 bananas, mashed until smooth | 1 banana, peeled and sliced"
+recipe_01_019,brown sugar,1,cup,1 cup of brown sugar
+recipe_01_019,olive oil,0.5,cup,½ cup olive oil
+recipe_01_019,rice milk or coconut milk,1,cup,1 cup of rice milk or coconut milk
+recipe_01_019,white flour,2,cup,2–2½ cups of white flour
+recipe_01_019,rice flour,0.5,cup,½ cup rice flour
+recipe_01_019,baking powder,10,g,10 g baking powder
+recipe_01_019,500 g of coconut cream,,,~500 g of coconut cream
+recipe_01_019,rose jam,250,g,250 g rose jam
+recipe_01_019,pear,1,,"1–2 pears, peeled and sliced"
+recipe_01_019,dark chocolate,100,g,100 g dark chocolate
+recipe_01_019,coconut shaving,0.5,cup,½ cup coconut shavings
+recipe_01_023,all-purpose flour,490,g,490 g all-purpose flour
+recipe_01_023,tsp baking powder,5.5,,5½+⅛ tsp baking powder
+recipe_01_023,salt,1,pinch,1 pinch salt
+recipe_01_023,butter,8,oz,"8 oz butter, softened"
+recipe_01_023,turbinado sugar,320,g,320 g turbinado sugar | Turbinado sugar for sprinkling
+recipe_01_023,ea egg,4,,4 ea. (200 g) eggs
+recipe_01_023,mashed banana,950,g,950 g mashed banana
+recipe_01_023,walnut,2.5,cup,"2 ½ cups walnuts, coarsely chopped"
+recipe_01_033,banana cream-flavored pudding mix,1,package,1 package (3.4 oz) banana cream-flavored pudding mix
+recipe_01_033,milk,1,cup,1 cup milk
+recipe_01_033,coffee liqueur,5,tbsp,"5 tablespoons coffee liqueur (optional), divided"
+recipe_01_033,container frozen whipped topping,1,,1 container (8 oz) frozen whipped topping
+recipe_01_033,banana,2,,"2 bananas, sliced"
+recipe_01_036,egg,2,,2 eggs
+recipe_01_036,honey,1,tbsp,"1 tbsp honey, molasses, or sugar"
+recipe_01_036,milk,1,cup,1 cup milk (or soy milk)
+recipe_01_036,vegetable oil,0.25,cup,¼ cup vegetable oil
+recipe_01_036,banana,2,,"2–3 bananas, mashed"
+recipe_01_036,white flour,0.666667,cup,⅔ cups (160 ml) white flour
+recipe_01_036,wheat flour,1.33333,cup,1⅓ cups (320 g) whole wheat flour
+recipe_01_036,salt,0.5,tsp,½ tsp salt
+recipe_01_036,baking powder,2,tsp,2 tsp baking powder
+recipe_01_036,nut,0.5,cup,½ cups (120 ml) chopped nuts (such as walnuts)
+recipe_01_036,sugar,,,"Sugar to taste, if necessary"
+recipe_01_038,all-purpose flour,2,cup,"2 cups all-purpose flour, sifted"
+recipe_01_038,baking powder,3,tsp,3 tsp baking powder
+recipe_01_038,salt,0.5,tsp,½ tsp salt
+recipe_01_038,butter,0.5,cup,"½ cup (1 stick) butter, room temperature"
+recipe_01_038,white sugar,1,cup,1 cup white sugar
+recipe_01_038,egg,2,,"2 eggs, room temperature and beaten"
+recipe_01_038,banana,2,,2 bananas (a little over-ripe is best)
+recipe_01_038,lemon juice,1,tsp,1 tsp lemon juice
+recipe_01_038,pecan,1,cup,1 cup chopped pecans
+recipe_01_115,cubed cooking roast beef,2,cup,"2 cups (400 g) cubed cooking roast beef, in ¼-inch (65 mm) pieces"
+recipe_01_115,cubed cooked potato,1.5,cup,1½ cup (350 mL) cubed cooked potatoes
+recipe_01_115,beef broth,1,cup,1 cup (240 mL) beef broth
+recipe_01_115,diced cooked onion,0.5,cup,½ cup (120 mL) diced cooked onion
+recipe_01_115,parsley,1,tbsp,1 tablespoon (15 mL) parsley
+recipe_01_115,thyme,0.25,tsp,¼ teaspoon (1 mL) thyme
+recipe_01_115,salt,0.5,tsp,½ teaspoon (3 mL) salt
+recipe_01_115,pepper,0.125,tsp,⅛–¼ teaspoon (1–3 mL) pepper
+recipe_01_115,pastry,,,Pastry for double crust pie (9-inch or 22 cm)
+recipe_01_115,half and half cream,,,Half and half cream
+recipe_01_124,high-protein flour,600,g,600 g high-protein flour
+recipe_01_124,low-protein flour,200,g,200 g low-protein flour
+recipe_01_124,instant yeast,15,g,15 g instant yeast
+recipe_01_124,sugar,3,tbsp,3 tbsp sugar | 1 tbsp sugar
+recipe_01_124,water,75,ml,75 ml cold water | 100 ml water
+recipe_01_124,salt,0.75,tsp,¾ tsp salt | 1 tbsp salt
+recipe_01_124,vegetable oil,2,tbsp,2 tbsp vegetable oil
+recipe_01_124,onion,0.5,,"½ big onion, chopped"
+recipe_01_124,red capsicum,0.5,,"½ red capsicum, cut into 10 pieces"
+recipe_01_124,tenderloin beef,600,g,"600 g tenderloin beef, cut into 2 x 1 x 1 cm pieces"
+recipe_01_124,mirin,2,tbsp,2 tbsp mirin
+recipe_01_124,light soy sauce,2,tbsp,2 tbsp light soy sauce
+recipe_01_124,oyster sauce,2,tbsp,2 tbsp oyster sauce
+recipe_01_124,cornstarch,2,tbsp,"2 tbsp cornstarch, dissolved with 20 ml water"
+recipe_01_124,tomato sauce,5,tbsp,5 tbsp tomato sauce
+recipe_01_152,dried yeast,1,tsp,1 tsp dried yeast
+recipe_01_152,water,3,cup,3 cups lukewarm water
+recipe_01_152,milk,0.25,cup,¼ cups warm milk
+recipe_01_152,salt,1,tbsp,1 tbsp salt
+recipe_01_152,granulated sugar,1,tbsp,1 tbsp granulated sugar
+recipe_01_152,vegetable oil,2,tbsp,2 tbsp vegetable oil
+recipe_01_152,egg,2,,2 eggs
+recipe_01_152,white all-purpose flour,6,cup,6 cups white all-purpose flour
+recipe_01_152,semolina flour,2,cup,2 cups semolina flour
+recipe_01_152,margarine,0.5,cup,½ cup warm margarine (or melted butter)
+recipe_01_152,black cumin,2,tbsp,2 tbsp black cumin (Nigella sativa)
+recipe_01_152,sesame seed,,,Sesame seeds (optional)
+recipe_01_152,crushed almond,,,Crushed almonds
+recipe_01_152,crushed pistachio,,,Crushed pistachios
+recipe_01_159,all-purpose flour,1,cup,"1 cup (140 g / 4.9 oz) all-purpose flour, plus extra for dusting"
+recipe_01_159,salt,0.5,tsp,½ teaspoon salt
+recipe_01_159,baking powder,2,tsp,2 teaspoons baking powder
+recipe_01_159,butter,1,tbsp,1 tablespoon cold butter
+recipe_01_159,milk,0.5,cup,½ cup (125 ml / 4.2 oz) milk
+recipe_01_160,all-purpose flour,1.25,cup,1¼ cups (175 g/6.2 oz) all-purpose flour
+recipe_01_160,caster sugar,0.25,cup,¼ cup (55 g/1.9 oz) caster sugar
+recipe_01_160,butter,2,tbsp,"2 tablespoons butter, softened"
+recipe_01_160,egg yolk,1,,1 egg yolk
+recipe_01_160,milk,2,tbsp,2 tablespoons milk
+recipe_01_164,pure lard,1,lb,1 pound (500 g) pure lard
+recipe_01_164,white granulated sugar,1.5,cup,1½ cups (150 g) white granulated sugar
+recipe_01_164,anise seed,2,tsp,2 tsp (20 g) anise seed (crushed)
+recipe_01_164,egg,2,,"2 eggs, beaten"
+recipe_01_164,flour,3.33333,cup,3 ⅓ cups (400 g) flour
+recipe_01_164,baking powder,3,tsp,3 tsp (30 g) baking powder
+recipe_01_164,salt,1,tsp,1 tsp (10 g) salt
+recipe_01_164,cinnamon sugar,,,Cinnamon sugar for topping
+recipe_01_171,butter,4,oz,4 oz (100 g) butter
+recipe_01_171,brown sugar,8,oz,8 oz (225 g) brown sugar
+recipe_01_171,plain chocolate,4,oz,4 oz (100 g) plain chocolate
+recipe_01_171,self-raising flour,7,oz,7 oz (200 g) self-raising flour
+recipe_01_171,ground cinnamon,0.25,tsp,¼ teaspoon ground cinnamon
+recipe_01_171,sour cream,0.25,pint,¼ pint sour cream
+recipe_01_171,strong cold black coffee,3,tbsp,3 tablespoons strong cold black coffee
+recipe_01_171,egg,2,,2 eggs
+recipe_01_171,salt,1,pinch,1 pinch of salt | 1 pinch of salt
+recipe_01_171,cream flour,4,oz,4 oz (100 g) cream flour
+recipe_01_171,icing sugar,2,oz,2 oz (50 g) icing sugar
+recipe_01_171,irish butter,2,oz,2 oz (50 g) Irish butter
+recipe_01_171,egg yolk,1,,1 egg yolk
+recipe_01_171,few drops of vanilla essence,,,a few drops of vanilla essence
+recipe_01_171,cream,1,pint,1 pint cream
+recipe_01_171,tin black cherry,1,,1 tin (1 lb) black cherries
+recipe_01_171,black cherry jam,4,tbsp,4 tablespoons black cherry jam
+recipe_01_171,brandy or cherry juice,,,brandy or cherry juice
+recipe_01_171,grated chocolate,4,oz,4 oz (100 g) grated chocolate
+recipe_01_183,flour,1.75,cup,1¾ cups (250 g) flour
+recipe_01_183,white granulated sugar,0.333333,cup,⅓ cup (65 g) white granulated sugar
+recipe_01_183,baking powder,2,tsp,2 teaspoons baking powder
+recipe_01_183,salt,0.25,tsp,¼ teaspoon salt
+recipe_01_183,egg,1,,"1 egg, beaten"
+recipe_01_183,milk,0.75,cup,¾ cup (180 ml) milk
+recipe_01_183,cooking oil,0.25,cup,¼ cup (60 ml) cooking oil
+recipe_01_183,blueberry,0.75,cup,"¾ cup (180 ml) blueberries, fresh or frozen"
+recipe_02_022,natural wheat bran,1,cup,1 cup (240 ml) natural wheat bran
+recipe_02_022,cultured buttermilk,0.75,cup,¾ cup (180 ml) cultured buttermilk
+recipe_02_022,egg,1,,1 egg
+recipe_02_022,margarine,2,tbsp,2 tablespoons margarine
+recipe_02_022,all-purpose flour,1,cup,1 cup (240 ml) all-purpose flour
+recipe_02_022,baking powder,1,tsp,1 teaspoon baking powder
+recipe_02_022,baking soda,0.5,tsp,½ teaspoon baking soda
+recipe_02_022,salt,0.5,tsp,½ teaspoon salt
+recipe_02_022,brown sugar,0.5,cup,½ cup (120 ml) brown sugar
+recipe_02_047,butter,1,stick,1 stick (125 g/4.4 oz) butter
+recipe_02_047,superfine sugar,0.5,cup,½ cup (110 g/3.9 oz) superfine sugar
+recipe_02_047,egg,1,,1 egg
+recipe_02_047,vanilla extract,1,tsp,1 teaspoon vanilla extract
+recipe_02_047,self-rising flour,2.5,cup,2½ cups (350 g/12 oz) self-rising flour
+recipe_02_055,packed light brown sugar,1,cup,1 cup packed light brown sugar
+recipe_02_055,butter or margarine,0.5,cup,"½ cup (1 stick) butter or margarine, softened"
+recipe_02_055,egg,2,,2 eggs
+recipe_02_055,unsweetened chocolate,2,oz,"2 ounces (2 squares) unsweetened chocolate, melted"
+recipe_02_055,all-purpose flour,0.5,cup,½ cup all-purpose flour
+recipe_02_055,coarsely-chopped walnut,1,cup,1 cup coarsely-chopped walnuts
+recipe_02_058,all-purpose flour,375,g,375 g all-purpose flour
+recipe_02_058,cream of tartar,3,g,3 g cream of tartar
+recipe_02_058,baking soda,2,g,2 g baking soda
+recipe_02_058,ground nutmeg,0.8,g,0.8 g ground nutmeg
+recipe_02_058,shortening,205,g,"205 g shortening, melted and cooled slightly"
+recipe_02_058,packed brown sugar,440,g,440 g packed brown sugar
+recipe_02_058,egg,2,,2 eggs
+recipe_02_058,vanilla extract,5,ml,5 ml vanilla extract
+recipe_02_082,egg,1,,1 egg
+recipe_02_082,butter,2,stick,"2 sticks butter, melted"
+recipe_02_082,sugar,1,cup,1 cup sugar
+recipe_02_082,ground coriander,1,pinch,1 pinch ground coriander
+recipe_02_082,flour,1,cup,1 cup flour
+recipe_02_126,ricotta cheese,1,cup,1 cup (240 ml) ricotta cheese
+recipe_02_126,shredded mozzarella cheese,1,cup,1 cup (240 ml) shredded mozzarella cheese
+recipe_02_126,any topping,4,oz,"4 ounces (115 g) any topping (such as ham, bacon, salami, pepperoni, and/or sausage) (optional)"
+recipe_02_126,oregano,2,tsp,2 teaspoons (10 ml) oregano
+recipe_02_126,store-bought pizza dough,1,package,1 package store-bought pizza dough
+recipe_02_149,egg,3,,3 eggs
+recipe_02_149,white granulated sugar,400,g,400 g (14 oz) white granulated sugar
+recipe_02_149,vegetable oil,355,ml,355 ml (12 fl oz) vegetable oil
+recipe_02_149,vanilla extract,2,tsp,2 teaspoons vanilla extract
+recipe_02_149,all-purpose flour,375,g,375 g (13.2 oz) all-purpose flour
+recipe_02_149,salt,1,tsp,1 teaspoon salt | 1 pinch salt
+recipe_02_149,baking soda,1,tsp,1 teaspoon baking soda
+recipe_02_149,butter or margarine,115,g,115 g (4.1 oz) butter or margarine
+recipe_02_149,milk,60,ml,60 ml (2.0 US fl oz) milk
+recipe_02_149,packed brown sugar,220,g,220 g (7.8 oz) packed brown sugar
+recipe_02_159,flour,150,g,150 g flour
+recipe_02_159,cinnamon,1,tsp,1 teaspoon cinnamon
+recipe_02_159,baking powder,1,tsp,1 teaspoon baking powder
+recipe_02_159,egg,1,,"1 egg | 1 egg, beaten"
+recipe_02_159,granulated sugar,100,g,100 g granulated sugar
+recipe_02_159,lemon,1,,"1 lemon, zested"
+recipe_02_159,raw almond,125,g,125 g whole raw almonds
+recipe_02_162,icing sugar,100,g,100 g icing sugar
+recipe_02_162,cream cheese or creamy cottage cheese,50,g,50 g cream cheese or creamy cottage cheese
+recipe_02_162,margarine or butter,25,g,25 g margarine or butter | 150 g margarine or butter
+recipe_02_162,vanilla essence,2.5,ml,2.5 ml vanilla essence
+recipe_02_162,flour,225,g,225 g flour
+recipe_02_162,grated carrot,225,g,225 g grated carrot
+recipe_02_162,brown sugar,250,g,250 g brown sugar
+recipe_02_162,cinnamon,2,tsp,2 teaspoons cinnamon
+recipe_02_162,lemon juice,1,tbsp,1 tablespoon lemon juice
+recipe_02_162,baking powder,1.5,tsp,1.5 teaspoons baking powder
+recipe_02_162,egg,1,,1 egg
+recipe_02_162,raisin,,,Raisins (optional)
+recipe_02_162,nut,,,Nuts (optional)
+recipe_02_163,vegetable oil,450,ml,450 ml (14 fl oz) vegetable oil
+recipe_02_163,plain flour,400,g,400 g (14 oz) plain flour
+recipe_02_163,bicarbonate soda,2,tsp,2 tsp bicarbonate soda
+recipe_02_163,granulated sugar,570,g,570 g (1 lb 4 oz) granulated sugar | 150 g (5 oz) granulated sugar
+recipe_02_163,egg,290,g,290 g (10 oz) eggs
+recipe_02_163,salt,1,pinch,1 pinch of salt
+recipe_02_163,ground cinnamon,12,g,12 g (½ oz) ground cinnamon
+recipe_02_163,carrot,530,g,"530 g (1 lb 3 oz) carrots, peeled and grated"
+recipe_02_163,walnut,150,g,"150 g (5 oz) walnuts, chopped"
+recipe_02_163,cream cheese,200,g,200 g (7 oz) cream cheese
+recipe_02_163,butter,100,g,100 g (3½ oz) butter
+recipe_03_017,milk,0.666667,cup,⅔ cup (160 ml) milk
+recipe_03_017,neutral oil,0.333333,cup,⅓ cup (80 ml) neutral oil (e.g. vegetable oil)
+recipe_03_017,fine cassava flour or tapioca flour,2,cup,2 cups (450 g) fine cassava flour or tapioca flour
+recipe_03_017,grated hard cheese,6,oz,6 ounces (170 g) grated hard cheese (a mix of cheddar and parmesan is good)
+recipe_03_017,egg,2,,2 eggs
+recipe_03_017,salt,,,Salt to taste
+recipe_03_017,pepper,,,Pepper to taste
+recipe_03_026,cooking spray,,,Cooking spray
+recipe_03_026,corn meal,,,Corn meal
+recipe_03_026,refrigerated pizza crust,1,can,1 can refrigerated pizza crust
+recipe_03_026,ea 1-inch pieces of string cheese,7,,7 ea. 1-inch (2.5 cm) pieces of string cheese
+recipe_03_026,pizza sauce,0.5,cup,½ cup pizza sauce
+recipe_03_026,pepperoni,24,slice,24 slices pepperoni
+recipe_03_026,cooked italian sausage,1,cup,"1 cup cooked Italian sausage, crumbled"
+recipe_03_026,italian blend shredded cheese,2,cup,2 cups Italian blend shredded cheese
+recipe_03_041,butter,180,g,"180 g (¾ cup) butter, softened"
+recipe_03_041,brown sugar,500,g,500 g (2 cups) brown sugar
+recipe_03_041,egg,1,,1 egg
+recipe_03_041,molasses,60,ml,60 ml (¼ cup) molasses
+recipe_03_041,baking soda,10,g,10 g (2 tsp) baking soda
+recipe_03_041,flour,600,g,600 g (2½ cups) flour
+recipe_03_041,ground cinnamon,2.5,g,2.5 g (½ tsp) ground cinnamon
+recipe_03_041,ground ginger,5,g,5 g (1 tsp) ground ginger
+recipe_03_041,ground clove,5,g,5 g (1 tsp) ground cloves
+recipe_03_041,salt,2.5,g,2.5 g (½ tsp) salt
+recipe_03_041,sugar,,,Extra sugar for coating
+recipe_03_045,boneless,2,,"2 boneless, skinless chicken breasts"
+recipe_03_045,pizza dough,,,Pizza dough (e.g. Basic Pizza Crust or a pre-packaged dough for convenience)
+recipe_03_045,jar of alfredo sauce,1,,1 large jar of Alfredo sauce
+recipe_03_045,package of shredded cheese,1,,"1 large package of shredded cheese (e.g. cheddar, mozzarella)"
+recipe_03_045,pepperoni,1,package,1 package of pepperoni
+recipe_03_049,vegetable oil,2,tbsp,2 tablespoons vegetable oil
+recipe_03_049,diced oso sweet onion,1,cup,1 cup diced Oso sweet onions
+recipe_03_049,diced red bell pepper,1,,1 diced red bell pepper
+recipe_03_049,crushed red pepper,1,tsp,1 teaspoon (hot) crushed red pepper (optional)
+recipe_03_049,frozen corn kernel,1.5,cup,1½ cup frozen corn kernels
+recipe_03_049,oregano,2,tsp,2 teaspoons oregano
+recipe_03_049,diced cooked chicken,3,cup,3 cups (1 pound) diced cooked chicken
+recipe_03_049,shredded monterey jack cheese,6,oz,6 ounces shredded Monterey Jack cheese
+recipe_03_049,frozen crescent roll,2,package,2 packages (28 ounces) frozen crescent rolls
+recipe_03_049,egg,1,,"1 egg, lightly beaten with 1 tablespoon water"
+recipe_03_080,pie crust,1,package,1 package pie crusts
+recipe_03_080,margarine or butter,0.333333,cup,⅓ cup margarine or butter
+recipe_03_080,onion,0.333333,cup,⅓ cup chopped onion
+recipe_03_080,all-purpose flour,0.333333,cup,⅓ cup all-purpose flour
+recipe_03_080,salt,0.5,tsp,½ teaspoon salt
+recipe_03_080,pepper,0.25,tsp,¼ teaspoon pepper
+recipe_03_080,chicken broth,1.5,cup,1 ½ cups chicken broth
+recipe_03_080,milk,0.666667,cup,⅔ cup milk
+recipe_03_080,chicken,3,cup,"3 cups chicken, cooked"
+recipe_03_080,frozen corn,1,cup,"1 cup frozen corn, thawed"
+recipe_03_080,frozen peas,1,cup,"1 cup frozen peas, thawed"
+recipe_03_142,sunflower seed,1,cup,1 cup (100 g / 3.5 oz) sunflower seeds
+recipe_03_142,raisin,1,cup,"1 cup (80 g / 2.8 oz) raisins, chopped"
+recipe_03_142,mini-chocolate chip,1,cup,1 cup (80 g / 2.8 oz) mini-chocolate chips
+recipe_03_142,puffed rice cereal,0.25,cup,¼ cup (15 g / 0.5 oz) puffed rice cereal
+recipe_03_142,peanut butter,0.75,cup,¾ cup (225 g / 7.9 oz) peanut butter
+recipe_03_142,powdered sugar or 1 cup coconut,0.5,cup,½ cup (60 g / 2.1 oz) powdered sugar or 1 cup (80 g / 2.8 oz) coconut
+recipe_03_143,butter,0.5,cup,"½ cup butter, melted and cooled"
+recipe_03_143,white granulated sugar,1,cup,1 cup white granulated sugar
+recipe_03_143,egg,3,,"3 eggs, beaten slightly"
+recipe_03_143,flour,0.5,cup,½ cup flour
+recipe_03_143,chocolate chip,1,package,1 package (6 ounces) chocolate chips
+recipe_03_143,vanilla,1,tsp,1 teaspoon vanilla
+recipe_03_143,nut,1,cup,1 cup chopped nuts (your choice)
+recipe_03_143,unbaked pastry pie shell,1,,1 unbaked pastry pie shell
+recipe_03_144,strong bread flour,1,kg,1 kg strong bread flour
+recipe_03_144,dried yeast,21,g,21 g dried yeast
+recipe_03_144,tepid water,650,ml,650 ml tepid water
+recipe_03_144,salt,2,tsp,2 teaspoons salt
+recipe_03_144,granulated sugar,35,g,35 g granulated sugar
+recipe_03_144,nutella or other chocolate spread,,,Nutella or other chocolate spread
+recipe_03_144,banana,3,,"3–4 bananas, cut in 1-inch thick slices"
+recipe_03_144,nut,,,"Chopped nuts (e.g. almonds, walnuts, pecans)"
+recipe_03_144,chocolate chip,,,Chocolate chips (optional)
+recipe_03_149,egg,6,,6 eggs
+recipe_03_149,half-and-half,0.5,cup,½ cup half-and-half
+recipe_03_149,loosely-packed brown sugar,1,cup,1 cup loosely-packed brown sugar
+recipe_03_149,dark corn syrup,1,cup,1 cup dark corn syrup
+recipe_03_149,bourbon,0.5,cup,½ cup good bourbon
+recipe_03_149,chocolate chip,1.33333,cup,1⅓ cups chocolate chips
+recipe_03_149,pecan piece,2.5,cup,2½ cups pecan pieces
+recipe_03_149,pastry dough,,,Pastry dough for 9-inch pie (commercial or your own)
+recipe_03_150,margarine,200,g,"200 g margarine, very soft"
+recipe_03_150,white granulated sugar,400,g,400 g white granulated sugar
+recipe_03_150,dried grated coconut,75,g,75 g dried grated coconut
+recipe_03_150,soy milk,250,ml,"250 ml soy milk, cold | 450 ml soy milk | 700 ml soy milk"
+recipe_03_150,flour,750,g,750 g flour
+recipe_03_150,soy flour,150,g,150 g soy flour
+recipe_03_150,sachets baking powder,2,,2 sachets (40 g) baking powder
+recipe_03_150,pinches vanilla powder,6,,6 pinches vanilla powder
+recipe_03_150,cinnamon,1,tsp,1 teaspoon cinnamon
+recipe_03_150,salt,2,tsp,2 teaspoons salt
+recipe_03_150,unsweetened cocoa powder,100,g,100 g unsweetened cocoa powder
+recipe_03_150,glasses cranberries or lingonberry,2,,2 glasses (500 g) cranberries or lingonberries
+recipe_03_150,apple,2,,"2 small apples, cut into small pieces"
+recipe_03_150,dark chocolate couverture,200,g,200 g dark chocolate couverture
+recipe_03_150,grated coconut,,,Grated coconut
+recipe_03_151,butter,5,tbsp,"5 Tbsp butter, melted"
+recipe_03_151,chocolate wafer cookie graham cracker crumb,2,cup,2 cups chocolate wafer/cookie/graham cracker crumbs
+recipe_03_151,cream cheese,3,package,"3 packages (24 ounces / 705 g) cream cheese, at room temperature"
+recipe_03_151,packed brown sugar,1,cup,1 cup packed brown sugar
+recipe_03_151,ea egg,5,,5 ea. (250 g) eggs
+recipe_03_151,semisweet chocolate,4,oz,"4 ounces (215 g / 4 squares) semisweet chocolate, melted | 6 ounces (150 g / 6 squares) semisweet chocolate, melted"
+recipe_03_151,sour cream,0.5,cup,½ cup sour cream
+recipe_03_152,butter,2,stick,"2 sticks (1 cup) butter, softened"
+recipe_03_152,granulated white sugar,1,cup,1 cup (240 ml) granulated white sugar
+recipe_03_152,packed brown sugar,1,cup,1 cup (240 ml) packed brown sugar
+recipe_03_152,extra-large egg,2,,2 extra-large eggs
+recipe_03_152,vanilla extract,1,tsp,1 teaspoon vanilla extract
+recipe_03_152,all-purpose flour,2,cup,2 cups (480 ml) all-purpose flour
+recipe_03_152,oat flour,2,cup,2 cups (480 ml) oat flour
+recipe_03_152,salt,0.5,tsp,½ teaspoon salt
+recipe_03_152,baking soda,1,tsp,1 teaspoon baking soda
+recipe_03_152,baking powder,1,tsp,1 teaspoon baking powder
+recipe_03_152,semi-sweet chocolate morsels or chocolate chip,2,cup,2 cups (480 ml / 12 oz) semi-sweet chocolate morsels or chocolate chips
+recipe_03_152,grated milk chocolate,4,oz,4 oz (120 g / ½ bar) grated milk chocolate
+recipe_03_152,nut,3,cup,3 cups (720 ml) chopped nuts (optional)
+recipe_03_154,butter,0.5,cup,½ cup (1 stick / 120 ml) butter
+recipe_03_154,white granulated sugar,0.5,cup,½ cup (120 ml) white granulated sugar
+recipe_03_154,brown sugar,0.5,cup,½ cup (120 ml) brown sugar
+recipe_03_154,ea egg,2,,2 ea. (100 g) eggs
+recipe_03_154,vanilla extract,0.5,tsp,½ tsp vanilla extract
+recipe_03_154,sweet rice flour,1.25,cup,1¼ cup (300 ml / 1 cup + 2 tablespoons) sweet rice flour
+recipe_03_154,xanthan gum,1,tsp,1 tsp xanthan gum
+recipe_03_154,baking powder,0.75,tsp,¾ tsp baking powder
+recipe_03_154,baking soda,0.5,tsp,½ tsp baking soda
+recipe_03_154,chocolate chip,,,Chocolate chips (as many as you like)
+recipe_03_155,non-dairy shortening,0.5,cup,½ cup non-dairy shortening
+recipe_03_155,non-dairy margarine,0.5,cup,½ cup non-dairy margarine
+recipe_03_155,brown sugar,1,cup,1 cup brown sugar
+recipe_03_155,banana,0.5,,½ banana
+recipe_03_155,vegan chocolate chip,8,oz,8–12 oz vegan chocolate chips
+recipe_03_155,baking powder,2,tsp,2 tsp (5 ml) baking powder
+recipe_03_155,salt,1,tsp,1 tsp (5 ml) salt
+recipe_03_155,flour,2,cup,2 cups flour (whole wheat pastry flour recommended but all-purpose white also works)
+recipe_03_157,all-purpose flour,1.5,cup,1 ½ cup (145 g) all-purpose flour
+recipe_03_157,salt,0.5,tsp,½ tsp salt
+recipe_03_157,baking soda,0.5,tsp,½ tsp baking soda
+recipe_03_157,butter,0.5,cup,½ cup (115 g) butter
+recipe_03_157,brown sugar,0.25,cup,¼ cup (50 g) brown sugar
+recipe_03_157,white granulated sugar,0.5,cup,½ cup (100 g) white granulated sugar
+recipe_03_157,egg,1,,1 egg
+recipe_03_157,vanilla essence,1,tsp,1 tsp vanilla essence
+recipe_03_157,pack semi-sweet chocolate chip,1,,1 pack (6 oz / 170 g) semi-sweet chocolate chips
+recipe_03_158,butter,0.5,cup,"½ cup butter, softened"
+recipe_03_158,white sugar,0.5,cup,½ cup white sugar
+recipe_03_158,packed brown sugar,0.25,cup,¼ cup packed brown sugar
+recipe_03_158,egg,1,,1 egg
+recipe_03_158,vanilla,1,tsp,1 tsp vanilla
+recipe_03_158,flour,1,cup,1 cup flour
+recipe_03_158,salt,0.5,tsp,½ tsp salt
+recipe_03_158,baking soda,0.5,tsp,½ tsp baking soda
+recipe_03_158,hershey's chipits semisweet chocolate chip,,,Hershey's Chipits semisweet chocolate chips
+recipe_03_159,granulated sugar,0.5,cup,½ cup (100 g / 3.5 oz) granulated sugar
+recipe_03_159,light brown sugar,0.75,cup,"¾ cup (140 g / 5 oz) light brown sugar, packed"
+recipe_03_159,kosher salt,1,tsp,1 teaspoon kosher salt
+recipe_03_159,butter,0.5,cup,"½ cup (1 stick / 125 g / 4.5 oz) unsalted butter, melted"
+recipe_03_159,standard egg,1,,1 standard egg
+recipe_03_159,vanilla extract,1,tsp,1 teaspoon vanilla extract
+recipe_03_159,all-purpose flour,1.25,cup,1¼ cups (175 g / 6 oz) all-purpose flour
+recipe_03_159,baking soda,0.5,tsp,½ teaspoon baking soda
+recipe_03_159,milk or semi-sweet chocolate chunk,4,oz,4 oz (115 g) milk or semi-sweet chocolate chunks
+recipe_03_159,dark chocolate chunk,4,oz,4 oz (115 g) dark chocolate chunks
+recipe_03_163,vegetable oil,1,cup,1 cup (250 ml / 8.5 fl oz) vegetable oil
+recipe_03_163,egg,2,,2 eggs
+recipe_03_163,superfine sugar,4,cup,4 cups (900 g / 2 lb) superfine sugar
+recipe_03_163,pumpkin puree,4,cup,4 cups (1 kg / 2.2 lb) pumpkin puree
+recipe_03_163,plain flour,5,cup,5 cups (650 g / 1.4 lb) plain flour
+recipe_03_163,cinnamon,1,tsp,1 tsp cinnamon
+recipe_03_163,nutmeg,0.5,tsp,½ tsp nutmeg
+recipe_03_163,bicarbonate of soda,4,tsp,4 tsp bicarbonate of soda
+recipe_03_163,clove,1,tsp,1 tsp cloves
+recipe_03_163,pecans or almond,2,cup,"2 cups (150 g / 5.3 oz) pecans or almonds, chopped"
+recipe_03_163,granola,1,cup,"1 cup (100 g / 3.5 oz) granola, rolled oats or Grape-Nuts"
+recipe_03_163,chocolate chip,4,cup,4 cups (340 g / 12 oz) chocolate chips
+recipe_03_166,vegetable oil,0.5,cup,½ cup (120 ml) vegetable oil
+recipe_03_166,squares unsweetened chocolate,4,,"4 squares (4 oz / 115 g) unsweetened chocolate, melted"
+recipe_03_166,white granulated sugar,2,cup,2 cups (480 ml) white granulated sugar
+recipe_03_166,egg,4,,4 eggs
+recipe_03_166,vanilla extract,2,tsp,2 tsp (10 ml) vanilla extract
+recipe_03_166,all purpose flour,2,cup,2 cups (480 ml) all purpose flour
+recipe_03_166,baking powder,2,tsp,2 tsp (10 ml) baking powder
+recipe_03_166,salt,0.5,tsp,½ tsp (2.5 ml) salt
+recipe_03_166,confectioners' sugar,1,cup,1 cup (240 ml) confectioners' sugar
+recipe_03_170,self-raising flour,6,oz,6 oz self-raising flour
+recipe_03_170,baking powder,1,tsp,1 tsp baking powder
+recipe_03_170,cocoa powder,2,tbsp,2 tbsp cocoa powder
+recipe_03_170,butter,6,oz,6 oz butter
+recipe_03_170,superfine sugar,6,oz,6 oz superfine sugar
+recipe_03_170,egg,3,,3 eggs
+recipe_03_170,marmalade,,,Marmalade
+recipe_03_170,powdered sugar,,,Powdered sugar (optional)
+recipe_03_175,unbleached white flour,1.5,cup,1½ cups (200 g / 7.1 oz) unbleached white flour
+recipe_03_175,unsweetened baking cocoa powder,0.333333,cup,⅓ cup (40 g / 1.4 oz) unsweetened baking cocoa powder
+recipe_03_175,baking powder,1,tsp,1 teaspoon baking powder
+recipe_03_175,unrefined sugar,1,cup,1 cup (225 g / 7.9 oz) unrefined sugar
+recipe_03_175,water,1.25,cup,1¼ cups (300 ml / 10 oz) water
+recipe_03_175,vegetable oil,0.25,cup,¼ cup (60 ml / 2 fl oz) vegetable oil
+recipe_03_175,vanilla extract,2,tsp,2 teaspoons vanilla extract | ½ tablespoon vanilla extract | 1 teaspoon vanilla extract
+recipe_03_175,vinegar,2,tbsp,"2 tablespoons vinegar (plain red, plain white or rice vinegar)"
+recipe_03_175,shredded coconut,1,pinch,1 pinch of shredded coconut
+recipe_03_175,chocolate chip,6,oz,6 ounces (170 g) chocolate chips
+recipe_03_175,tofu,6,oz,6 ounces (170 g) tofu
+recipe_03_175,margarine,0.25,cup,¼ cup (60 g / 2.1 oz) margarine
+recipe_03_175,cocoa powder or carob powder,0.25,cup,¼ cup (30 g / 1.1 oz) cocoa powder or carob powder
+recipe_03_175,soy milk,4,tbsp,4 tablespoons soy milk
+recipe_03_175,sugar,0.833333,cup,5/6 cup (180 g / 6.3 oz) sugar (preferably unrefined)
+recipe_03_175,packed unrefined sugar,0.333333,cup,⅓ cup (75 g / 2.6 oz) packed unrefined sugar
+recipe_03_175,walnut,0.5,cup,½ cup (40 g / 1.4 oz) walnuts (optional)
+recipe_03_185,butter or margarine,115,g,115 g butter or margarine
+recipe_03_185,vegetable oil,120,ml,120 ml vegetable oil
+recipe_03_185,white sugar,350,g,350 g white sugar
+recipe_03_185,egg,2,,2 eggs
+recipe_03_185,sour milk or buttermilk,120,ml,120 ml sour milk or buttermilk
+recipe_03_185,vanilla extract,5,ml,5 ml vanilla extract
+recipe_03_185,all-purpose flour,250,g,250 g sifted all-purpose flour
+recipe_03_185,baking soda,5,g,5 g baking soda
+recipe_03_185,ground cinnamon,1,g,1 g ground cinnamon
+recipe_03_185,ground clove,1,g,1 g ground cloves
+recipe_03_185,salt,3,g,3 g salt
+recipe_03_185,unsweetened cocoa powder,20,g,20 g unsweetened cocoa powder
+recipe_03_185,grated zucchini,280,g,280 g grated zucchini
+recipe_03_185,ground walnut,20,g,20 g ground walnuts
+recipe_03_185,semisweet chocolate chip,40,g,40 g semisweet chocolate chips
+recipe_03_188,quick oats,3.25,cup,3 ¼ cups (500 g / 1.1 lb) quick oats
+recipe_03_188,white granulated sugar,1.25,cup,1 ¼ cups (275 g / 9.7 oz) white granulated sugar
+recipe_03_188,cocoa,6,tbsp,6 Tbsp (75 g / 2.6 oz) cocoa
+recipe_03_188,butter or margarine,0.666667,cup,"⅔ cup (160 g / 5.6 oz) butter or margarine, softened"
+recipe_03_188,coffee,6,tbsp,6 Tbsp (90 ml / 3 oz) cold coffee
+recipe_03_188,flaked coconut or pearl sugar,,,Flaked coconut or pearl sugar
+recipe_03_198,shortcrust pastry dough,,,"Shortcrust pastry dough, either homemade or shop bought"
+recipe_03_198,fruit mince,,,"Fruit mince, either homemade or shop bought"
+recipe_03_198,icing sugar,,,Icing sugar (optional)
+recipe_04_011,wheat flour,350,g,350 g sifted wheat flour
+recipe_04_011,water,280,g,280 g lukewarm water
+recipe_04_011,salt,1,tsp,1 tsp salt
+recipe_04_011,olive oil,38,g,38 g olive oil (optional)
+recipe_04_011,active dry yeast,1,tsp,1 tsp active dry yeast
+recipe_04_019,milk,,,"Milk, warm"
+recipe_04_019,active dry yeast,,,Active dry yeast
+recipe_04_019,sugar,1,pinch,1 pinch sugar | 2½ tbsp sugar | 1 cup sugar
+recipe_04_019,egg,1,,"1 egg, room temperature"
+recipe_04_019,butter,,,"Butter, softened | 16 tbsp (8 oz) butter, softened"
+recipe_04_019,flour,3,cup,3 cups flour
+recipe_04_019,salt,1,pinch,1 pinch salt
+recipe_04_019,ground cinnamon,2,tbsp,2 tbsp ground cinnamon
+recipe_04_025,all-purpose flour,12,oz,12 ounces all-purpose flour
+recipe_04_025,butter,8,oz,"8 ounces cold butter, cut into ½-inch pieces"
+recipe_04_025,applejack or hard cider,5,tbsp,5–7 tbsp applejack (apple brandy) or hard cider
+recipe_04_025,table salt,1,tsp,1 tsp table salt
+recipe_04_025,sugar,1,tbsp,1 tbsp sugar
+recipe_04_025,honeycrisp apple,6,,"6 Honeycrisp apples, peeled, cored, and cut into 12ths"
+recipe_04_025,granulated sugar,0.5,cup,"½ cup granulated sugar, divided"
+recipe_04_025,salt,0.25,tsp,¼ tsp salt
+recipe_04_025,freshly-ground grains of paradise,0.25,tsp,¼ tsp freshly-ground grains of paradise
+recipe_04_025,freshly-ground cinnamon,0.75,tsp,¾ tsp freshly-ground cinnamon
+recipe_04_025,apple jelly,0.25,cup,¼ cup apple jelly
+recipe_04_025,apple cider,1,tbsp,1 tbsp apple cider
+recipe_04_025,tapioca starch,0.25,cup,¼ cup tapioca starch
+recipe_04_025,freshly-squeezed lemon juice,2,tsp,2 tsp freshly-squeezed lemon juice
+recipe_04_035,caster sugar,1.25,cup,1¼ cups (280 g/9.9 oz) caster sugar
+recipe_04_035,egg white,2,,2 egg whites
+recipe_04_035,desiccated coconut,2.5,cup,2½ cups (170 g/6.0 oz) desiccated coconut
+recipe_04_039,coconut,8,,8 coconuts
+recipe_04_039,white granulated sugar,0.5,cup,½ cup (120 g) of white granulated sugar
+recipe_04_039,egg yolk,9,,9 egg yolks
+recipe_04_039,cakes cut in -inch slice,3,lb,3–4 pound cakes (biscochuelo) cut in ½-inch slices
+recipe_04_039,bottle of moscatel wine,1,,1 bottle of moscatel wine
+recipe_04_039,powdered cinnamon,,,Powdered cinnamon
+recipe_04_040,egg,3,,3 large eggs
+recipe_04_040,white granulated sugar,0.5,cup,½ cup white granulated sugar | 1 ½ cups white granulated sugar | 12 tablespoons white granulated sugar
+recipe_04_040,self-rising flour,0.5,cup,½ cup self-rising flour
+recipe_04_040,pure vanilla extract,1,tsp,1 teaspoon pure vanilla extract
+recipe_04_040,milk,2,cup,2 cups milk
+recipe_04_040,coconut milk,2,cup,2 cups coconut milk | ½ cup coconut milk
+recipe_04_040,yolk,4,,4 large yolks (reserve whites for meringue)
+recipe_04_040,sweetened,0.75,cup,"¾ cup sweetened, shredded coconut"
+recipe_04_040,cornstarch,0.333333,cup,⅓ cup cornstarch
+recipe_04_040,coconut rum,0.25,cup,¼ cup coconut rum
+recipe_04_040,egg white,4,,4 large egg whites
+recipe_04_052,butter or margarine,1.5,cup,"1 ½ cup butter or margarine, softened"
+recipe_04_052,cream cheese,1,package,"1 package (8 ounces) cream cheese, softened"
+recipe_04_052,granulated sugar,1.5,cup,"1 ½ cups granulated sugar, divided"
+recipe_04_052,egg,2,,2 eggs
+recipe_04_052,vanilla extract,1,tsp,1 teaspoon vanilla extract
+recipe_04_052,all-purpose flour,2,cup,2 cups all-purpose flour
+recipe_04_052,baking powder,1,tsp,1 teaspoon baking powder
+recipe_04_052,baking soda,0.5,tsp,½ teaspoon baking soda
+recipe_04_052,salt,0.25,tsp,¼ teaspoon salt
+recipe_04_052,milk,0.25,cup,¼ cup milk
+recipe_04_052,semisweet chocolate chip,1,cup,1 cup semisweet chocolate chips
+recipe_04_052,raspberry,2,cup,2 cups fresh raspberries
+recipe_04_052,pecan,0.25,cup,¼ cup chopped pecans
+recipe_04_052,ground cinnamon,1,tsp,1 teaspoon ground cinnamon
+recipe_04_059,flour,2,cup,2 cups (275 g / 9.7 oz) flour
+recipe_04_059,white granulated sugar,2,cup,2 cups (450 g / 16 oz) white granulated sugar
+recipe_04_059,cola,1,cup,1 cup (250 ml / 8.5 oz) cola | 6 tablespoons cola
+recipe_04_059,margarine,2,stick,2 sticks (250 g / 8.8 oz / 1 cup) margarine | 1 stick (125 g / 4.4 oz) margarine
+recipe_04_059,cocoa,3,tbsp,3 tablespoons cocoa | 2 tablespoons cocoa
+recipe_04_059,egg,2,,2 eggs
+recipe_04_059,buttermilk,0.5,cup,½ cup (125 ml / 4.2 oz) buttermilk
+recipe_04_059,baking soda,0.5,tsp,½ teaspoon baking soda
+recipe_04_059,vanilla extract,1,tsp,1 teaspoon vanilla extract
+recipe_04_059,miniature marshmallow,1.5,cup,1 ½ cup (125 g / 4.4 oz) miniature marshmallows
+recipe_04_059,vanilla,1,tsp,1 teaspoon vanilla
+recipe_04_059,powdered sugar,4,cup,4 cups (500 g / 1.1 lb) powdered sugar
+recipe_04_059,nut,1,cup,1 cup (80 g / 2.8 oz) chopped nuts (optional)
+recipe_04_072,pineapple,2,,2 pineapples
+recipe_04_072,sugar,300,g,300 g (1⅓ cups/11 oz) sugar | 1 oz (2 tablespoons) sugar
+recipe_04_072,cinnamon stick,1,,1 cinnamon stick
+recipe_04_072,margarine,500,g,500 g (2 cups/1.1 lb) margarine
+recipe_04_072,all-purpose flour,500,g,500 g (3½ cups/1.1 lb) all-purpose flour
+recipe_04_072,egg yolk,6,,6 egg yolks
+recipe_04_072,vanilla powder,5,g,5 g vanilla powder
+recipe_04_072,grated gouda or cheddar cheese,1,oz,1 oz (⅓ cup/30 g) grated Gouda or Cheddar cheese
+recipe_04_072,beaten egg yolk,2,,"2 beaten egg yolks, for brushing the top of the cookies"
+recipe_04_072,raisin,0.5,oz,½ oz (15 g) raisins for garnish
+recipe_04_076,egg,4,,4 large eggs
+recipe_04_076,desiccated coconut,250,g,250 g desiccated coconut
+recipe_04_076,white sugar,200,g,200 g white sugar
+recipe_04_076,vanilla extract,1,tsp,1 tsp vanilla extract
+recipe_04_076,water,2,tbsp,2 tbsp water (optional)
+recipe_04_080,finely-ground cornmeal,250,g,250 g finely-ground cornmeal
+recipe_04_080,water,300,g,300 g water
+recipe_04_080,wheat flour,250,g,250 g wheat flour
+recipe_04_080,firm sourdough,150,g,150 g firm sourdough
+recipe_04_080,salt,8,g,8 g (1 teaspoon) salt
+recipe_04_085,cornmeal,1,cup,1 cup (128 g) cornmeal
+recipe_04_085,plus 1 tbsp bleached all-purpose flour,1,cup,1 cup plus 1 Tbsp (150 g) bleached all-purpose flour
+recipe_04_085,plus 4 tsp white granulated sugar,4,tbsp,4 Tbsp plus 4 tsp (66 g) white granulated sugar
+recipe_04_085,baking powder,2,tsp,2 tsp baking powder
+recipe_04_085,baking soda,0.5,tsp,½ tsp baking soda
+recipe_04_085,salt,1,tsp,1 tsp salt
+recipe_04_085,egg,2,,2 large eggs
+recipe_04_085,yogurt or sour cream,1,cup,1–⅓ cups yogurt or sour cream
+recipe_04_085,butter,4,tbsp,"4 Tbsp butter, melted and cooled"
+recipe_04_088,qt water,1,,1 qt water
+recipe_04_088,cornmeal,,,Cornmeal
+recipe_04_088,butter,1,oz,1 oz butter
+recipe_04_088,salt,,,Salt (optional)
+recipe_04_090,cornmeal,1,cup,1 cup (240 ml) cornmeal
+recipe_04_090,all-purpose flour,1,cup,1 cup (240 ml) all-purpose flour
+recipe_04_090,baking powder,4,tsp,4 tsp baking powder
+recipe_04_090,salt,0.5,tsp,½ tsp salt
+recipe_04_090,milk,1,cup,1 cup (240 ml) milk
+recipe_04_090,egg,1,,1 egg
+recipe_04_090,shortening,0.25,cup,¼ cup (60 ml) shortening
+recipe_04_090,sugar,0.25,cup,¼ cup (60 ml) sugar (optional)
+recipe_04_090,corn,0.5,can,"½ can (7.5 ounces / 212 g) whole corn (optional), drained"
+recipe_04_092,cornmeal,1,cup,1 cup (140 g / 4.9 oz) cornmeal
+recipe_04_092,all-purpose flour,1,cup,1 cup (140 g / 4.9 oz) all-purpose flour
+recipe_04_092,baking powder,4,tsp,4 tsp baking powder
+recipe_04_092,salt,0.5,tsp,½ tsp salt
+recipe_04_092,milk,1,cup,1 cup (250 ml / 8.5 fl oz) milk
+recipe_04_092,ea egg,1,,1 ea. (50 g) egg
+recipe_04_092,shortening,0.25,cup,"¼ cup (60 g / 2.1 oz) shortening, melted"
+recipe_04_092,white granulated sugar,0.25,cup,¼ cup (55 g / 1.9 oz) white granulated sugar (optional)
+recipe_04_092,15-ounce can whole corn kernel,0.5,,"½ of a 15-ounce (430 g) can whole corn kernels, drained (optional)"
+recipe_04_092,ea onion,0.25,,"¼ ea. onion, finely chopped (optional)"
+recipe_04_096,flour,110,g,110 g (½ cup or 4 oz) flour
+recipe_04_096,butter or margarine,60,g,60 g (¼ cup or 2 oz) butter or margarine
+recipe_04_096,caster sugar,60,g,60 g (¼ cup or 2 oz) caster sugar
+recipe_04_096,baking powder,1,tsp,"1 tsp (levelled, not heaped) baking powder"
+recipe_04_096,golden syrup,2,tsp,2 tsp golden syrup
+recipe_04_096,ground ginger,1,tsp,1 tsp ground ginger
+recipe_04_096,mixed spice,1,tsp,1 tsp mixed spice
+recipe_04_096,ground cinnamon,1,tsp,1 tsp ground cinnamon
+recipe_04_098,corn flour,2.4,cup,2.4 cups (500 g) corn flour for arepas
+recipe_04_098,salt,1.2,tsp,1.2 tsp salt
+recipe_04_098,grated white cheese,0.6,cup,0.6 cup (140 g) grated white cheese
+recipe_04_098,cool water,2.4,cup,2.4 cups (500 g) cool water (or more if needed)
+recipe_04_117,rolled oats,1,cup,1 cup (240 g) rolled oats
+recipe_04_117,all-purpose flour,1,cup,1 cup (240 g) all-purpose flour
+recipe_04_117,brown sugar,0.75,cup,¾ cup (180 g) brown sugar
+recipe_04_117,baking soda,0.75,tsp,¾ teaspoon baking soda
+recipe_04_117,butter,0.5,cup,½ cup (120 g) butter (melted)
+recipe_04_117,cranberry sauce,1,cup,1 cup (240 ml) whole cranberry sauce
+recipe_04_117,orange juice,2,tbsp,2 tablespoons orange juice
+recipe_04_125,water,1,cup,1 cup (240 ml) water
+recipe_04_125,shortening,0.5,cup,½ cup (120 g) shortening
+recipe_04_125,flour,1,cup,1 cup (120 g) flour
+recipe_04_125,salt,0.125,tsp,⅛ teaspoon salt | ⅓ teaspoon salt
+recipe_04_125,egg,3,,3 eggs | 1 egg
+recipe_04_125,baking powder,2,tsp,2 teaspoons baking powder
+recipe_04_125,white granulated sugar,1,cup,1 cup (240 g) white granulated sugar
+recipe_04_125,cornstarch,0.333333,cup,⅓ cup (80 g) cornstarch
+recipe_04_125,scalded milk,2,cup,2 cups (480 ml) scalded milk
+recipe_04_125,vanilla extract,1,tsp,1 teaspoon vanilla extract
+recipe_04_143,packed light brown sugar,0.666667,cup,⅔ cup (~160 g) packed light brown sugar
+recipe_04_143,molasses,0.666667,cup,⅔ cup (~160 g) molasses
+recipe_04_143,ginger,1,tsp,1 teaspoon ginger
+recipe_04_143,cinnamon,1,tsp,1 teaspoon cinnamon
+recipe_04_143,salt,0.5,tsp,½ teaspoon salt
+recipe_04_143,baking soda,1.5,tsp,1 ½ teaspoon (½ tablespoon) baking soda
+recipe_04_143,butter,0.666667,cup,⅔ cup (~160 g) butter
+recipe_04_143,egg,1,,1 egg
+recipe_04_143,flour,4,cup,4 cups (1 quart/ 500g) flour
+recipe_04_176,self-raising flour,100,g,100 g self-raising flour
+recipe_04_176,caster sugar,100,g,100 g caster sugar
+recipe_04_176,margarine,100,g,100 g margarine
+recipe_04_176,ea egg,2,,2 ea. (100 g) eggs
+recipe_04_176,icing sugar,,,Icing sugar (optional)
+recipe_04_184,plain flour,200,g,"200 g (7.1 oz / 1½ cups) plain flour, plus extra for dusting"
+recipe_04_184,bicarbonate of soda,1,tsp,1 teaspoon bicarbonate of soda
+recipe_04_184,salt,1,pinch,1 pinch of salt
+recipe_04_184,butter,80,g,80 g (2.8 oz / ⅔ stick) unsalted butter
+recipe_04_184,superfine sugar,125,g,125 g (4.4 oz / ⅝ cup) superfine sugar
+recipe_04_184,vanilla extract,1,tsp,1 teaspoon vanilla extract
+recipe_04_184,standard egg,1,,1 standard (50 g) egg
+recipe_04_184,thick custard,180,g,"180 g (6.3 oz / ¾ cup) thick custard, such as pastry cream"
+recipe_04_198,cup self-raising flour,1,,1 large cup self-raising flour
+recipe_04_198,generous pinch salt,1,,1 generous pinch salt
+recipe_04_198,cup water,,,scant ¼ cup water (more and it will be as tough as an old boot)
+recipe_05_005,nut,1,cup,"1 cup nuts (e.g., pecans), ground"
+recipe_05_005,seeded date,1,cup,"1 cup seeded dates, ground"
+recipe_05_005,white granulated sugar,0.5,cup,½ cup white granulated sugar
+recipe_05_005,egg white,3,,3 egg whites
+recipe_05_005,salt,0.5,tsp,½ teaspoon salt
+recipe_05_005,cream,1,tbsp,1 tablespoon cream
+recipe_05_005,flour,1,cup,1 cup flour
+recipe_05_005,baking powder,1,tsp,1 teaspoon baking powder
+recipe_05_005,confectioner's sugar,1.5,cup,1½ cup confectioner's sugar
+recipe_05_005,lemon juice,0.25,cup,¼ cup lemon juice
+recipe_05_005,vanilla extract,1,tsp,1 teaspoon vanilla extract
+recipe_05_008,active dry yeast,1,tsp,1 tsp active dry yeast (fast-rising yeast is acceptable)
+recipe_05_008,water,0.75,cup,¾ cup (185 ml/6.3 US fl oz) warm water (about 90 °F)
+recipe_05_008,flour,1,cup,1 cup (140 g/4.9 oz) flour
+recipe_05_008,olive oil,2,tbsp,2 tbsp olive oil
+recipe_05_008,white sugar,1,tbsp,1 tbsp white sugar
+recipe_05_008,salt,0.5,tsp,½ tsp salt
+recipe_05_008,additional flour,3,cup,3 cups (400 g/14 oz) additional flour
+recipe_05_008,1 cup warm water,,,~1 cup (250 ml/8.5 US fl oz) warm water
+recipe_05_008,cornmeal,4,tbsp,4 tbsp cornmeal (optional)
+recipe_05_008,shredded mozzarella cheese,450,g,450 g (16 oz) shredded Mozzarella cheese
+recipe_05_008,grated romano cheese,0.25,cup,¼ cup (20 g/0.71 oz) grated Romano cheese (optional)
+recipe_05_008,grated parmesan cheese,0.25,cup,¼ cup (20 g/0.71 oz) grated Parmesan cheese (optional)
+recipe_05_041,can crushed or sliced pineapple,1,,1 large can (~397 g / 14 oz) crushed or sliced pineapple
+recipe_05_041,flour,2,cup,"2 cups (275 g / 9.7 oz) flour, sifted"
+recipe_05_041,baking powder,2,tsp,2 teaspoons baking powder
+recipe_05_041,salt,0.5,tsp,½ teaspoon salt
+recipe_05_041,butter or butter substitute,0.666667,cup,⅔ cup (160 g / 5.6 oz) butter or butter substitute
+recipe_05_041,white granulated sugar,1,cup,1 cup (225 g / 7.9 oz) white granulated sugar
+recipe_05_041,egg,2,,"2 eggs, separated"
+recipe_05_041,milk,0.5,cup,½ cup (125 ml / 4.2 fl oz) milk
+recipe_05_041,vanilla extract,1,tsp,1 teaspoon vanilla extract
+recipe_05_041,brown sugar,1,cup,1 cup (180 g / 6.3 oz) brown sugar
+recipe_05_041,maraschino cherry,,,"Maraschino cherries, to garnish"
+recipe_05_052,butter,0.333333,cup,⅓ cup unsalted butter
+recipe_05_052,white granulated sugar,0.75,cup,¾ cup white granulated sugar
+recipe_05_052,water,0.25,cup,¼ cup water
+recipe_05_052,dark or bittersweet chocolate chip,1,package,"1 package (12 ounces) dark or bittersweet chocolate chips, divided in half"
+recipe_05_052,vanilla,1,tsp,1 teaspoon vanilla
+recipe_05_052,all purpose flour,0.75,cup,¾ cups all purpose flour
+recipe_05_052,baking soda,0.25,tsp,¼ teaspoon baking soda
+recipe_05_052,salt,0.25,tsp,¼ teaspoon salt
+recipe_05_052,ea standard egg,2,,2 ea. (100 g) standard eggs
+recipe_05_052,nut,0.5,cup,½ cup chopped nuts (optional)
+recipe_05_053,finely-crushed chocolate wafer,1.5,cup,1½ cups finely-crushed chocolate wafers
+recipe_05_053,cream cheese,3,package,3 packages (24 oz) softened cream cheese
+recipe_05_053,white granulated sugar,1.5,cup,1½ cups white granulated sugar
+recipe_05_053,semi-sweet chocolate,4,oz,"4 oz semi-sweet chocolate, melted and cooled"
+recipe_05_053,flour,2,tbsp,2 tbsp flour
+recipe_05_053,vanilla essence,1,tsp,1 tsp vanilla essence
+recipe_05_053,egg,4,,4 eggs
+recipe_05_053,milk,0.25,cup,¼ cup milk
+recipe_05_053,vanilla-flavored piece,0.25,cup,"¼ cup vanilla-flavored pieces, melted"
+recipe_05_061,self-raising flour,2,cup,2 cups self-raising flour
+recipe_05_061,salt,0.25,tsp,¼ teaspoon salt
+recipe_05_061,sugar,2,tsp,2 teaspoons sugar
+recipe_05_061,butter,1,tbsp,1 tablespoon butter
+recipe_05_061,milk,1,cup,1 cup milk
+recipe_05_076,crushed pineapple with juice,1,can,"1 can (20 ounces) crushed pineapple with juice, undrained"
+recipe_05_076,cherry pie filling,1,can,1 can (21 ounces) cherry pie filling
+recipe_05_076,yellow cake mix,1,package,1 package yellow cake mix
+recipe_05_076,butter,0.5,cup,½ cup butter
+recipe_05_076,pecan,1,cup,1 cups chopped pecans
+recipe_05_091,raisin,1.5,cup,1½ cup (360 g) raisins
+recipe_05_091,orange juice,0.25,cup,¼ cup (60 ml) orange juice
+recipe_05_091,butter,1,cup,1 cup (240 g) butter (softened)
+recipe_05_091,cream cheese,1,packet,1 packet (250 g) cream cheese
+recipe_05_091,brown sugar,1.5,cup,1½ cups (360 g) brown sugar
+recipe_05_091,egg,4,,4 eggs
+recipe_05_091,grated orange zest,4,tsp,4 teaspoons grated orange zest
+recipe_05_091,all-purpose flour,1,cup,1 cups (140 g) all-purpose flour
+recipe_05_091,baking powder,1,tbsp,1 tablespoon baking powder
+recipe_05_091,salt,0.5,tsp,½ teaspoon salt
+recipe_05_091,nutmeg,0.5,tsp,½ teaspoon nutmeg
+recipe_05_104,butter,75,g,"75 g (2½ oz / ⅔ stick) butter, diced | 25 g (1 oz / ¼ stick) unsalted butter"
+recipe_05_104,water,200,ml,200 ml (7 fl oz / ¾ cup) water | 100 ml (3½ oz / ⅜ cup) water
+recipe_05_104,salt,,,Salt
+recipe_05_104,strong plain flour,100,g,100 g (4 oz / ¾ cup) strong plain flour
+recipe_05_104,egg,3,,"3 eggs, beaten"
+recipe_05_104,double or whipping cream,250,ml,250 ml (9 fl oz / 1 cup) double or whipping cream
+recipe_05_104,caster sugar,100,g,100 g (4 oz / ½ cup) caster sugar
+recipe_05_104,dark chocolate,50,g,50 g (2 oz) dark chocolate
+recipe_05_130,phyllo dough,2,packet,"2 packets phyllo dough (Bulgarian ""fini kori"" or phyllo from the frozen section)"
+recipe_05_130,kashkaval cheese,200,g,"200 grams kashkaval cheese (or a mixture of cheddar and mozzarella), cut in small pieces"
+recipe_05_130,sirene or feta cheese,500,g,"500 grams sirene or feta cheese, crumbled"
+recipe_05_130,egg,7,,7 eggs
+recipe_05_130,butter,100,g,100 grams of butter
+recipe_05_130,soda water,0.5,cup,½ cup soda water
+recipe_05_130,yogurt,1,cup,1 cup yogurt
+recipe_05_162,salt,1,tsp,1 tsp salt | 1 tsp salt | 1 tsp salt
+recipe_05_162,water,2,cup,2–3 cups cold water
+recipe_05_162,flour,1,kg,1 kg (about 8 cups) flour
+recipe_05_162,egg,2,,2 eggs
+recipe_05_162,butter or margarine,200,g,200 g (about 1 cup) butter or margarine
+recipe_05_162,olive oil,,,Olive oil | 2 tbsp olive oil
+recipe_05_162,cornstarch,,,Cornstarch
+recipe_05_162,ground beef,1,kg,1 kg ground beef | 1 kg ground beef
+recipe_05_162,onion,1,,1 large onion | 3 large onion
+recipe_05_162,vegetable oil,2,tbsp,2 tbsp vegetable oil
+recipe_05_162,sugar,2,tbsp,2 tbsp sugar | 1 tbsp sugar
+recipe_05_162,black pepper,1.5,tsp,1 ½ tsp black pepper | 1 ½ tsp black pepper
+recipe_05_162,paprika,1.5,tsp,1 ½ tsp paprika | 1 ½ tsp paprika
+recipe_05_162,ground cumin,0.5,tsp,"½ tsp ground cumin (comino), optional. Cumin is very invasive and gives the filling a whole different flavor. | ½ tsp ground cumin (comino)"
+recipe_05_162,ground cinnamon,0.5,tsp,½ tsp ground cinnamon
+recipe_05_162,nutmeg,0.25,tsp,¼ tsp nutmeg
+recipe_05_162,clove,0.25,tsp,¼ tsp cloves
+recipe_05_162,raisin,0.5,cup,½ cup raisins | ½ cup raisins
+recipe_05_162,green olive,,,Green olives (optional)
+recipe_05_162,diced hard-boiled egg,,,Diced hard-boiled egg (optional) | Diced hard-boiled egg
+recipe_05_162,diced boiled potato,,,Diced boiled potatoes (optional)
+recipe_05_162,garlic,2,clove,2 cloves garlic
+recipe_05_162,bay leaf,1,,1 bay leaf
+recipe_05_162,black olive,,,Black olives
+recipe_05_189,chickpea flour,250,g,250 g chickpea flour
+recipe_05_189,generous tbsp wheat flour,2,,2 generous Tbsp wheat flour
+recipe_05_189,salt,1,tsp,1 tsp salt
+recipe_05_189,water,500,ml,500 ml lukewarm water
+recipe_05_189,oil,2,tbsp,2 tbsp oil
+recipe_05_190,butter,125,g,125 g (4.4 oz) butter
+recipe_05_190,caster sugar,0.75,cup,¾ cup (165 g / 5.8 oz) caster sugar
+recipe_05_190,vanilla or lemon extract,1,tsp,1 tsp vanilla or lemon extract
+recipe_05_190,egg,2,,2 eggs
+recipe_05_190,self-raising flour,2,cup,2 cups (275 g / 9.7 oz) self-raising flour
+recipe_05_190,milk,0.5,cup,½ cup (125 ml / 4.2 oz) milk
+recipe_05_190,jam,0.5,cup,½ cup (140 g / 4.9 oz) jam (optional)
+recipe_05_190,cream,0.5,cup,"½ cup (125 ml / 4.2 oz) cream (optional), whipped"
+recipe_05_190,icing sugar,,,Icing sugar for dusting (optional)
+recipe_06_021,all-purpose flour,2,cup,2 cups all-purpose flour
+recipe_06_021,white granulated sugar,0.25,cup,¼ cup white granulated sugar
+recipe_06_021,baking powder,2,tsp,2 teaspoons baking powder
+recipe_06_021,baking soda,0.5,tsp,½ teaspoon baking soda
+recipe_06_021,salt,0.5,tsp,½ teaspoon salt
+recipe_06_021,butter,5,tbsp,5 tablespoons butter
+recipe_06_021,sour cream,1,cup,1 cup sour cream
+recipe_06_021,egg yolk,1,,1 egg yolk
+recipe_06_021,fireweed blossom,0.5,cup,½ cup fireweed blossoms
+recipe_06_035,flour,310,g,310 g (2 ½ cups) flour
+recipe_06_035,salt,6,g,6 g (1 tsp) salt
+recipe_06_035,white granulated sugar,4,g,4 g (1 tsp) white granulated sugar (optional)
+recipe_06_035,butter,225,g,225 g (1 cup) cold butter
+recipe_06_035,water,95,ml,95 ml (⅓ cup + 1 tbsp) cold water
+recipe_06_036,all-purpose flour,0.25,cup,¼ cup all-purpose flour | 2 cups all-purpose flour
+recipe_06_036,moderately hot water,0.25,cup,"¼ cup moderately hot water, about 110 °F (45 °C)"
+recipe_06_036,sugar,1,tbsp,1 tbsp sugar
+recipe_06_036,yeast,1,package,1 package yeast
+recipe_06_036,salt,1,tsp,1 tsp salt | ½ tsp salt
+recipe_06_036,beer,0.25,cup,¼ cup beer (home brew)
+recipe_06_036,milk,6,tbsp,6 tbsp (¼ cup + 2 tbsp) milk
+recipe_06_036,oil,2,tbsp,2 tbsp oil
+recipe_06_036,onion,1,,"1 medium (3 oz / 85 g) onion, finely chopped"
+recipe_06_036,cr me fra che,1,cup,"1 cup crème fraîche, commercial or home made (see note)"
+recipe_06_036,pepper,0.25,tsp,¼ tsp pepper
+recipe_06_036,pinches nutmeg,4,,4 pinches nutmeg
+recipe_06_036,bacon,3,oz,"3 ounces bacon, cut into matchsticks"
+recipe_06_039,margarine,150,g,150 g (6 oz) margarine
+recipe_06_039,syrup,75,g,75 g (3 oz) syrup
+recipe_06_039,granulated sugar,75,g,75 g (3 oz) granulated sugar
+recipe_06_039,quick rolled oats,200,g,200 g (8 oz) quick rolled oats (not porridge oats)
+recipe_06_041,butter or margarine,75,g,75 g butter or margarine
+recipe_06_041,light brown sugar,50,g,50–75 g light brown sugar
+recipe_06_041,golden syrup,1,tbsp,1 tablespoon golden syrup
+recipe_06_041,porridge oats,175,g,175 g porridge oats
+recipe_06_042,rye flour,200,g,200 g rye flour
+recipe_06_042,wheat flour,200,g,200 g wheat flour
+recipe_06_042,salt,,,Salt to taste | Salt
+recipe_06_042,butter,40,g,40 g butter | 4 tbsp butter
+recipe_06_042,litres milk,0.25,,¼ litres milk
+recipe_06_042,potato,400,g,400 g potatoes
+recipe_06_042,bacon,100,g,100 g bacon
+recipe_06_042,smoked meat,400,g,400 g smoked meat
+recipe_06_042,onion,1,,1 onion
+recipe_06_042,pepper,,,Pepper
+recipe_06_042,marjoram,,,Marjoram
+recipe_06_042,parsley,,,Parsley
+recipe_06_042,shortening or oil,,,Shortening or oil for deep frying
+recipe_06_045,white granulated sugar,0.5,cup,½ cup (120 g) white granulated sugar
+recipe_06_045,egg,4,,4 eggs
+recipe_06_045,butter,0.75,cup,¾ cup (150 g) unsalted butter
+recipe_06_045,chocolate,0.75,cup,¾ cup (150 g) chocolate (suitable for melting)
+recipe_06_073,sheet puff pastry,1,,1 sheet puff pastry
+recipe_06_073,tomato,5,,5 tomatoes
+recipe_06_073,thyme,1,tsp,1 tsp thyme
+recipe_06_073,mustard powder,1,tsp,1 tsp mustard powder
+recipe_06_073,panko or fine dry breadcrumb,3,tbsp,3 tbsp panko or fine dry breadcrumbs
+recipe_06_073,freshly-grated parmesan,3,tbsp,3 tbsp freshly-grated Parmesan
+recipe_06_073,egg,1,,"1 egg, beaten"
+recipe_06_075,peeled and chopped apple,2,cup,2 cups peeled and chopped apple
+recipe_06_075,granulated sugar,1,cup,1 cup granulated sugar
+recipe_06_075,apple juice,0.5,cup,½ cup apple juice
+recipe_06_075,freshly-ground cinnamon,1,tsp,1 tsp freshly-ground cinnamon
+recipe_06_075,freshly-grated nutmeg,0.5,tsp,½ tsp freshly-grated nutmeg
+recipe_06_075,all-purpose flour,9.5,oz,9 ½ oz (about 2 cups) all-purpose flour
+recipe_06_075,baking powder,2,tsp,2 teaspoons baking powder
+recipe_06_075,salt,0.75,tsp,¾ teaspoon salt
+recipe_06_075,shortening,2.5,oz,2 ½ oz (about 6 Tbsp) shortening
+recipe_06_075,milk,0.75,cup,¾ cup milk
+recipe_06_075,canola oil,2,quart,2 quarts canola oil
+recipe_06_075,powdered sugar,,,Powdered sugar
+recipe_06_101,wheat flour,5,cup,5 cups (650 g / 1.4 lb) wheat flour
+recipe_06_101,salt,1,tsp,1 tsp salt
+recipe_06_101,ghee,2,tsp,2 tsp ghee
+recipe_06_101,sugar,2,tsp,2 tsp sugar
+recipe_06_101,yoghurt,1,cup,1 cup (275 g / 9.7 oz) yoghurt
+recipe_06_114,egg yolk,8,,8 egg yolks
+recipe_06_114,white sugar,2,cup,2 cups (300 g) white sugar
+recipe_06_114,butter,1,cup,1 cup (150 g) butter
+recipe_06_114,cake emulsifier,2,tbsp,2 tbsp cake emulsifier
+recipe_06_114,grated orange,50,g,50 g grated orange
+recipe_06_114,flour,2.5,cup,2½ cups (375 g) flour
+recipe_06_114,baking soda,1.5,tbsp,1½ tbsp baking soda
+recipe_06_114,whipped cream,100,g,100 g whipped cream
+recipe_06_114,pieces orange,10,,10 pieces oranges
+recipe_06_114,strawberry,100,g,"100 g strawberry, halved"
+recipe_06_114,kiwifruit,75,g,75 g kiwifruit
+recipe_06_123,flour,2,cup,2 cups flour
+recipe_06_123,baking powder,2,tsp,2 tsp baking powder
+recipe_06_123,salt,1,tsp,1 tsp salt
+recipe_06_123,shortening,2,tbsp,2 Tbsp shortening
+recipe_06_123,water,0.666667,cup,⅔ cup hot water
+recipe_06_124,flour,2,cup,2 cups flour
+recipe_06_124,baking powder,1,tbsp,1 tablespoon baking powder
+recipe_06_124,seasoning salt or table salt,1,tsp,1 teaspoon seasoning salt or table salt
+recipe_06_124,tap water,1,cup,1 cup hot tap water
+recipe_06_124,vegetable oil,,,Vegetable oil (to fry)
+recipe_06_135,white sugar,1,cup,1 cup white sugar
+recipe_06_135,egg,1,,1 egg
+recipe_06_135,shortening,0.75,cup,¾ cup shortening
+recipe_06_135,gluten-free all-purpose baking mix,1,package,1 package gluten-free all-purpose baking mix
+recipe_06_135,chinese five-spice powder,3,tsp,3 tsp Chinese five-spice powder
+recipe_06_157,day-old french bread,4,slice,"4 slices day-old French bread, cubed"
+recipe_06_157,garlic,2,clove,"2 cloves garlic, minced"
+recipe_06_157,olive oil,4,tbsp,4 tablespoons olive oil
+recipe_06_157,salt,,,Salt to taste
+recipe_06_198,buckwheat flour,1,cup,1 cup (135 g) buckwheat flour
+recipe_06_198,baking powder,1,tsp,1 tsp baking powder
+recipe_06_198,baking soda,1,tsp,1 tsp baking soda
+recipe_06_198,maple syrup,0.25,cup,¼ cup (60 ml/70 g) maple syrup
+recipe_06_198,unsweetened applesauce,0.25,cup,¼ cup (60 ml/65 g) unsweetened applesauce
+recipe_06_198,juice of lemon,,,Juice of ½ lemon
+recipe_06_198,grated fresh ginger,1,tbsp,1 tbsp (8 g) grated fresh ginger
+recipe_06_198,very ripe banana,3,,3 very ripe bananas (should have dark spots on the peel)
+recipe_06_198,roughly-chopped dark chocolate or chocolate chip,0.25,cup,¼ cup (30 g) roughly-chopped dark chocolate or chocolate chips
+recipe_07_000,all-purpose flour,3.5,cup,3½ cups (475 g/1.05 lb) all-purpose flour
+recipe_07_000,butter,2,stick,2 sticks (250 g/8.8 oz) unsalted butter
+recipe_07_000,caster sugar,1,cup,1 cup (225 g/7.9 oz) caster sugar
+recipe_07_000,ground ginger,2,tbsp,2 tablespoons ground ginger
+recipe_07_000,egg,2,,2 eggs
+recipe_07_000,milk,,,Milk as needed
+recipe_07_004,butter,2,cup,"2 cups butter, melted"
+recipe_07_004,dark molasses,2,cup,2 cups dark molasses
+recipe_07_004,dark brown sugar,1,lb,1 lb dark brown sugar
+recipe_07_004,cinnamon,2,tsp,2 tsp cinnamon
+recipe_07_004,little allspice,,,a little allspice
+recipe_07_004,ground clove,1,tsp,1 tsp ground cloves
+recipe_07_004,nutmeg,1,tsp,1 tsp nutmeg
+recipe_07_004,ground ginger,1,tbsp,1 tbsp ground ginger
+recipe_07_004,little black pepper,,,a little black pepper
+recipe_07_004,all-purpose flour,10,cup,10–12 cups all-purpose flour
+recipe_07_007,butter,110,g,110 g (4 oz) butter
+recipe_07_007,brown sugar,110,g,110 g (4 oz) brown sugar
+recipe_07_007,golden syrup,220,g,220 g (8 oz) golden syrup
+recipe_07_007,all-purpose flour,220,g,220 g (8 oz) all-purpose flour
+recipe_07_007,baking powder,5,ml,5 ml (1 level teaspoon) baking powder
+recipe_07_007,mixed spice,5,ml,5 ml (1 level teaspoon) mixed spice
+recipe_07_007,ground ginger,10,ml,10 ml (2 level teaspoon) ground ginger
+recipe_07_007,egg,2,,2 eggs
+recipe_07_007,milk,120,ml,120 ml (4 fluid oz) milk
+recipe_07_008,flourless cooking spray,,,Flourless cooking spray
+recipe_07_008,all-purpose flour,3.75,cup,"3¾ cups (500 g / 1.1 lb) all-purpose flour, plus extra for dusting"
+recipe_07_008,baking soda,2,tsp,2 teaspoons baking soda
+recipe_07_008,ground ginger,1.5,tsp,1½ teaspoons ground ginger
+recipe_07_008,ground allspice,1.5,tsp,1½ teaspoons ground allspice
+recipe_07_008,salt,1,tsp,1 teaspoon salt
+recipe_07_008,butter,1,stick,"1 stick (120 g / 4.2 oz) unsalted butter, at room temperature"
+recipe_07_008,tightly packed dark brown sugar,0.75,cup,¾ cup (150 g / 5.3 oz) tightly packed dark brown sugar
+recipe_07_008,honey,0.5,cup,½ cup (150 g / 5.3 oz) honey
+recipe_07_008,egg,2,,2 large eggs
+recipe_07_008,royal icing,,,Royal icing
+recipe_07_031,all-purpose flour,1,cup,1 cup (150 g) all-purpose flour
+recipe_07_031,salt,0.5,tsp,½ tsp (2.5 g) salt
+recipe_07_031,solid vegetable shortening,10,tbsp,10 tbsp (128 g) solid vegetable shortening
+recipe_07_031,egg,1,,1 egg
+recipe_07_031,distilled white vinegar,0.5,tsp,½ tsp (2.5 ml) distilled white vinegar
+recipe_07_031,water,2,tbsp,2 tbsp (30 ml) cold water
+recipe_07_032,butter,1,tbsp,1 tbsp butter
+recipe_07_032,granulated sugar,1,cup,1 cup granulated sugar | ¾ cup granulated sugar
+recipe_07_032,all-purpose flour,1.5,cup,1 ½ cups all-purpose flour
+recipe_07_032,baking powder,1,tsp,1 tsp baking powder
+recipe_07_032,salt,1,pinch,1 pinch salt
+recipe_07_032,milk,0.75,cup,¾ cup milk | ¾ cup milk
+recipe_07_032,egg,1,,1 egg
+recipe_07_032,bittersweet chocolate,3,oz,"3 oz bittersweet chocolate, melted"
+recipe_07_087,lard or oil,0.25,cup,¼ cup lard or oil
+recipe_07_087,salt,1,tsp,1 tsp salt
+recipe_07_087,milk,1,cup,1 cup milk
+recipe_07_087,baking powder,2,tsp,2 tsp baking powder
+recipe_07_087,white granulated sugar,0.5,cup,½ cup white granulated sugar | ½ cup white granulated sugar
+recipe_07_087,egg,3,,"3 eggs, beaten"
+recipe_07_087,flour,3,cup,3 cup flour
+recipe_07_087,raisin,2,cup,2 cup raisins
+recipe_07_087,water,2,cup,2 cup water
+recipe_07_087,lemon juice,1,tsp,1 tsp lemon juice
+recipe_07_087,tsp cinnamon,1,,1 scant tsp cinnamon
+recipe_07_087,cornstarch,,,Cornstarch
+recipe_07_100,coconut,1,,1 fresh coconut
+recipe_07_100,white sugar,65,g,65 g white sugar
+recipe_07_100,cassava starch,80,g,80 g cassava starch
+recipe_07_100,nutmeg,1,pinch,1 pinch nutmeg
+recipe_07_128,flour,2,cup,2 cups flour
+recipe_07_128,water,0.75,cup,¾ cup water
+recipe_07_128,salt,0.75,tsp,¾ teaspoon salt (optional)
+recipe_07_149,water,4,oz,4 ounces water
+recipe_07_149,milk,4,oz,4 ounces milk
+recipe_07_149,salt,1,tsp,1 teaspoon salt
+recipe_07_149,standard egg,1,,"1 standard egg, beaten"
+recipe_07_149,butter or margarine,2,tbsp,2 tablespoons softened butter or margarine | ¼ cup butter or margarine
+recipe_07_149,white granulated sugar,1,tbsp,1 tablespoon white granulated sugar
+recipe_07_149,bread flour,2.5,cup,2 ½ cups bread flour
+recipe_07_149,active dry yeast,2.25,tsp,2 ¼ teaspoons active dry yeast
+recipe_07_149,paprika,1,tsp,1 teaspoon paprika
+recipe_07_149,grated parmesan cheese,0.25,cup,¼ cup grated Parmesan cheese
+recipe_07_149,garlic powder,0.5,tsp,½ teaspoon garlic powder
+recipe_07_149,dried minced onion,0.5,tsp,½ teaspoon dried minced onion
+recipe_07_149,ground savory,0.125,tsp,⅛ teaspoon ground savory
+recipe_07_155,all-purpose flour,2,cup,2 cups (275 g/9.7 oz) all-purpose flour
+recipe_07_155,seedless raisin,0.666667,cup,⅔ cup (65 g/2.3 oz) seedless raisins (a handful more if you like them)
+recipe_07_155,packed dark brown sugar,0.666667,cup,⅔ cup (120 g/4.2 oz) packed dark brown sugar
+recipe_07_155,ground ginger,2.5,tsp,2½ teaspoons ground ginger
+recipe_07_155,ground cinnamon,2,tsp,2 teaspoons ground cinnamon
+recipe_07_155,ground clove,1,tsp,1 teaspoon ground cloves
+recipe_07_155,baking powder,1,tsp,1 teaspoon baking powder
+recipe_07_155,salt,0.5,tsp,½ teaspoon salt
+recipe_07_155,molasses,0.5,cup,½ cup (175 g/6.2 oz) molasses
+recipe_07_155,butter,6,tbsp,"6 tablespoons butter, melted"
+recipe_07_155,vanilla extract,2,tsp,2 teaspoons vanilla extract
+recipe_07_155,egg,1,,1 egg
+recipe_07_166,all-purpose flour,300,g,"300 g all-purpose flour, sifted"
+recipe_07_166,white granulated sugar,110,g,110 g white granulated sugar
+recipe_07_166,vanilla sugar,1,package,1 package vanilla sugar
+recipe_07_166,egg,1,,1 egg
+recipe_07_166,butter,150,g,150 g butter
+recipe_07_166,powdered sugar,125,g,125 g powdered sugar
+recipe_07_166,spoons water,2,,2 spoons water
+recipe_07_166,jam,2,tbsp,2 tablespoons jam
+recipe_07_170,pitted date,1,cup,1 cup (240 ml) pitted dates
+recipe_07_170,maraschino cherry,2,cup,2 cups (480 ml) maraschino cherries
+recipe_07_170,cherry juice,0.5,cup,½ cup (120 ml) cherry juice
+recipe_07_170,butter,1,cup,1 cup (240 ml) butter
+recipe_07_170,brown sugar,3,cup,3 cups (720 ml) brown sugar
+recipe_07_170,egg,5,,"5 large eggs, separated"
+recipe_07_170,milk,1,cup,1 cup (240 ml) milk
+recipe_07_170,vanilla,2,tsp,2 tsp vanilla
+recipe_07_170,flour,3.5,cup,3 ½ cups (830 ml) sifted flour
+recipe_07_170,baking powder,4,tsp,4 tsp baking powder
+recipe_07_170,clove,0.5,tsp,½ tsp cloves
+recipe_07_170,allspice,0.5,tsp,½ tsp allspice
+recipe_07_170,nutmeg,0.5,tsp,½ tsp nutmeg
+recipe_07_170,cinnamon,1,tsp,1 tsp cinnamon
+recipe_07_170,salt,1,tsp,1 tsp salt
+recipe_07_170,nut,2.5,cup,2 ½ cups (600 ml) chopped nuts
+recipe_07_184,masa,2,cup,"2 cups masa (masa harina, masa lista)"
+recipe_07_184,water,2,cup,2 cups water
+recipe_07_184,salt,1,tsp,1 teaspoon salt
+recipe_07_194,all-purpose flour,225,g,225 grams (1 cup) all-purpose flour
+recipe_07_194,salt,2.5,ml,2.5 ml (½ teaspoon) salt
+recipe_07_194,vegetable shortening,230,ml,230 ml (1 cup) cold vegetable shortening
+recipe_07_194,water,30,ml,30 ml (2 tablespoons) cold water (add 15 ml of water as needed)
+recipe_08_001,unbleached all-purpose flour,4,cup,4 cups (950 ml) unbleached all-purpose flour
+recipe_08_001,salt,2,tsp,2 teaspoons salt
+recipe_08_001,lard or vegetable shortening,2,tbsp,2 tablespoons lard or vegetable shortening
+recipe_08_001,water,1.5,cup,"1½ cups (360 ml) warm water, or more if needed"
+recipe_08_001,baking powder,4,tsp,"4 teaspoons baking powder (optional, for thicker and chewier tortillas)"
+recipe_08_003,cooked hominy grits,2,cup,2 cups cooked hominy grits
+recipe_08_003,cornmeal,1,cup,1 cup cornmeal
+recipe_08_003,baking powder,1,tbsp,1 tablespoon baking powder
+recipe_08_003,teaspoon salt,1,,1 scant teaspoon salt
+recipe_08_003,butter,2,tbsp,2 tablespoons butter
+recipe_08_003,standard egg,2,,2 standard eggs
+recipe_08_003,milk,1.5,cup,1 ½ cups milk
+recipe_08_003,sugar,3,tbsp,3 tablespoons sugar (optional)
+recipe_08_010,all-purpose flour,500,g,500 g all-purpose flour
+recipe_08_010,butter,125,g,125 g butter
+recipe_08_010,powdered sugar,190,g,190 g powdered sugar
+recipe_08_010,honey,1,tbsp,1 tablespoon honey
+recipe_08_010,egg,3,,3 eggs
+recipe_08_010,cinnamon,1,tsp,1 teaspoon cinnamon
+recipe_08_010,baking soda,1,tsp,1 teaspoon baking soda
+recipe_08_010,egg white,1,,1 egg white
+recipe_08_010,or more powdered sugar,150,g,150 g or more powdered sugar
+recipe_08_013,honey,2,tbsp,2 tbsp honey | Honey
+recipe_08_013,all-purpose flour,4,tbsp,4 tbsp all-purpose flour
+recipe_08_013,baking powder,0.5,tsp,½ tsp baking powder
+recipe_08_013,yeast,0.5,tsp,½ tsp yeast
+recipe_08_013,squeezed lemon juice,1,tbsp,1–2 tbsp freshly squeezed lemon juice (optional)
+recipe_08_013,lemon zest,,,Lemon zest (optional)
+recipe_08_013,whipped cream,,,Whipped cream
+recipe_08_013,berry,,,Berries
+recipe_08_013,ice cream,,,Ice cream
+recipe_08_013,maple syrup,,,Maple syrup
+recipe_08_031,milk,1,cup,1 cup (240 ml) whole milk
+recipe_08_031,butter,0.5,cup,½ cup (120 ml) butter
+recipe_08_031,vanilla extract,1,tsp,1 tsp (5 ml) vanilla extract
+recipe_08_031,cake flour or,2,cup,"2 cups (480 ml) cake flour or, 4 T (60 ml) cornstarch and enough all-purpose flour to equal 2 cups"
+recipe_08_031,baking powder,2,tsp,2 tsp (10 ml) baking powder
+recipe_08_031,salt,1,pinch,1 pinch of salt
+recipe_08_031,egg,4,,4 large eggs
+recipe_08_031,white granulated sugar,2,cup,2 cups (480 ml) white granulated sugar
+recipe_08_085,wheat flour,1,lb,1 pound (450 g) wheat flour
+recipe_08_085,salt,0.5,tsp,½ teaspoon salt
+recipe_08_085,oil,3,tbsp,3 tablespoons oil
+recipe_08_085,water,,,Water
+recipe_08_085,ghee,1.5,tsp,1 ½ teaspoons ghee (for serving)
+recipe_08_104,cake flour,1,lb,1 lb cake flour
+recipe_08_104,salt,1,pinch,1 pinch of salt
+recipe_08_104,baking powder,0.5,tsp,½ tsp baking powder
+recipe_08_104,egg,3,,3 eggs
+recipe_08_104,sultanas or golden raisin,4,oz,4 oz sultanas or golden raisins
+recipe_08_104,white granulated sugar,6,oz,6 oz white granulated sugar
+recipe_08_104,butter,6,oz,6 oz butter
+recipe_08_104,citrus peel,2,oz,2 oz citrus peel
+recipe_08_104,dried cherry,2,oz,2 oz dried cherries
+recipe_08_107,all-purpose flour,3,cup,3 cups all-purpose flour
+recipe_08_107,baking powder,1,tbsp,1 tablespoon baking powder
+recipe_08_107,baking soda,1,tsp,1 teaspoon baking soda
+recipe_08_107,white sugar,0.125,cup,⅛ cup white sugar
+recipe_08_107,salt,1,tsp,1 teaspoon salt
+recipe_08_107,egg,1,,"1 egg, lightly beaten"
+recipe_08_107,buttermilk,2,cup,2 cups buttermilk
+recipe_08_107,butter,0.25,cup,"¼ cup butter, melted"
+recipe_08_137,white wheat flour,1,kg,1 kg white wheat flour
+recipe_08_137,baking powder,10,g,10 g baking powder (optional)
+recipe_08_137,white granulated sugar,2,tbsp,2–3 tbsp white granulated sugar (or to taste)
+recipe_08_137,leveled tbsp salt,1,,1 leveled tbsp salt
+recipe_08_137,water,2.25,cup,2¼ cups of water
+recipe_08_137,canola oil,,,Canola oil
+recipe_08_137,butter,200,g,"200 g butter, soft margarine, or shortening"
+recipe_08_137,hard-boiled egg,10,,10 hard-boiled eggs
+recipe_08_159,sheet of puff pastry,1,,1 sheet of puff pastry
+recipe_08_159,plain flour,1,tbsp,1 tbsp plain flour
+recipe_08_159,butter,1,tbsp,1 tbsp butter
+recipe_08_159,milk,250,ml,250 ml milk
+recipe_08_159,diced ham,200,g,200 g diced ham
+recipe_08_159,grated cheese,150,g,"150 g grated cheese (Dubliner Cheese recommended, can be substituted)"
+recipe_08_159,egg,1,,1 egg
+recipe_08_171,water,0.5,cup,½ cup lukewarm water
+recipe_08_171,vegetable oil,0.5,cup,½ cup vegetable oil (preferably canola oil)
+recipe_08_171,soft margarine or butter,100,g,100 g soft margarine or butter
+recipe_08_171,wheat flour,3,cup,3 cups wheat flour
+recipe_08_171,baking powder or dried yeast,1,tbsp,1 tbsp baking powder or dried yeast
+recipe_08_171,light brown sugar,1,tsp,1 tsp light brown sugar
+recipe_08_171,salt,2,tsp,2 tsp salt
+recipe_08_171,sesame seed,2,tbsp,2 tbsp sesame seeds
+recipe_08_171,black cumin,1,tsp,1 tsp black cumin (Nigella sativa) (optional)
+recipe_08_171,dried marjoram,10,g,"10 g dried marjoram, za'atar or oregano (optional)"
+recipe_08_171,ground mahaleb cherry kernel,0.75,tsp,¾ tsp ground Mahaleb cherry (Prunus mahaleb) kernels (optional)
+recipe_08_171,egg yolk,2,,"2 egg yolks (for basting), beaten"
+recipe_08_188,boiling water,500,ml,500 ml boiling water
+recipe_08_188,short-grain white rice,300,ml,300 ml short-grain white rice
+recipe_08_188,milk,900,ml,900 ml milk | 100 ml milk
+recipe_08_188,salt,1.5,tsp,1½ tsp salt | 1½ tsp salt | ¼ tsp salt (optional)
+recipe_08_188,water,200,ml,200 ml cold water
+recipe_08_188,rye flour,350,ml,350 ml rye flour
+recipe_08_188,wheat flour,150,ml,150 ml wheat flour
+recipe_08_188,butter,50,g,"50 g butter | 50 g butter, softened"
+recipe_08_188,hard-boiled egg,2,,"2 hard-boiled eggs, chopped"
+recipe_08_188,cottage cheese,0.5,can,½ can (125 g) cottage cheese (optional)
+recipe_09_006,fine semolina,450,g,450 g fine semolina
+recipe_09_006,salt,1,tbsp,1 tbsp salt
+recipe_09_006,water,240,g,240 g warm water
+recipe_09_006,sunflower oil,30,g,30 g sunflower oil
+recipe_09_009,water,0.5,cup,½ cup warm water
+recipe_09_009,active dry yeast,1,packet,1 packet (¼ oz) active dry yeast
+recipe_09_009,white granulated sugar,1,tbsp,1 Tbsp white granulated sugar
+recipe_09_009,egg,3,,3 eggs | 3 eggs
+recipe_09_009,flour,2,cup,"2 cups flour, plus more to dust counter top, hands, etc."
+recipe_09_009,feta cheese,8,oz,"8 oz feta cheese, grated or cut into small pieces"
+recipe_09_009,smoked provolone cheese,12,oz,"12 oz smoked provolone cheese, grated or cut into small pieces"
+recipe_09_009,grated parmesan cheese,2,oz,"2 oz grated Parmesan cheese, grated or cut into small pieces"
+recipe_09_021,all-purpose wheat flour,4,cup,4 cup of all-purpose wheat flour
+recipe_09_021,water,2.25,cup,2¼ cup of water
+recipe_09_021,salt,1,tbsp,1 tbsp salt
+recipe_09_021,ghee or melted butter,200,g,200 g ghee or melted butter
+recipe_09_021,black cumin,3,tbsp,3 tbsp black cumin (Nigella sativa)
+recipe_09_025,pre-baked whole-grain pizza shell,1,,1 pre-baked whole-grain pizza shell
+recipe_09_025,tomato pasta sauce,0.25,cup,¼ cup tomato pasta sauce
+recipe_09_025,shredded pizza cheese,1,cup,1 cup shredded pizza cheese
+recipe_09_025,cubed cooked chicken breast,0.5,cup,½ cup cubed cooked chicken breast (optional)
+recipe_09_025,red bell pepper,1,,"1 red bell pepper, diced"
+recipe_09_031,sorghum or millet flour,2,cup,2 cups sorghum or millet flour
+recipe_09_031,salt,1,tsp,1 teaspoon salt
+recipe_09_031,water,2,cup,2 cups warm water
+recipe_09_031,active dry yeast,0.5,tsp,"½ teaspoon active dry yeast (optional, for fermentation)"
+recipe_09_031,vegetable oil,,,Vegetable oil
+recipe_09_051,salt,1,tsp,1 tsp salt
+recipe_09_051,water,2.5,cup,2½–3 cups lukewarm water (or enough for kneading dough)
+recipe_09_051,dried yeast,1,tsp,1 tsp dried yeast
+recipe_09_051,white granulated sugar,3,tsp,3 tsp white granulated sugar
+recipe_09_051,white,3,cup,"3 cups white, all-purpose wheat flour (optional: try using some sorghum flour)"
+recipe_09_051,vegetable oil or other fat,2,tbsp,2 tbsp vegetable oil or other fat
+recipe_09_051,black cumin,1,tsp,1 tsp black cumin (Nigella sativa; optional)
+recipe_09_072,fine wheat flour,2,lb,2 lb fine wheat flour
+recipe_09_072,salt,0.5,oz,½ oz salt
+recipe_09_072,butter,2,oz,2 oz butter
+recipe_09_072,egg,1,,1 egg
+recipe_09_072,milk,1,pint,1 pint warm milk
+recipe_09_072,yeast,1,oz,1 oz yeast
+recipe_09_072,caster sugar,1,tsp,1 teaspoon caster sugar
+recipe_09_073,self raising flour,400,g,400 g self raising flour
+recipe_09_073,baking powder,1,tsp,1 tsp baking powder
+recipe_09_073,white sugar,1,cup,1 cup white sugar
+recipe_09_073,oil,1,cup,1 cup oil
+recipe_09_073,egg,4,,4 eggs
+recipe_09_073,juice of 2 lemon,,,the juice of 2 lemons
+recipe_09_073,powdered sugar,,,Powdered sugar
+recipe_09_073,pure vanilla extract,,,Pure vanilla extract
+recipe_09_075,semolina,3,tbsp,3 tbsp semolina
+recipe_09_075,water,2.5,cup,"2½ cups lukewarm water, divided | 1 cup cold water"
+recipe_09_075,wheat flour or sorghum flour,3,cup,3 cup of wheat flour or sorghum flour
+recipe_09_075,rock salt,1,tsp,1 tsp rock salt
+recipe_09_075,dried yeast,2,tsp,2 tsp dried yeast
+recipe_09_075,dab of margarine or vegetable oil,,,Dab of margarine or vegetable oil for greasing pan
+recipe_09_076,white flour,500,g,500 g white flour
+recipe_09_076,semolina,2,tbsp,2 tbsp semolina
+recipe_09_076,instant dried yeast,2,tsp,2 tsp instant dried yeast
+recipe_09_076,sugar,1,tsp,1 tsp sugar
+recipe_09_076,salt,1,tsp,1 tsp salt
+recipe_09_076,water,1,l,1 litre (4¼ cups) water
+recipe_09_083,self-raising flour,340,g,340 g (1 ½ cups / 12 oz) self-raising flour
+recipe_09_083,oatmeal,340,g,340 g (1 ½ cups / 12 oz) oatmeal
+recipe_09_083,caster sugar,220,g,220 g (1 cup or 8 oz) caster sugar
+recipe_09_083,powdered ginger,1,tbsp,1 tbsp powdered ginger
+recipe_09_083,bicarbonate of soda,1,tsp,1 tsp bicarbonate of soda (optional)
+recipe_09_083,tin golden syrup,440,g,440 g (2 cups / 16 oz / 1 lb) tin golden syrup (Tate & Lyle's brand preferred)
+recipe_09_083,hard margarine,220,g,220 g (1 cup / 8 oz) hard margarine
+recipe_09_084,butter,0.5,lb,"½ lb (225 g) butter, at room temperature | ½ lb (225 g) butter, at room temperature"
+recipe_09_084,white granulated sugar,2,cup,2 cups (480 g) white granulated sugar | 1 cup (240 g) white granulated sugar
+recipe_09_084,all-purpose flour,3.5,cup,3½ cups (525 g) all-purpose flour
+recipe_09_084,baking powder,3.5,tsp,3½ tsp baking powder
+recipe_09_084,salt,0.5,tsp,½ tsp salt
+recipe_09_084,milk,1,cup,1 cup (240 ml) milk
+recipe_09_084,egg white,8,,8 egg whites
+recipe_09_084,egg yolk,8,,8 egg yolks
+recipe_09_084,raisin,1,cup,"1 cup (240 g) raisins, seeded and coarsely chopped"
+recipe_09_084,pecan,1,cup,"1 cup (240 g) pecans, chopped"
+recipe_09_084,shredded dried coconut,0.5,cup,½ cup (120 g) shredded dried coconut
+recipe_09_084,bourbon or grape juice,0.25,cup,¼ cup bourbon or grape juice
+recipe_09_084,candied cherry,1,cup,1 cup candied cherries
+recipe_09_085,clove,10,,"10 whole cloves, ground"
+recipe_09_085,cardamom seed,10,,"10 cardamom seeds, ground"
+recipe_09_085,nutmeg powder,2,tsp,2 teaspoon nutmeg powder
+recipe_09_085,cinnamon powder,1,tsp,1 teaspoon cinnamon powder
+recipe_09_085,vanilla powder,1,tsp,1 teaspoon vanilla powder
+recipe_09_085,egg yolk,10,,10 egg yolks
+recipe_09_085,egg white,4,,4 egg whites
+recipe_09_085,castor sugar,125,g,125 g castor sugar
+recipe_09_085,sweetened condensed milk,195,g,195 g sweetened condensed milk
+recipe_09_085,butter,500,g,500 g butter
+recipe_09_085,cake flour,125,g,125 g cake flour
+recipe_09_098,boiled and mashed russet potato,8,cup,"8 cups boiled and mashed russet potatoes, still hot"
+recipe_09_098,butter,0.5,cup,½ cup melted butter
+recipe_09_098,unbleached flour,3,cup,3 cups unbleached flour
+recipe_09_098,granulated sugar,2,tbsp,2 tablespoons granulated sugar
+recipe_09_098,salt,2,tsp,2 teaspoons salt
+recipe_09_098,cream,1,cup,1 cup cream
+recipe_09_101,all-purpose flour,2,cup,2 cups all-purpose flour
+recipe_09_101,granulated sugar,0.5,cup,½ cup granulated sugar
+recipe_09_101,butter,0.5,cup,"½ cup unsalted butter, softened"
+recipe_09_101,egg,2,,2 eggs
+recipe_09_101,baking powder,1,tsp,1 tsp baking powder
+recipe_09_101,salt,0.5,tsp,½ tsp salt
+recipe_09_101,milk,0.5,cup,½ cup milk
+recipe_09_101,vanilla extract,1,tsp,1 tsp vanilla extract
+recipe_09_101,zest of 1 lemon,,,Zest of 1 lemon
+recipe_09_101,powdered sugar,0.5,cup,½ cup powdered sugar (for glaze)
+recipe_09_101,juice of 1 lemon,,,Juice of 1 lemon (for glaze)
+recipe_09_106,butter,280,g,"280 g (9.9 oz/2¼ sticks) unsalted butter, plus extra for greasing"
+recipe_09_106,superfine sugar,280,g,280 g (9.9 oz/1¼ cups) superfine sugar
+recipe_09_106,standard egg,5,,5 standard eggs
+recipe_09_106,zest and juice of 1 lemon,,,Zest and juice of 1 lemon
+recipe_09_106,self-raising flour,300,g,300 g (11 oz/2¼ cups) self-raising flour
+recipe_09_106,baking powder,1.5,tsp,1½ teaspoons baking powder
+recipe_09_106,powdered sugar,150,g,150 g (5.3 oz/1¼ cups) powdered sugar
+recipe_09_106,juice of lemon,,,Juice of ½ lemon
+recipe_09_112,digestive biscuit,8,,8 digestive biscuits (plain/tea biscuits)
+recipe_09_112,imperial tbsp butter,2,,2 imperial tbsp (36 ml / 2.4 US tbsp) butter
+recipe_09_112,tin sweetened condensed milk,1,,1 tin (300 ml) sweetened condensed milk
+recipe_09_112,lemon,1,,"1–2 lemons, zested and juiced"
+recipe_09_112,egg yolk,1,,1 egg yolk
+recipe_09_112,egg white,3,,3 egg whites
+recipe_09_112,imperial tbsp caster sugar,6,,6 imperial tbsp (108 ml / 7.2 US tbsp) caster sugar
+recipe_09_113,baked vegan pie crust,1,,1 baked vegan pie crust
+recipe_09_113,white granulated sugar,1.25,cup,1¼ cup white granulated sugar | ½ cup white granulated sugar
+recipe_09_113,cornstarch,0.5,cup,½ cup cornstarch
+recipe_09_113,agar,0.25,tsp,¼ teaspoon agar
+recipe_09_113,salt,0.25,tsp,¼ teaspoon salt
+recipe_09_113,non-dairy milk,1.25,cup,1 ¼ cup non-dairy milk
+recipe_09_113,water,1,cup,1 cup cold water
+recipe_09_113,lemon juice,0.75,cup,¾ cup fresh lemon juice | ¾ teaspoons lemon juice
+recipe_09_113,lemon zest,1.5,tbsp,1 ½ tablespoons lemon zest
+recipe_09_113,turmeric,0.125,tsp,⅛ teaspoons turmeric
+recipe_09_113,tapioca starch,9,tsp,9 teaspoons tapioca starch
+recipe_09_113,potato starch,9,tsp,9 teaspoons potato starch
+recipe_09_113,baking powder,1.5,tsp,1 ½ teaspoon baking powder
+recipe_09_113,guar gum,0.75,tsp,¾ teaspoons guar gum
+recipe_09_113,2 tablespoons cold water,0.5,cup,½ cup + 2 tablespoons cold water
+recipe_09_114,ready-made puff pastry,375,g,375 g (12 oz) ready-made puff pastry
+recipe_09_114,egg,1,,"1 egg , beaten | 1 whole egg"
+recipe_09_114,tablespoons icing sugar,2,,2 level tablespoons icing sugar
+recipe_09_114,egg yolk,3,,3 egg yolks
+recipe_09_114,castor sugar,75,g,75 g (4 Tbsp) castor sugar
+recipe_09_114,milk,275,ml,275 ml (1¼ cups) milk
+recipe_09_114,plain flour,40,g,40 g (4 Tbsp) plain (all-purpose) flour
+recipe_09_114,lemon,3,,"3 large lemons, zested and juiced"
+recipe_09_117,milk,0.333333,cup,⅓ cup (80 ml) milk
+recipe_09_117,vegetable oil,0.25,cup,¼ cup (60 ml) vegetable oil
+recipe_09_117,nonfat lemon yogurt,0.666667,cup,⅔ cup (160 ml) nonfat lemon yogurt
+recipe_09_117,egg,1,,1 egg
+recipe_09_117,all-purpose flour,1.75,cup,1 ¾ cups (300 g) all-purpose flour
+recipe_09_117,white granulated sugar,0.25,cup,¼ cup (60 g) white granulated sugar
+recipe_09_117,poppy seed,2,tbsp,2 tbsp poppy seeds
+recipe_09_117,lemon zest,1,tbsp,1 tbsp lemon zest
+recipe_09_117,lemon extract,0.25,tsp,¼ tsp lemon extract
+recipe_09_117,baking powder,2.5,tsp,2½ tsp baking powder
+recipe_09_117,baking soda,0.5,tsp,½ tsp baking soda
+recipe_09_117,salt,0.5,tsp,½ tsp salt
+recipe_09_117,confectioners' sugar,0.5,cup,½ cup (120 g) confectioners' sugar
+recipe_09_117,lemon juice,2.5,tsp,2 ½ tsp lemon juice
+recipe_09_119,butter,1,tbsp,"1 tablespoon butter, softened, for greasing pan | 16 tablespoons unsalted butter, softened"
+recipe_09_119,flour,1,tbsp,1 tablespoon flour for dusting pan
+recipe_09_119,cake flour,1.5,cup,1½ cups cake flour
+recipe_09_119,baking powder,1,tsp,1 teaspoon baking powder
+recipe_09_119,salt,0.5,tsp,½ teaspoon salt
+recipe_09_119,white sugar,1.25,cup,1¼ cups white sugar
+recipe_09_119,grated zest from 2 medium lemon,2,tbsp,2 tablespoons grated zest from 2 medium lemons
+recipe_09_119,juice from same 2 lemon,2,tsp,2 teaspoons juice from same 2 lemons
+recipe_09_119,egg,4,,4 large eggs
+recipe_09_119,vanilla extract,1.5,tsp,1½ teaspoons vanilla extract
+recipe_09_119,sugar,0.5,cup,½ cup sugar
+recipe_09_119,juice from 1 2 medium lemon,0.25,cup,¼ cup juice from 1–2 medium lemons
+recipe_09_124,granulated sugar,1,cup,1 cup (225 g/7.9 oz) granulated sugar
+recipe_09_124,flour,3,tbsp,3 tablespoons flour
+recipe_09_124,lemon,1,,"1 lemon, zested and juiced"
+recipe_09_124,egg,2,,"2 eggs, separated"
+recipe_09_124,butter,1,tbsp,1 tablespoon butter
+recipe_09_124,salt,1,pinch,1 pinch of salt
+recipe_09_124,milk,1,cup,1 cup (250 ml/8.5 oz) milk
+recipe_09_125,all-purpose flour,2,cup,2 cups (480 ml) all-purpose flour | ¼ cup (60 ml) all-purpose flour
+recipe_09_125,powdered sugar,0.75,cup,"¾ cup (180 ml) powdered sugar | Powdered sugar, as needed"
+recipe_09_125,margarine,1,cup,1 cup (240 ml/g) margarine (softened)
+recipe_09_125,egg,4,,4 eggs
+recipe_09_125,lemon juice,0.333333,cup,⅓ cup (80 ml) lemon juice
+recipe_09_125,white sugar,1.5,cup,1 ½ cup (360 ml) white sugar
+recipe_09_125,baking soda,1,tsp,1 teaspoon (5 ml) baking soda
+recipe_09_125,grated lemon peel,1,tbsp,1 tablespoon (15 ml) grated lemon peel (zest)
+recipe_09_154,mascarpone cheese or plain cream cheese,500,g,500 g mascarpone cheese or plain cream cheese
+recipe_09_154,lime,4,,4 limes (preferably unwaxed)
+recipe_09_154,ginger nut biscuit,200,g,"200 g ginger nut biscuits, crushed or ground in a food processor"
+recipe_09_154,butter,50,g,50 g butter
+recipe_09_154,icing sugar,,,Icing sugar to taste
+recipe_09_177,active dry yeast,2,package,2 packages (4½ tsp) active dry yeast
+recipe_09_177,water,0.25,cup,¼ cup lukewarm water
+recipe_09_177,crushed saffron thread,0.5,tsp,½ tsp crushed (¼ tsp powdered) saffron threads
+recipe_09_177,half and half,0.75,cup,"¾ cup (180 ml) half and half, lukewarm"
+recipe_09_177,butter,0.5,cup,½ cup (120 g) melted butter
+recipe_09_177,egg,2,,"2 eggs, beaten"
+recipe_09_177,white granulated sugar,0.75,cup,¾ cup (180 g) white granulated sugar
+recipe_09_177,salt,1,tsp,1 tsp salt
+recipe_09_177,all-purpose flour,4,cup,4–5 cups sifted all-purpose flour
+recipe_09_177,raisins to decorate,,,Raisins to decorate
+recipe_09_179,caster sugar,1,cup,1 cup caster sugar
+recipe_09_179,white vegetable shortening or butter,1,cup,1 cup white vegetable shortening or butter
+recipe_09_179,dark molasses,1,cup,1 cup dark molasses
+recipe_09_179,egg,2,,2 eggs
+recipe_09_179,flour,4,cup,4 cups sifted flour (not self-raising)
+recipe_09_179,bicarbonate of soda,1,tsp,1 teaspoon of bicarbonate of soda
+recipe_09_179,cinnamon,2,tsp,2 teaspoons cinnamon
+recipe_09_179,ginger,1,tsp,1 teaspoon ginger
+recipe_09_184,all-purpose flour,1,cup,1 cup all-purpose flour
+recipe_09_184,semolina flour,1,cup,1 cup semolina flour
+recipe_09_184,sugar,1,tsp,1 tsp sugar
+recipe_09_184,salt,,,Salt
+recipe_09_184,instant yeast,0.25,tsp,¼ tsp instant yeast
+recipe_09_184,water,1.5,cup,1 ½ cups warm water
+recipe_09_184,vegetable oil,,,Vegetable oil
+recipe_09_185,finely-chopped pistachio,0.5,lb,½ lb (250 g) finely-chopped pistachios
+recipe_09_185,sugar,0.25,lb,¼ lb sugar | ¼ lb sugar
+recipe_09_185,rose water,1,tbsp,1 tbsp rose water
+recipe_09_185,finely-chopped walnut,0.5,lb,½ lb (250 g) finely-chopped walnuts
+recipe_09_185,ground cinnamon,1,tbsp,1 tbsp ground cinnamon
+recipe_09_185,pitted date,1,lb,"1 lb (500 g) pitted dates, chopped"
+recipe_09_185,teacup water,0.5,,½ teacup water
+recipe_09_185,butter,,,Butter (optional) | ½ lb (250 g) unsalted butter (Normandy butter is best)
+recipe_09_185,plain white flour,1,lb,1 lb (500 g) plain white flour (up to a quarter of the flour may be replaced with fine semolina)
+recipe_09_185,white sugar,2,tbsp,2 tbsp white sugar
+recipe_09_185,salt,1,pinch,1 pinch of salt (optional)
+recipe_09_185,baking powder,,,Baking powder (optional)
+recipe_09_185,rose water or orange flower water,1,tbsp,1–2 tbsp rose water or orange flower water
+recipe_09_185,water or milk,2,tbsp,2 tbsp water or milk
+recipe_09_185,icing sugar,,,Icing sugar
+recipe_09_197,egg,4,,4 eggs
+recipe_09_197,white granulated sugar,100,g,100 g white granulated sugar
+recipe_09_197,salt,1,pinch,1 pinch of salt
+recipe_09_197,all-purpose flour,100,g,100 g all-purpose flour
+recipe_09_197,baking powder,1,tsp,1 teaspoon baking powder
+recipe_09_197,grated zest of 1 lemon,,,grated zest of 1 lemon
+recipe_09_197,butter,75,g,75 g melted butter
+recipe_10_007,milk,250,ml,250 ml (1 cup) cold milk
+recipe_10_007,salt,0.333333,tsp,⅓ teaspoon salt
+recipe_10_007,barley flour,250,ml,250–330 ml (1–1½ cups) barley flour
+recipe_10_010,handful cornmeal,1,,1 handful cornmeal
+recipe_10_010,spoonful unsalted butter,1,,"1 spoonful unsalted butter, softened"
+recipe_10_010,cupful lukewarm water,1,,1 cupful lukewarm water
+recipe_10_013,white all-purpose wheat flour,1,kg,1 kg white all-purpose wheat flour
+recipe_10_013,white granulated sugar,0.5,cup,½ cup white granulated sugar
+recipe_10_013,dried yeast,2,tsp,2 tsp dried yeast
+recipe_10_013,salt,1,tbsp,1 tbsp salt
+recipe_10_013,water,2,cup,2–3 cups lukewarm water (or such as is sufficient for kneading dough)
+recipe_10_013,vegetable oil,,,Vegetable oil (sufficient for lining skillet)
+recipe_10_013,butter or margarine,200,g,200 g melted butter or margarine
+recipe_10_015,ground almonds or almond meal,300,g,300 g ground almonds or almond meal
+recipe_10_015,white granulated sugar,250,g,250 g white granulated sugar
+recipe_10_015,lemon juice,1,tbsp,1 tbsp lemon juice
+recipe_10_015,egg white,2,,2 egg whites
+recipe_10_015,drops almond essence,1,,1–2 drops almond essence
+recipe_10_015,vanilla essence,,,Vanilla essence
+recipe_10_015,almond,,,Whole almonds for decoration
+recipe_10_015,rice paper,,,Rice paper
+recipe_10_019,box yellow cake mix,1,,1 box (15 oz / 430 g) yellow cake mix
+recipe_10_019,mandarin orange,1,can,1 can (11 oz / 312 g) mandarin oranges
+recipe_10_019,egg,3,,3 eggs
+recipe_10_019,box instant vanilla pudding mix,1,,1 box (5.1 oz / 144 g) instant vanilla pudding mix
+recipe_10_019,crushed pineapple,1,can,1 can (20 oz / 567 g) crushed pineapple
+recipe_10_019,container coolwhip or other whipped topping,1,,1 container (12 oz / 340 g) CoolWhip or other whipped topping
+recipe_10_050,almond meal,5,oz,5 oz (150 g) almond meal
+recipe_10_050,cake flour,2.25,oz,2¼ oz (70 g) cake flour
+recipe_10_050,superfine sugar,8,oz,8 oz (250 g) superfine sugar | 5 oz (150 g) superfine sugar
+recipe_10_050,egg white,8,oz,8 oz (250 g) egg whites
+recipe_10_055,butter,75,g,75 g butter
+recipe_10_055,white granulated sugar,125,g,125 g white granulated sugar | 1 tablespoon white granulated sugar
+recipe_10_055,vanilla sugar,1,packet,1 packet vanilla sugar
+recipe_10_055,egg,4,,4 eggs
+recipe_10_055,flour,100,g,100 g flour
+recipe_10_055,baking powder,1,tsp,1 teaspoon baking powder
+recipe_10_055,ground almond,100,g,100 g ground almonds
+recipe_10_055,jam,3,tbsp,3 tablespoons jam
+recipe_10_055,few drops almond flavor,,,a few drops almond flavor
+recipe_10_055,water,3,tbsp,3 tablespoons water
+recipe_10_055,no-cook pectin,2,packet,2 packets of no-cook pectin
+recipe_10_055,whipping cream,600,ml,"600 ml whipping cream | 200 ml whipping cream, whipped"
+recipe_10_055,marzipan,75,g,75 g marzipan | 350 g marzipan
+recipe_10_055,almond,50,g,50 g chopped almonds
+recipe_10_055,powdered sugar,50,g,50 g powdered sugar
+recipe_10_055,starch-based creamer,,,starch-based creamer
+recipe_10_055,milk chocolate couverture,50,g,50 g whole milk chocolate couverture
+recipe_10_056,marzipan,150,g,150 g marzipan
+recipe_10_056,butter,150,g,150 g butter
+recipe_10_056,egg,3,,3 eggs
+recipe_10_056,milk,100,ml,100 ml milk
+recipe_10_056,flour,100,g,100 g flour
+recipe_10_056,white granulated sugar,100,g,100 g white granulated sugar
+recipe_10_056,fine oatmeal,100,g,100 g fine oatmeal
+recipe_10_056,baking soda,2,tsp,2 teaspoons baking soda
+recipe_10_056,bags of vanilla sugar,2,,2 bags of vanilla sugar
+recipe_10_080,all-purpose flour,,,All-purpose flour
+recipe_10_080,sugar,,,Sugar
+recipe_10_080,butter or margarine,,,Butter or margarine
+recipe_10_080,beaten egg or egg yolk,,,Beaten egg or egg yolk
+recipe_10_080,milk or cream,,,Milk or cream
+recipe_10_080,chocolate,,,Chocolate
+recipe_10_080,butter,,,Butter
+recipe_10_080,cream,,,"Cream, warmed"
+recipe_10_080,slivered almond,,,Slivered almonds
+recipe_10_080,roasted seed,,,Roasted seeds
+recipe_10_080,sliced date,,,Sliced dates
+recipe_10_080,other topping,,,"Other toppings, as desired"
+recipe_10_121,nonstick cooking spray,,,Nonstick cooking spray
+recipe_10_121,ibarra or semisweet chocolate,3,oz,3 ounce Ibarra or semisweet chocolate
+recipe_10_121,unsweetened chocolate,3,oz,3 ounces unsweetened chocolate
+recipe_10_121,cake flour,2,cup,2 cups cake flour
+recipe_10_121,baking powder,2,tsp,2 teaspoons baking powder
+recipe_10_121,salt,0.5,tsp,½ teaspoon salt
+recipe_10_121,cinnamon,1,tsp,"1 teaspoon cinnamon (increase to 2 teaspoons if using the semisweet chocolate) | Cinnamon, unsweetened cocoa, and confectioner's sugar, optional toppings"
+recipe_10_121,butter,1,cup,"1 cup (2 sticks) butter, softened"
+recipe_10_121,plus 2 white granulated tablespoons sugar,1,cup,1 cup plus 2 white granulated tablespoons sugar
+recipe_10_121,vanilla,1,tsp,1 teaspoon vanilla
+recipe_10_121,egg,4,,4 large eggs
+recipe_10_121,milk,1,cup,1 cup milk
+recipe_10_121,mocha buttercream,,,Mocha Buttercream
+recipe_10_131,egg,1,,1 egg
+recipe_10_131,honey or maple syrup,1,tbsp,1 tablespoon honey or maple syrup
+recipe_10_131,milk,2,tbsp,2 tablespoons milk
+recipe_10_131,bread crumb,3,tbsp,3 tablespoons bread crumbs
+recipe_10_133,granulated sugar,4,tbsp,4 Tbsp granulated sugar
+recipe_10_133,flour,4,tbsp,4 Tbsp flour
+recipe_10_133,baking cocoa,4,tbsp,4 Tbsp baking cocoa
+recipe_10_133,egg,1,,1 egg
+recipe_10_133,milk,3,tbsp,3 Tbsp milk
+recipe_10_133,vegetable oil,3,tbsp,3 Tbsp vegetable oil (soybean or sunflower oils work best)
+recipe_10_133,vanilla extract,0.5,tsp,½–1 teaspoon vanilla extract
+recipe_10_133,chocolate chip,3,tbsp,3 Tbsp chocolate chips (optional)
+recipe_10_153,scalded milk,1,pint,1 pint (570 ml) scalded milk
+recipe_10_153,salt,0.5,tsp,½ teaspoon salt
+recipe_10_153,butter,2,tbsp,2 tablespoons butter
+recipe_10_153,water,4,tbsp,4 tablespoons cold water
+recipe_10_153,bread flour,2.5,tbsp,2 ½ tablespoons bread flour
+recipe_10_153,dry toast,6,slice,6 slices dry toast
+recipe_10_161,english muffin,4,,4 English muffins
+recipe_10_161,pizza sauce,1,cup,1 cup pizza sauce (store-bought)
+recipe_10_161,pepperoni,1,package,1 package pepperoni
+recipe_10_161,mozzarella cheese,2,cup,2 cups mozzarella cheese
+recipe_10_162,high protein flour,275,g,275 grams high protein flour
+recipe_10_162,instant yeast,2,tsp,2 teaspoons instant yeast
+recipe_10_162,salt,1,tsp,1 teaspoon salt
+recipe_10_162,oregano powder,0.5,tsp,½ teaspoons oregano powder
+recipe_10_162,rosemary powder,0.5,tsp,½ teaspoons rosemary powder
+recipe_10_162,thyme,0.5,tsp,½ teaspoons thyme
+recipe_10_162,water,175,ml,175 ml water
+recipe_10_163,english muffin,6,,"6 large English muffins, split and buttered"
+recipe_10_163,grated parmesan cheese,,,Grated Parmesan cheese
+recipe_10_163,shredded cheddar cheese,1.5,cup,1½ cups (6 ounces) shredded cheddar cheese
+recipe_10_163,frankfurter,6,,6 frankfurters
+recipe_10_163,pizza sauce,1,can,1 can (10.5 ounces) pizza sauce
+recipe_10_163,shredded mozzarella cheese,1,cup,1 cup (4 ounces) shredded mozzarella cheese
+recipe_10_185,butter,4,tbsp,"4 tablespoon butter, melted | 1 cup (2 sticks) butter, softened"
+recipe_10_185,graham cracker crumb,1,cup,1 cup graham cracker crumbs
+recipe_10_185,box brownie mix,1,,1 box (22.5 ounces) brownie mix
+recipe_10_185,egg white,3,,3 egg whites
+recipe_10_185,white granulated sugar,0.5,cup,½ cup white granulated sugar
+recipe_10_185,instant espresso powder,2,tbsp,2 tablespoons instant espresso powder
+recipe_10_185,water,2,tbsp,2 tablespoons warm water
+recipe_10_185,bag dove rich dark chocolate heart,1,,1 bag Dove Rich Dark Chocolate Hearts
+recipe_10_185,whipped cream or topping,1,cup,1 cup whipped cream or topping
+recipe_10_191,dry yeast,1,tsp,1 tsp dry yeast
+recipe_10_191,sugar,1,pinch,1 pinch of sugar
+recipe_10_191,water,0.5,cup,½ cup warm water
+recipe_10_191,wheat flour,250,g,250 g wheat flour
+recipe_10_191,sea salt,0.5,tsp,½ tsp sea salt
+recipe_10_191,olive oil,2,tbsp,"2 tbsp of olive oil, plus a little extra for pan-frying"
+recipe_10_191,butter,,,Butter
+recipe_10_191,honey,,,Honey
+recipe_10_194,vinegar,0.5,tbsp,½ tablespoon vinegar
+recipe_10_194,milk,0.5,cup,½ cup milk (minus ½ tablespoon for the vinegar)
+recipe_10_194,sugar,0.5,cup,½ cup sugar
+recipe_10_194,shortening,0.5,cup,½ cup (8 tablespoons) shortening
+recipe_10_194,egg,1,,1 egg
+recipe_10_194,molasses,1,cup,1 cup molasses
+recipe_10_194,flour,4,cup,4 cups flour
+recipe_10_194,baking soda,2,tsp,2 teaspoon baking soda
+recipe_10_194,cinnamon,0.25,tsp,¼ teaspoon cinnamon
+recipe_10_194,ginger,0.25,tsp,¼ teaspoon ginger
+recipe_10_194,topping,,,"Toppings (walnuts, raisins, etc.)"
+recipe_11_043,plain flour,3,cup,3 cups (450 g) plain flour
+recipe_11_043,yogurt,1,cup,1 cup (240 ml) yogurt
+recipe_11_043,baking soda,1,tsp,1 teaspoon baking soda
+recipe_11_043,salt,2,tsp,2 teaspoons salt
+recipe_11_043,water,0.75,cup,¾ cup (180 ml) water
+recipe_11_044,dried active yeast,1,tsp,1 tsp dried active yeast
+recipe_11_044,white granulated sugar,1,tsp,1 tsp white granulated sugar
+recipe_11_044,white bread flour,200,g,200 g (7 oz) white bread flour
+recipe_11_044,black onion seed,1,pinch,1 pinch black onion (nigella) seeds
+recipe_11_044,salt,0.25,tsp,¼ tsp salt
+recipe_11_044,baking powder,0.5,tsp,½ tsp baking powder
+recipe_11_044,vegetable oil,1,tbsp,1 tbsp vegetable oil
+recipe_11_044,natural yoghurt,2,tbsp,2 tbsp natural (plain) yoghurt
+recipe_11_044,milk,2,tbsp,2 tbsp milk
+recipe_11_060,flour,3,cup,3 cups (700 g) flour
+recipe_11_060,shortening,1.25,cup,1¼ cup (300 g) shortening
+recipe_11_060,salt,1,tsp,1 teaspoon salt
+recipe_11_060,egg,1,,"1 egg, beaten"
+recipe_11_060,water,0.333333,cup,⅓ cup (80 ml) cold water
+recipe_11_060,white vinegar,1,tbsp,1 tablespoon white vinegar
+recipe_11_068,sugar,3,tbsp,3 tablespoons sugar
+recipe_11_068,butter,4,tbsp,4 tablespoons melted butter
+recipe_11_068,cream cheese,2.5,lb,2 ½ pounds softened cream cheese
+recipe_11_068,white granulated sugar,1.75,cup,1 ¾ cups white granulated sugar
+recipe_11_068,corn starch,1,tbsp,1 tablespoon corn starch
+recipe_11_068,flour,3,tbsp,3 tablespoons flour
+recipe_11_068,zest of 1 lemon,,,Zest of 1 lemon
+recipe_11_068,vanilla,1,tsp,1 teaspoon vanilla
+recipe_11_068,egg,5,,5 large whole eggs
+recipe_11_068,egg yolk,2,,2 large egg yolks
+recipe_11_068,heavy cream,0.25,cup,¼ cup heavy cream
+recipe_11_069,active dry yeast,1,tsp,1 teaspoon active dry yeast
+recipe_11_069,water,0.666667,cup,⅔ cup warm water (110°F/45°C)
+recipe_11_069,all-purpose flour,2,cup,2 cups all-purpose flour
+recipe_11_069,salt,1,tsp,1 teaspoon salt
+recipe_11_069,olive oil,2,tbsp,2 tablespoons olive oil
+recipe_11_069,tomato sauce,1,can,1 can (10 ounces) tomato sauce
+recipe_11_069,shredded mozzarella cheese,1,lb,1 pound shredded mozzarella cheese
+recipe_11_069,grated romano cheese,0.5,cup,½ cup grated Romano cheese
+recipe_11_069,basil,0.25,cup,¼ cup chopped fresh basil
+recipe_11_069,dried oregano,1,tbsp,1 tablespoon dried oregano
+recipe_11_069,red pepper flake,1,tsp,1 teaspoon red pepper flakes
+recipe_11_088,all-purpose flour,,,All-purpose flour
+recipe_11_088,sugar,,,Sugar
+recipe_11_088,salt,,,Salt
+recipe_11_088,egg,,,Egg
+recipe_11_088,butter,,,Butter
+recipe_11_088,yeast,,,Yeast
+recipe_11_088,milk,,,Milk
+recipe_11_091,dried fruit,,,Dried fruit
+recipe_11_091,brandy,,,Brandy
+recipe_11_091,butter,,,Butter
+recipe_11_091,granulated sugar,,,Granulated sugar
+recipe_11_091,egg,,,Eggs
+recipe_11_091,vanilla,,,Vanilla
+recipe_11_091,plain flour,,,Plain flour
+recipe_11_091,baking powder,,,Baking powder
+recipe_11_102,all-purpose flour,,,All-purpose flour
+recipe_11_102,yeast,,,Yeast
+recipe_11_102,nutmeg,,,Nutmeg
+recipe_11_102,white granulated sugar,,,White granulated sugar
+recipe_11_102,olive oil,,,Olive oil
+recipe_11_102,oil,,,Oil for greasing the dough
+recipe_11_102,tomato,,,"Tomatoes | Tomatoes, sliced"
+recipe_11_102,red bell pepper,,,Red bell pepper
+recipe_11_102,red onion,,,Red onion
+recipe_11_102,garlic,,,Garlic
+recipe_11_102,bouillon powder,,,Bouillon powder
+recipe_11_102,ata rodo or habanero chile,,,Ata rodo or habanero chile (optional)
+recipe_11_102,chicken breast,,,Chicken breast
+recipe_11_102,yaji powder,,,Yaji powder
+recipe_11_102,peanut oil,,,Peanut oil
+recipe_11_102,salt,,,Salt
+recipe_11_102,butter,,,Butter
+recipe_11_102,chile pepper,,,Chile pepper (optional)
+recipe_11_102,onion,,,"Onion, sliced"
+recipe_11_102,maggi,,,"Maggi, crushed"
+recipe_11_102,cheese,,,"Cheese, shredded or sliced"
+recipe_11_102,green bell pepper,,,"Green bell pepper (optional), sliced"
+recipe_11_131,plain flour,,,Plain flour
+recipe_11_131,sugar,,,Sugar
+recipe_11_131,salt,,,Salt
+recipe_11_131,nutmeg,,,Nutmeg
+recipe_11_131,yeast,,,Yeast
+recipe_11_131,water,,,Water
+recipe_11_131,egg,,,Egg
+recipe_11_131,vegetable oil,,,Vegetable oil
+recipe_11_131,sardine,,,Sardines
+recipe_11_148,vegetable oil,,,Vegetable oil
+recipe_11_148,onion,,,"Onion, cleaned and chopped"
+recipe_11_148,meat,,,Minced meat
+recipe_11_148,seasoning cube,1,,1 seasoning cube
+recipe_11_148,thyme,,,Thyme
+recipe_11_148,irish potato,1,,"1 Irish potato, peeled and chopped"
+recipe_11_148,carrot,,,"Carrot, peeled and chopped"
+recipe_11_148,plain flour,1,tbsp,1 tablespoon plain flour | 1 kg plain flour
+recipe_11_148,water,0.25,cup,¼ cup cold water | ½ cup cold water
+recipe_11_148,salt,,,Salt | Salt
+recipe_11_148,baking powder,,,Baking powder
+recipe_11_148,margarine,,,"Margarine, cut into small pieces"
+recipe_11_148,egg,1,,1 egg
+recipe_11_150,plain flour,,,Plain flour
+recipe_11_150,baking powder,,,Baking powder
+recipe_11_150,salt,,,Salt
+recipe_11_150,margarine,,,Margarine
+recipe_11_150,water,,,Water
+recipe_11_150,sausage meat,,,"Sausage meat, cut into medium-sized pieces"
+recipe_11_150,nutmeg,,,Nutmeg
+recipe_11_150,seasoning cube,,,Seasoning cubes
+recipe_11_189,all-purpose flour,5,cup,5 cups all-purpose flour
+recipe_11_189,salt,,,Salt to taste
+recipe_11_189,2 tbsp warm water,0.5,cup,½ cup + 2 tbsp warm water
+recipe_11_189,white granulated sugar,1,tsp,1 tsp white granulated sugar
+recipe_11_189,active dry yeast,3,tsp,3 tsp active dry yeast
+recipe_11_189,milk,250,ml,250 ml lukewarm milk
+recipe_11_189,sardine oil,,,Sardine oil
+recipe_11_189,tinned sardine,,,Tinned sardines
+recipe_11_190,nutmeg powder,,,Nutmeg powder
+recipe_11_190,seasoning cube,,,Seasoning cubes
+recipe_11_190,sausage,,,Sausage
+recipe_11_190,plain flour,,,Plain flour
+recipe_11_190,baking powder,,,Baking powder
+recipe_11_190,margarine,,,Margarine
+recipe_11_190,salt,,,Salt
+recipe_11_190,water,,,Cold water
+recipe_11_193,potato,,,"Potatoes, peeled"
+recipe_11_193,salt,,,Salt
+recipe_11_193,water,,,Water
+recipe_11_193,vegetable oil,,,Vegetable oil
+recipe_11_193,onion,,,"Onion, chopped"
+recipe_11_193,garlic,,,"Garlic, minced"
+recipe_11_193,fish and or meat,,,Minced fish and/or meat
+recipe_11_193,oyster sauce,1,tbsp,1 tbsp oyster sauce
+recipe_11_193,soy sauce,2,tsp,2 tsp soy sauce
+recipe_11_193,tomato,,,"Tomatoes, chopped"
+recipe_11_193,carrot,,,"Carrots, grated"
+recipe_11_193,cabbage,,,"Cabbage, thinly sliced"
+recipe_11_193,scallion,,,"Scallions, chopped"
+recipe_11_193,green bell pepper,,,"Green bell peppers, thinly sliced"
+recipe_11_193,red chile pepper,,,"Red chile peppers, thinly sliced"
+recipe_11_193,stock cube,,,Stock cube
+recipe_11_193,flour,,,Flour
+recipe_11_193,spring roll wrapper,,,Spring roll wrappers
+recipe_12_023,cocoa powder,0.5,cup,½ cup cocoa powder
+recipe_12_023,milk,0.5,cup,½ cup milk (any fat percentage)
+recipe_12_023,oatmeal,3,cup,3 cups oatmeal
+recipe_12_023,white sugar,2,cup,2 cups white sugar
+recipe_12_023,butter,0.5,cup,½ cup butter
+recipe_12_023,vanilla extract,2,tsp,2 teaspoons vanilla extract
+recipe_12_023,smooth or chunky peanut butter,0.5,cup,½ cup smooth or chunky peanut butter
+recipe_12_032,wheat flour,,,Wheat flour
+recipe_12_032,salt,1,tsp,1 tsp salt
+recipe_12_032,ghee,2,tsp,2 tsp ghee
+recipe_12_032,water,,,Water
+recipe_12_039,honey,500,g,500 g honey
+recipe_12_039,granulated sugar,250,g,250 g granulated sugar
+recipe_12_039,flour,150,g,150 g flour
+recipe_12_039,clove,1,tsp,"1 tsp cloves, ground"
+recipe_12_039,nutmeg,1,tsp,1 tsp nutmeg
+recipe_12_039,cardamom,1,tsp,1 tsp cardamom
+recipe_12_039,cinnamon,1,tbsp,1 tbsp cinnamon
+recipe_12_039,ground ginger,1,pinch,1 pinch of ground ginger
+recipe_12_039,grated zest of 1 orange,,,Grated zest of 1 orange
+recipe_12_039,grated zest of 1 lemon,,,Grated zest of 1 lemon
+recipe_12_039,hazelnut,200,g,200 g chopped hazelnuts
+recipe_12_039,lemon flavoring,50,g,50 g lemon flavoring
+recipe_12_039,orange flavoring,50,g,50 g orange flavoring
+recipe_12_039,gingerbread wafer,,,Gingerbread wafers
+recipe_12_039,baking powder,1,packet,1 packet of baking powder
+recipe_12_040,onion,1,,"1 large onion, chopped | 1 tbsp chopped onion"
+recipe_12_040,margarine,1,oz,1 oz margarine | 1.5 oz margarine
+recipe_12_040,brazil nut,8,oz,8 oz Brazil nuts
+recipe_12_040,breadcrumb,4,oz,4 oz breadcrumbs | 4 oz breadcrumbs
+recipe_12_040,lemon juice,1.5,tbsp,1 ½ tbsp lemon juice | 2 tsp lemon juice
+recipe_12_040,dried thyme,0.25,tsp,¼ tsp dried thyme
+recipe_12_040,mixed spice,0.25,tsp,¼ tsp mixed spice
+recipe_12_040,egg,1,,1 egg
+recipe_12_040,salt,,,Salt | Salt
+recipe_12_040,pepper,,,Pepper | Pepper
+recipe_12_040,parsley,0.5,oz,0.5 oz chopped parsley
+recipe_12_040,puff pastry,0.5,lb,½ lb puff pastry
+recipe_12_040,pastry holly leave,,,Pastry holly leaves
+recipe_12_053,egg,2,,2 eggs
+recipe_12_053,shortening,0.666667,cup,⅔ cup (150 g) shortening
+recipe_12_053,brown sugar,1,cup,1 cup (240 g) brown sugar
+recipe_12_053,milk,2,tbsp,2 tablespoons milk
+recipe_12_053,vanilla extract,,,Vanilla extract
+recipe_12_053,salt,1,pinch,1 pinch salt
+recipe_12_053,all-purpose flour,1.5,cup,1 ½ cups (350 g) all-purpose flour
+recipe_12_053,baking powder,1,tsp,1 teaspoon baking powder
+recipe_12_053,baking soda,0.5,tsp,½ teaspoon baking soda
+recipe_12_053,ground cinnamon,1,tsp,1 teaspoon ground cinnamon
+recipe_12_053,rolled oats,1,cup,1 cup (240 g) rolled oats
+recipe_12_053,chocolate chip,0.25,cup,¼ cup (60 g) chocolate chips
+recipe_12_053,walnut,0.25,cup,¼ cup (60 g) walnuts
+recipe_12_054,butter,3,stick,"3 sticks (12 oz / 340 g) butter, softened to room temperature"
+recipe_12_054,box brown sugar,1,,1 box (16 oz / 450 g) brown sugar
+recipe_12_054,white sugar,1,cup,1 cup white sugar
+recipe_12_054,water,0.5,cup,½ cup water
+recipe_12_054,egg,2,,2 eggs
+recipe_12_054,vanilla,1,tsp,1 teaspoon vanilla
+recipe_12_054,all-purpose flour,2,cup,2 cups all-purpose flour
+recipe_12_054,baking soda,2,tsp,2 teaspoons baking soda
+recipe_12_054,semi-sweet chocolate chip,12,oz,12 oz (340 g) semi-sweet chocolate chips
+recipe_12_054,rolled oats,8,cup,8 cups rolled oats
+recipe_12_055,butter,1,stick,"1 stick butter, softened"
+recipe_12_055,white granulated sugar,0.333333,cup,⅓ cup white granulated sugar
+recipe_12_055,brown sugar,0.5,cup,½ cup brown sugar
+recipe_12_055,egg,1,,1 egg
+recipe_12_055,vanilla extract,0.5,tsp,½ tsp vanilla extract
+recipe_12_055,salt,0.5,tsp,½ tsp salt
+recipe_12_055,baking soda,0.5,tsp,½ tsp baking soda
+recipe_12_055,plus 2 tbsp flour,1,cup,1 cup plus 2 tbsp flour
+recipe_12_055,rolled oats,0.25,cup,¼ cup rolled oats (oatmeal)
+recipe_12_055,chocolate chip,0.5,cup,½ cup chocolate chips
+recipe_12_057,vegetable oil,0.75,cup,¾ cup (160 g) vegetable oil
+recipe_12_057,brown sugar,1.5,cup,1½ cup (300 g) brown sugar
+recipe_12_057,water,0.333333,cup,⅓ cup (80 ml) water
+recipe_12_057,vanilla extract,1,tsp,1 tsp vanilla extract
+recipe_12_057,rolled oats,3,cup,3 cups (275 g) rolled oats
+recipe_12_057,white flour,1,cup,1 cup (145 g) white flour
+recipe_12_057,salt,1,tsp,1 tsp salt
+recipe_12_057,baking soda,0.5,tsp,½ tsp baking soda
+recipe_12_059,butter,0.75,cup,"¾ cup butter, applesauce, equal parts butter and vegetable oil, or shortening"
+recipe_12_059,brown sugar,1.25,cup,"1 ¼ cup brown sugar, firmly packed"
+recipe_12_059,egg,1,,1 egg
+recipe_12_059,water or milk,0.333333,cup,⅓ cup water or milk
+recipe_12_059,vanilla,1.5,tsp,1 ½ tsp vanilla
+recipe_12_059,raw oats,3,cup,3 cup raw oats (rolled or quick/old fashioned)
+recipe_12_059,all-purpose flour,1,cup,1 cup all-purpose flour
+recipe_12_059,baking soda,0.5,tsp,½ tsp baking soda
+recipe_12_059,salt,0.5,tsp,½ tsp salt
+recipe_12_059,cinnamon,0.25,tsp,¼ tsp cinnamon
+recipe_12_059,raisin,1,cup,1 cup raisins
+recipe_12_059,walnut,0.75,cup,"¾ cup walnuts, chopped"
+recipe_12_089,water,0.5,cup,½ cup warm water (110°F / 45°C)
+recipe_12_089,active dry yeast,2.25,tsp,2 ¼ teaspoons active dry yeast
+recipe_12_089,white granulated sugar,1,tsp,1 teaspoon white granulated sugar
+recipe_12_089,salt,1,tsp,1 teaspoon salt
+recipe_12_089,olive oil,4,tbsp,4 tablespoons olive oil
+recipe_12_089,all-purpose flour,2.5,cup,2 ½ cups all-purpose flour
+recipe_12_111,self-raising flour,400,g,400 g (2 cups) self-raising flour
+recipe_12_111,butter,60,g,60 g butter
+recipe_12_111,granulated sugar,120,g,120 g (½ cup) granulated sugar
+recipe_12_111,milk chocolate chip,120,ml,120 ml (½ cup) milk chocolate chips
+recipe_12_111,white chocolate chip,120,ml,120 ml (½ cup) white chocolate chips
+recipe_12_111,egg,2,,"2 eggs, beaten lightly"
+recipe_12_111,milk,120,ml,120 ml (½ cup) milk
+recipe_12_111,orange juice,120,ml,120 ml (½ cup) orange juice
+recipe_12_111,orange rind,15,ml,15 ml (1 Tbsp) orange rind
+recipe_12_141,flour,150,g,150 g (½ cup) flour | 500 g (1 pound) flour
+recipe_12_141,water,,,"Water, warmed | 300 g (1 cup) water | 800 g (3¼ cups) water"
+recipe_12_141,about 1 6 kg flour,,,About 1.6 kg (10 cups) flour
+recipe_12_141,coarse salt,20,g,20 g (2 tsp) coarse salt (or 1½ tsp table salt)
+recipe_12_149,water,0.25,cup,¼ cup warm water
+recipe_12_149,active dry yeast,1,tsp,1 teaspoon (4 g / ½ packet) active dry yeast
+recipe_12_149,brown sugar,6,tsp,6 teaspoons brown sugar
+recipe_12_149,butter,5,tbsp,5 tablespoons melted butter
+recipe_12_149,egg,2,,2 eggs
+recipe_12_149,flour,2,cup,"2 cups flour, plus extra"
+recipe_12_149,thin-sliced,0.25,lb,"¼ lb (220 g) thin-sliced, cured ham"
+recipe_12_149,olive oil,2,tsp,2 teaspoons olive oil
+recipe_12_149,milk,0.25,cup,¼ cup milk
+recipe_12_149,salt,0.5,tsp,½ teaspoon salt
+recipe_12_149,raisin,0.25,cup,¼ cup raisins
+recipe_12_149,pimento-stuffed olive,0.25,cup,¼ cup pimento-stuffed olives
+recipe_12_160,all-purpose flour,120,g,"120 g (½ cup or 4 oz) all-purpose flour (white, whole grain or 1:1 mix of white and whole grain)"
+recipe_12_160,baking powder,1.5,tsp,1 ½ tsp baking powder
+recipe_12_160,salt,1,pinch,1 pinch salt
+recipe_12_160,milk,250,ml,250 ml (1 cup or 8 fl oz) milk (substitute buttermilk or 1:1 mix of milk and buttermilk)
+recipe_12_160,egg,1,,"1 egg, separated"
+recipe_12_177,egg,3,,3 eggs
+recipe_12_177,white granulated sugar,0.75,cup,¾ cup white granulated sugar
+recipe_12_177,oil,0.333333,cup,⅓ cup oil
+recipe_12_177,matzo cake meal,0.75,cup,¾ cup matzo cake meal
+recipe_12_177,apple,5,,"5 apples, peeled and sliced (Granny Smiths are best)"
+recipe_12_177,walnut,0.333333,cup,⅓ cup chopped walnuts
+recipe_12_177,sugar,0.5,cup,½ cup sugar
+recipe_12_177,ground cinnamon,2,tsp,2 tsp ground cinnamon
+recipe_12_178,matzo cake meal,,,Matzo cake meal (for pan)
+recipe_12_178,egg,4,,"4 eggs, separated and at room temperature"
+recipe_12_178,light brown sugar,0.5,cup,½ cup light brown sugar
+recipe_12_178,grated carrot,1.5,cup,1½ cup finely grated carrot
+recipe_12_178,vanilla,1,tsp,1 teaspoon vanilla (optional)
+recipe_12_178,salt,0.25,tsp,¼ teaspoon salt
+recipe_12_178,white granulated sugar,0.5,cup,½ cup white granulated sugar
+recipe_12_178,toasted almond,1,cup,"1 cup toasted almonds, finely grated"
+recipe_12_178,fine-ground matzo meal,3,tbsp,3 tablespoons fine-ground matzo meal
+recipe_12_178,cinnamon,0.5,tsp,½ teaspoon cinnamon
+recipe_13_000,flour,250,g,250 g flour
+recipe_13_000,baking powder,1,tsp,1 teaspoon baking powder
+recipe_13_000,butter,250,g,250 g butter
+recipe_13_000,curd cheese,1,package,1 package curd cheese (e.g. quark or farmer cheese)
+recipe_13_000,salt,1,pinch,1 pinch of salt
+recipe_13_000,egg white,1,,1 egg white
+recipe_13_000,jam,,,Jam (or nut cream)
+recipe_13_017,peanut butter,110,g,110 g (120 ml / ½ cup / 4 oz) peanut butter
+recipe_13_017,white granulated sugar,110,g,110 g (120 ml / ½ cup / 4 oz) white granulated sugar
+recipe_13_017,brown sugar,110,g,110 g (120 ml / ½ cup / 4 oz) brown sugar
+recipe_13_017,butter or margarine,110,g,"110 g (120 ml / ½ cup / 4 oz) butter or margarine, melted"
+recipe_13_017,egg,1,,1 egg
+recipe_13_017,vanilla essence,0.5,tsp,½ teaspoon vanilla essence
+recipe_13_017,all-purpose flour,280,g,280 g (300 ml / 1 ¼ cup / 10 oz) all-purpose flour
+recipe_13_017,salt,0.25,tsp,¼ teaspoon salt
+recipe_13_017,baking soda,0.75,tsp,¾ teaspoon baking soda
+recipe_13_018,peanut butter,0.5,cup,½ cup (120 ml) peanut butter
+recipe_13_018,honey,0.25,cup,¼ cup (60 ml) honey
+recipe_13_018,salt,0.25,tsp,¼ teaspoon salt
+recipe_13_018,vegetable oil,0.25,cup,¼ cup vegetable oil
+recipe_13_018,brown sugar,0.25,cup,¼ cup brown sugar
+recipe_13_018,vanilla,1,tsp,1 teaspoon vanilla
+recipe_13_018,wheat pastry flour,1.25,cup,1 ¼ cups (300 ml) whole wheat pastry flour (other flours likely work fine)
+recipe_13_020,cream cheese,8,oz,"8 ounces cream cheese, at room temperature"
+recipe_13_020,plus 2 tablespoons smooth peanut butter,1,cup,1 cup plus 2 tablespoons smooth peanut butter
+recipe_13_020,white sugar,0.5,cup,½ cup white sugar
+recipe_13_020,non-dairy whipped topping,12,oz,12 ounces (about 4½ cups) non-dairy whipped topping
+recipe_13_020,prepared chocolate cookie pie shell,1,,1 prepared chocolate cookie pie shell
+recipe_13_062,all-purpose flour,12,oz,12 oz all-purpose flour
+recipe_13_062,table salt,0.5,tsp,½ tsp table salt
+recipe_13_062,baking powder,0.75,tsp,¾ tsp baking powder (optional)
+recipe_13_062,vegetable oil,2,tbsp,2 tbsp vegetable oil
+recipe_13_062,water,0.5,cup,½–¾ cup water
+recipe_13_086,butter,0.25,stick,¼ stick (4 tbsp) butter
+recipe_13_086,brown sugar,0.666667,cup,⅔ cup brown sugar
+recipe_13_086,pineapple slice,1,can,1 can pineapple slices
+recipe_13_086,crushed pineapple,1,can,1 can crushed pineapple
+recipe_13_086,all-purpose flour,1.33333,cup,1 ⅓ cups all-purpose flour
+recipe_13_086,white granulated sugar,1,cup,1 cup white granulated sugar
+recipe_13_086,milk,0.75,cup,¾ cup milk
+recipe_13_086,egg,1,,1 egg
+recipe_13_086,shortening,0.333333,cup,⅓ cup shortening
+recipe_13_086,salt,0.5,tsp,½ teaspoon salt
+recipe_13_086,baking powder,1.5,tsp,1 ½ teaspoons baking powder
+recipe_13_087,butter,0.25,cup,¼ cup butter
+recipe_13_087,firmly packed brown sugar,1,cup,1 cup firmly packed brown sugar
+recipe_13_087,pecan,0.75,cup,¾ cup chopped pecans
+recipe_13_087,pineapple slice,1,can,"1 can (20 ounces) pineapple slices, drained, reserving 5 tablespoons juice"
+recipe_13_087,egg,3,,"3 eggs, separated"
+recipe_13_087,white granulated sugar,1,cup,1 cup white granulated sugar
+recipe_13_087,all-purpose flour,1,cup,1 cup all-purpose flour
+recipe_13_087,baking powder,1,tsp,1 teaspoon baking powder
+recipe_13_087,salt,0.5,tsp,½ teaspoon salt
+recipe_13_087,maraschino cherry,,,Maraschino cherries
+recipe_13_089,water,250,ml,250 ml (1 cup) warm water
+recipe_13_089,instant yeast,1,tbsp,1 tbsp instant yeast
+recipe_13_089,salt,1,tsp,1 tsp salt
+recipe_13_089,vegetable oil,2,tbsp,2 tbsp vegetable oil
+recipe_13_089,durum wheat flour,500,ml,500 ml (2 cups or 17 fl oz) durum wheat flour
+recipe_13_093,croissant roll dough,1,package,1 package (8 ounces) croissant roll dough
+recipe_13_093,pepperoni,24,slice,24 slices of pepperoni
+recipe_13_093,provolone cheese,4,slice,4 slices of provolone cheese
+recipe_13_093,pizza spices as desired,,,"Pizza spices as desired (anise, basil, fennel, garlic, oregano, etc.)"
+recipe_13_096,water,1,cup,1 cup warm water
+recipe_13_096,active dry yeast,3,tbsp,3 tbsp active dry yeast
+recipe_13_096,white granulated sugar,1,tbsp,1 tbsp white granulated sugar
+recipe_13_096,all purpose flour,1,lb,1 lb all purpose flour
+recipe_13_096,olive oil,0.25,cup,¼ cup olive oil
+recipe_13_096,pepperoni,,,Pepperoni
+recipe_13_096,mozzarella cheese,8,oz,8 oz mozzarella cheese
+recipe_13_096,hunt's family favorites pizza sauce,0.5,can,½ can (15 oz) of Hunt's Family Favorites Pizza sauce
+recipe_13_096,onion,1,,"1 small onion, finely diced"
+recipe_13_096,red pepper,1,,"1 small red pepper, finely diced"
+recipe_13_096,sliced mushroom,3.5,oz,3 ½ oz sliced mushrooms
+recipe_13_096,oregano,,,Oregano
+recipe_13_096,salt,,,Salt
+recipe_13_096,black pepper,,,Black pepper
+recipe_13_121,sugar,2,tbsp,2 tbsp sugar
+recipe_13_121,butter,2,tbsp,2 tbsp butter
+recipe_13_121,milk,0.5,cup,½ cup warm milk
+recipe_13_121,vanilla essence,0.25,tsp,¼ tsp vanilla essence
+recipe_13_121,salt,1,pinch,1 pinch of salt
+recipe_13_121,egg,2,,2 eggs
+recipe_13_121,dry yeast,1,tsp,1 tsp dry yeast
+recipe_13_121,all-purpose flour,2,cup,2 cups all-purpose flour
+recipe_13_121,jelly or jam,,,Jelly or jam
+recipe_13_121,powdered sugar,,,Powdered sugar
+recipe_13_123,margarine,1,cup,1 cup margarine
+recipe_13_123,white sugar,1,cup,1 cup white sugar
+recipe_13_123,salt,0.5,tsp,½ tsp salt
+recipe_13_123,all-purpose flour,4,cup,4 cups all-purpose flour
+recipe_13_123,egg,2,,2 eggs
+recipe_13_123,vanilla extract,1,tsp,1 tsp vanilla extract
+recipe_13_135,pillsbury pie crust,2,,2 Pillsbury pie crusts
+recipe_13_135,margarine,0.333333,cup,⅓ cup margarine (or butter)
+recipe_13_135,onion,0.333333,cup,"⅓ cup onion, chopped"
+recipe_13_135,all-purpose flour,0.333333,cup,⅓ cup all-purpose flour
+recipe_13_135,salt,0.5,tsp,½ teaspoon salt
+recipe_13_135,pepper,0.25,tsp,¼ teaspoon pepper
+recipe_13_135,pork broth,1.5,cup,1½ cups pork broth
+recipe_13_135,milk,0.666667,cup,⅔ cup milk
+recipe_13_135,pork,3,cup,"3 cups pork, cooked"
+recipe_13_135,frozen corn,1,cup,"1 cup frozen corn, thawed"
+recipe_13_135,frozen peas,1,cup,"1 cup frozen peas, thawed"
+recipe_13_169,potato,1,lb,1 lb potatoes
+recipe_13_169,onion,0.75,oz,¾ ounce chopped onion
+recipe_13_169,salt,,,Salt
+recipe_13_169,pepper,,,Pepper
+recipe_13_169,butter,2,oz,"2 ounces butter, chopped"
+recipe_13_169,puff pastry,,,"Puff pastry, rolled out ⅛ inch thick"
+recipe_13_199,flour,500,g,500 g flour | 150 g flour
+recipe_13_199,sunflower seed oil,40,g,40 g sunflower seed oil
+recipe_13_199,water,200,ml,200–300 ml lukewarm water
+recipe_13_199,salt,,,Salt | Salt
+recipe_13_199,solid fat,100,g,100 g solid fat (e.g. butter or margarine)
+recipe_13_199,egg yolk,1,,1 egg yolk
+recipe_13_199,icing sugar,50,g,50 g icing sugar
+recipe_13_199,pack of vanilla sugar,1,,1 pack of vanilla sugar
+recipe_13_199,ground walnut,250,g,250 g ground walnuts
+recipe_13_199,white granulated sugar,80,g,80 g white granulated sugar | 100 g white granulated sugar | 80 g white granulated sugar | 100 g white granulated sugar
+recipe_13_199,ground cinnamon,,,Ground cinnamon | Ground cinnamon | Ground cinnamon
+recipe_13_199,grated lemon peel,,,Grated lemon peel | Grated lemon peel
+recipe_13_199,raisin,80,g,80 g raisins
+recipe_13_199,rum,,,Rum
+recipe_13_199,full-fat curd cheese,1000,g,"1000 g full-fat curd cheese (e.g. quark, pot cheese, or farmer cheese)"
+recipe_13_199,egg,1,,1 egg
+recipe_13_199,pack vanilla sugar,1,,1 pack vanilla sugar
+recipe_13_199,ground poppy seed,150,g,150 g ground poppy seeds
+recipe_13_199,apple,1,kg,1 kg apples
+recipe_13_199,vegetable oil,,,Vegetable oil
+recipe_13_199,sour cream,700,ml,700 ml sour cream
+recipe_13_199,eggs or 3 egg yolk,2,,"2 eggs or 3 egg yolks, mixed well"
+recipe_13_199,butter,250,g,"250 g butter, cut in very small cubes"
+recipe_14_002,flour,4,cup,4 cups flour
+recipe_14_002,salt,1,tsp,1 tsp salt
+recipe_14_002,white granulated sugar,1,tbsp,1 tbsp white granulated sugar
+recipe_14_002,yeast,1,package,"1 package yeast (¼ oz active dry yeast, 2¼ tsp dry yeast, or one 0.6 oz yeast cake)"
+recipe_14_002,water,1.5,cup,1½ cups warm water
+recipe_14_002,egg white,,,Egg white (or beaten whole egg)
+recipe_14_002,coarse salt,,,Coarse salt (margarita or kosher salt)
+recipe_14_023,egg,4,,4 eggs
+recipe_14_023,canola oil,1,cup,1 cups canola oil
+recipe_14_023,pumpkin pur e,1,can,1 can (15 ounces) pumpkin purée
+recipe_14_023,white granulated sugar,3,cup,3 cups white granulated sugar
+recipe_14_023,flour,3.5,cup,3½ cups flour
+recipe_14_023,baking soda,1.5,tsp,1½ teaspoons baking soda
+recipe_14_023,salt,2,tsp,2 teaspoons salt
+recipe_14_023,ground allspice,2,tsp,2 teaspoons ground allspice
+recipe_14_023,ground cinnamon,2,tsp,2 teaspoons ground cinnamon
+recipe_14_023,nutmeg,1.5,tsp,1½ teaspoons nutmeg
+recipe_14_023,raw pumpkin seed,2,tbsp,"2 tablespoon raw pumpkin seeds, for garnish"
+recipe_14_024,white granulated sugar,1.5,cup,1½ cups white granulated sugar
+recipe_14_024,oil,1,cup,1 cup oil
+recipe_14_024,egg,3,,"3 eggs, beaten"
+recipe_14_024,pumpkin pur e,1,can,1 can (15 ounces) pumpkin purée
+recipe_14_024,flour,3,cup,3 cups flour
+recipe_14_024,baking powder,0.75,tsp,¾ teaspoon baking powder
+recipe_14_024,baking soda,1,tsp,1 teaspoon baking soda
+recipe_14_024,cinnamon,1,tsp,1 teaspoon cinnamon
+recipe_14_024,clove,0.5,tsp,½ teaspoon cloves
+recipe_14_024,ground nutmeg,0.5,tsp,½ teaspoon ground nutmeg
+recipe_14_024,salt,0.75,tsp,¾ teaspoon salt
+recipe_14_024,nut,0.5,cup,½ cup chopped nuts
+recipe_14_024,cooking spray,,,Cooking spray
+recipe_14_026,all-purpose flour,2,cup,2 cups sifted all-purpose flour
+recipe_14_026,white granulated sugar,0.25,cup,¼ cup white granulated sugar
+recipe_14_026,baking powder,3,tsp,3 tsp baking powder
+recipe_14_026,salt,0.5,tsp,½ tsp salt
+recipe_14_026,cinnamon,0.5,tsp,½ tsp cinnamon
+recipe_14_026,egg,1,,1 egg
+recipe_14_026,milk,0.5,cup,½ cup milk
+recipe_14_026,cooked and mashed pumpkin,1,cup,1 cup cooked and mashed pumpkin (canned pumpkin can be used as well)
+recipe_14_026,vegetable oil,0.25,cup,¼ cup vegetable oil
+recipe_14_036,corn masa,,,Corn masa
+recipe_14_036,water,,,Water
+recipe_14_036,shredded cheese,3,cup,"3 cups of shredded cheese (use a combination of hard and soft cheese; you can mix frying cheese, mozzarella, and ricotta)"
+recipe_14_036,heavy cream,3,tbsp,3–4 tablespoons of heavy cream
+recipe_14_036,loroco,0.5,cup,"½–1 cup of loroco (this can be hard to source, so you can use very finely chopped green peppers or scallions instead)"
+recipe_14_036,salt,,,Salt to taste | Salt to taste
+recipe_14_036,bacon,1,cup,1 cup bacon
+recipe_14_036,garlic,,,"Garlic (optional), minced"
+recipe_14_036,tomato,4,,4–5 tomatoes
+recipe_14_036,green pepper,1,,1 green pepper
+recipe_14_036,ground and fried bean,,,Ground and fried beans (can be canned or prepared from your favorite recipe)
+recipe_14_037,whole-wheat flour,2,oz,2 oz (60 g) whole-wheat flour
+recipe_14_037,plain white flour,2,oz,2 oz (60 g) plain white flour
+recipe_14_037,fine semolina,2,oz,2 oz fine semolina
+recipe_14_037,salt,0.25,tsp,¼ tsp salt
+recipe_14_037,vegetable oil,1,tbsp,1 tbsp vegetable oil for the dough
+recipe_14_037,about 500 ml vegetable oil,,,About 500 ml (1 pint) vegetable oil for deep frying
+recipe_14_037,water to mix the dough,,,Water to mix the dough
+recipe_14_052,butter or margarine,1,stick,1 stick butter or margarine
+recipe_14_052,light brown sugar,1,cup,1 cup light brown sugar
+recipe_14_052,pineapple ring,1,can,1 can pineapple rings
+recipe_14_052,maraschino cherry,8,,8–12 maraschino cherries
+recipe_14_052,crushed pecan,0.25,cup,¼ cup crushed pecans (optional)
+recipe_14_052,box yellow cake mix,1,,1 box yellow cake mix
+recipe_14_074,ragi,2,cup,2 cups ragi (millet)
+recipe_14_074,rice,2,cup,2 cups rice
+recipe_14_074,urad dal,1,cup,1 cup urad dal
+recipe_14_074,salt,,,"Salt, to taste"
+recipe_14_092,rice flour,1,cup,1 cup rice flour
+recipe_14_092,maida,1,cup,1 cup maida (or all-purpose flour)
+recipe_14_092,suji,0.5,cup,½ cup suji (semolina flour)
+recipe_14_092,salt,,,Salt to taste
+recipe_14_092,indian green chile,3,,3 Indian green chiles
+recipe_14_092,jeera,0.5,tsp,½ tsp jeera (cumin)
+recipe_14_092,buttermilk,0.5,cup,½ cup buttermilk
+recipe_14_092,water,,,Water
+recipe_14_102,all-purpose flour,2.25,cup,2 ¼ cups (500 g) all-purpose flour
+recipe_14_102,yeast,5,tsp,5 tsp (40 g) yeast
+recipe_14_102,milk,1.5,cup,1 ½ cup milk
+recipe_14_102,egg,2,,2 eggs
+recipe_14_102,white sugar,0.333333,cup,⅓–½ cup (70–90 g) white sugar (depending on taste) | ½ cup (100 g) white sugar
+recipe_14_102,generous pinch of salt,1,,1 generous pinch of salt
+recipe_14_102,butter,8,tbsp,"8 tbsp (120 g) butter | 5 tbsp (50 g) butter | 4 tbsp (60 g) of butter, chopped, for topping"
+recipe_14_102,cinnamon,1,tbsp,1 tbsp cinnamon
+recipe_14_102,raisin,0.5,cup,½ cup (100 g) raisins
+recipe_14_102,finely-ground nut,0.5,cup,½ cup (100 g) finely-ground nuts (optional)
+recipe_14_106,thinly-sliced raw rhubarb,1.5,cup,1½ cup thinly-sliced raw rhubarb
+recipe_14_106,brown sugar,1.5,cup,1½ cup brown sugar
+recipe_14_106,butter or margarine,0.5,cup,½ cup butter or margarine
+recipe_14_106,egg,1,,1 egg
+recipe_14_106,salt,0.5,tsp,½ tsp salt
+recipe_14_106,sour milk or cultured buttermilk,1,cup,1 cup sour milk or cultured buttermilk
+recipe_14_106,baking soda,1,tsp,1 tsp baking soda
+recipe_14_106,vanilla,1,tsp,1 tsp vanilla
+recipe_14_106,flour,2,cup,2 cups flour
+recipe_14_106,sugar,0.25,cup,¼ cup sugar
+recipe_14_106,cinnamon,1,tsp,1 tsp cinnamon
+recipe_14_113,recipe flaky pie crust,1,,1 recipe Flaky Pie Crust
+recipe_14_113,rhubarb stalk,5,cup,5 cups (40 oz / 2 ½ lb / 1100 g) rhubarb stalks
+recipe_14_113,white granulated sugar,1.5,cup,1 ½ cups (12 oz / 340 g) white granulated sugar
+recipe_14_113,cornstarch or tapioca pearl,0.25,cup,¼ cup (2 oz / 60 g) cornstarch or tapioca pearls
+recipe_14_113,salt,0.5,tsp,½ tsp salt
+recipe_14_177,flour,4,cup,4 cups flour
+recipe_14_177,salt,0.5,tsp,½ tsp salt
+recipe_14_177,baking powder,1,tsp,1 tsp baking powder
+recipe_14_177,butter,0.75,cup,¾ cup butter
+recipe_14_177,granulated sugar,1,cup,1 cup granulated sugar
+recipe_14_177,dried currant,0.25,lb,¼ pound dried currants
+recipe_14_177,mace,0.25,tsp,¼ tsp mace
+recipe_14_177,zest of half a lemon,,,Zest of half a lemon
+recipe_14_177,egg,3,,"3 eggs, well beaten"
+recipe_14_177,candied cherry,,,Candied cherries
+recipe_14_194,active dry yeast,1,tbsp,1 tbsp active dry yeast
+recipe_14_194,water,1,cup,1 cup lukewarm water (105–115°F)
+recipe_14_194,granulated sugar,1,tbsp,1 tbsp granulated sugar
+recipe_14_194,unbleached all-purpose flour,2.5,cup,2 ½ cups unbleached all-purpose flour
+recipe_14_194,salt,1,tsp,1 tsp salt
+recipe_14_194,olive oil,1,tbsp,1 tbsp olive oil
+recipe_14_194,rosemary,2,tbsp,"2 tbsp fresh rosemary, chopped"
+recipe_14_194,butter,2,tbsp,2 tbsp butter
+recipe_15_007,all-purpose flour,2,cup,2 cups (260 g) all-purpose flour
+recipe_15_007,plus 4 tsp white granulated sugar,0.5,cup,½ cup (65 g) plus 4 tsp white granulated sugar
+recipe_15_007,cinnamon,1,tsp,1 tsp cinnamon
+recipe_15_007,salt,0.5,tsp,½ tsp salt
+recipe_15_007,loosely packed golden raisin,1,cup,"1 cup loosely packed golden raisins, chopped"
+recipe_15_007,walnut,1.25,cup,"1 ¼ cups walnuts (¼ lb), finely chopped"
+recipe_15_007,butter,16,tbsp,"16 tbsp (2 sticks) unsalted butter, softened"
+recipe_15_007,cream cheese,8,oz,"8 oz (220 g) cream cheese, softened"
+recipe_15_007,apricot jam or raspberry jam,1,cup,1 cup apricot jam or raspberry jam
+recipe_15_007,milk to brush,,,Milk to brush
+recipe_15_014,egg,6,,6 eggs
+recipe_15_014,white granulated sugar,1,cup,1 cup white granulated sugar
+recipe_15_014,butter,200,g,"200 g butter, melted | 150 g butter"
+recipe_15_014,all-purpose flour,1,cup,1 cup all-purpose flour
+recipe_15_014,sweetened condensed milk,1,can,1 can (390 g) sweetened condensed milk
+recipe_15_015,real ale,250,ml,"250 ml real ale (not lager), at room temperature (approx 21°C)"
+recipe_15_015,sunflower oil,3,tbsp,3 tbsp (45 ml) sunflower oil
+recipe_15_015,malt extract,2,tbsp,2 tbsp (30 ml) malt extract
+recipe_15_015,table salt,1,tsp,1 tsp (5 ml) table salt
+recipe_15_015,very strong white flour,150,g,150 g very strong (high-protein) white flour
+recipe_15_015,country grain wholemeal flour,150,g,150 g country grain wholemeal flour
+recipe_15_015,soft grain white flour,70,g,70 g soft grain white flour
+recipe_15_015,strong wholemeal flour,70,g,70 g strong wholemeal flour
+recipe_15_015,easy bake yeast,2,tsp,2 tsp (5 ml) easy bake yeast
+recipe_15_017,rye flour,1500,g,1500 g rye flour
+recipe_15_017,cracked rye seed,1000,g,1000 g cracked rye seeds
+recipe_15_017,salt,5,tsp,5 tsp salt
+recipe_15_017,about 2 l water,,,About 2 L water
+recipe_15_017,sourdough starter,300,ml,300 ml sourdough starter
+recipe_15_022,egg,6,,"6 eggs, separated"
+recipe_15_022,white granulated sugar,0.5,cup,½ cup (120 ml) white granulated sugar
+recipe_15_022,flour,1,cup,1 cup (240 ml) flour
+recipe_15_022,confectioner's sugar,1,cup,1 cup (240 ml) confectioner's sugar
+recipe_15_022,butter,9,tbsp,9 tbsp (135 ml) butter
+recipe_15_022,vanilla extract,1,tsp,1 tsp (4 ml) vanilla extract
+recipe_15_022,dark chocolate,4.5,oz,4 ½ oz (130 g) dark chocolate
+recipe_15_031,flour,0.5,cup,½ cup flour
+recipe_15_031,water,250,g,250 g water
+recipe_15_031,salt,1,tsp,1 tsp salt
+recipe_15_072,flour,1,cup,1 cup flour
+recipe_15_072,baking powder,1,tsp,1 teaspoon baking powder
+recipe_15_072,salt,0.25,tsp,¼ teaspoon salt
+recipe_15_072,margarine,0.25,cup,¼ cup margarine
+recipe_15_072,unsweetened baking chocolate,3,oz,3 ounces unsweetened baking chocolate
+recipe_15_072,white granulated sugar,1,cup,1 cup white granulated sugar
+recipe_15_072,egg,2,,2 eggs
+recipe_15_072,vanilla extract,1,tsp,1 teaspoon vanilla extract
+recipe_15_072,nut,0.5,cup,"½ cup coarsely chopped nuts (for example, ½-inch walnut pieces)"
+recipe_15_072,additional sugar,,,Additional sugar for coating
+recipe_15_084,self-raising flour,2,cup,"2 cups self-raising flour, sifted"
+recipe_15_084,skim milk powder,0.25,cup,¼ cup skim milk powder
+recipe_15_084,spring onion,2,,"2 spring onions, chopped"
+recipe_15_084,ground nutmeg,0.25,tsp,¼ tsp ground nutmeg
+recipe_15_084,cooked pumpkin,0.75,cup,¾ cup cold cooked pumpkin
+recipe_15_084,buttermilk,0.5,cup,½ cup buttermilk
+recipe_15_084,natural mineral water,0.5,cup,½ cup natural mineral water
+recipe_15_084,cottage cheese or butter,,,"Cottage cheese or butter, for serving (optional)"
+recipe_15_093,wheat flour,4,cup,4 cups (950 ml) whole wheat flour
+recipe_15_093,white granulated sugar,0.5,cup,½ cup (120 ml) white granulated sugar
+recipe_15_093,baking soda,2,tsp,2 tsp baking soda
+recipe_15_093,salt,1,tsp,1 tsp salt
+recipe_15_093,buttermilk,1.5,cup,1½ cups (360 ml) buttermilk
+recipe_15_093,butter,4,tbsp,"4 tbsp butter, cut into pea-sized cubes"
+recipe_15_104,high-protein flour,1,kg,1 kg high-protein (e.g. bread) flour
+recipe_15_104,low-protein flour,150,g,150 g low-protein flour
+recipe_15_104,yeast,11,g,11 g yeast
+recipe_15_104,water,30,ml,30 ml cold water
+recipe_15_104,salt,1,tbsp,1 tbsp salt | 1 tbsp salt
+recipe_15_104,oil,2,tbsp,2 tbsp oil
+recipe_15_104,ea shrimp,20,,20 ea. shrimp
+recipe_15_104,tuna,3,can,3 cans tuna
+recipe_15_104,rings sliced onion,10,,10 rings sliced onion
+recipe_15_104,scallop,5,,5 scallops
+recipe_15_104,fish stick,4,,4 fish sticks
+recipe_15_104,pieces crabstick,9,,9 pieces crabstick
+recipe_15_104,garlic,30,clove,30 cloves garlic
+recipe_15_104,tomato sauce,3,tbsp,3 tbsp tomato sauce
+recipe_15_104,chili sauce,3,tbsp,3 tbsp chili sauce
+recipe_15_104,pepper,1,tbsp,1 tbsp pepper
+recipe_15_109,bread,,slice,Slices of bread (3 per person)
+recipe_15_109,butter,3,tbsp,3 tablespoons butter
+recipe_15_109,shakes garlic powder,3,,3 shakes garlic powder
+recipe_15_109,shakes ground oregano leave,3,,3 shakes ground oregano leaves
+recipe_15_120,active dry or fresh yeast,,,Active dry or fresh yeast
+recipe_15_120,water,,,Warm water
+recipe_15_120,vegetable oil,,,Vegetable oil
+recipe_15_120,salt,1,pinch,1 pinch of salt
+recipe_15_120,bread flour,,,Bread flour
+recipe_15_120,semolina flour,,,Semolina flour
+recipe_15_120,egg,,,Eggs
+recipe_15_120,sesame seed,,,Sesame seeds
+recipe_15_125,white flour,350,g,350 g (about ¾ lb) white flour
+recipe_15_125,sugar,1,tbsp,1 tbsp sugar
+recipe_15_125,salt,1,tbsp,1 tbsp salt
+recipe_15_125,yeast,30,g,30 g fresh yeast
+recipe_15_125,milk,,,Warm (not hot) milk
+recipe_15_125,water,8,oz,8 oz warm water
+recipe_15_148,few saffron strand,,,A few saffron strands
+recipe_15_148,milk,2,tbsp,2 tbsp warm milk | 1 cup milk
+recipe_15_148,plain flour,3,cup,3 cups plain flour
+recipe_15_148,salt,,,Salt to taste
+recipe_15_148,sugar,1,tsp,1 tsp sugar
+recipe_15_148,ghee,0.75,cup,¾ cup ghee
+recipe_15_154,all-purpose flour,380,g,380 g (1 ½ cup / 13 ½ oz) all-purpose flour
+recipe_15_154,salt,0.25,tsp,¼ tsp salt
+recipe_15_154,butter,220,g,220 g (1 cup / 8 oz) butter
+recipe_15_154,white granulated sugar,110,g,110 g (½ cup / 4 oz) white granulated sugar
+recipe_15_155,butter,150,g,"150 g (½ cup) unsalted butter, softened"
+recipe_15_155,caster sugar,100,g,100 g (½ cup) caster sugar
+recipe_15_155,grated lemon rind,1,tsp,1 tsp grated lemon rind
+recipe_15_155,plain flour,120,g,"120 g (1 cup) plain flour, plus extra for dusting"
+recipe_15_155,potato flour,120,g,120 g (¾ cup) potato flour
+recipe_15_175,all-purpose flour,,,All-purpose flour
+recipe_15_175,water,,,Water
+recipe_15_175,vegetable oil,,,Vegetable oil
+recipe_15_196,white all-purpose flour,0.75,cup,¾ cup white all-purpose flour
+recipe_15_196,baking powder,2.5,tsp,2 ½ tsp baking powder
+recipe_15_196,white sugar,1,tbsp,1–2 tbsp white sugar
+recipe_15_196,salt,0.75,tsp,¾ tsp salt
+recipe_15_196,yellow or white cornmeal,1.25,cup,1 ¼ cups yellow or white cornmeal
+recipe_15_196,egg,1,,1 egg
+recipe_15_196,butter or pan dripping,2,tbsp,2–3 tbsp melted butter or pan drippings
+recipe_15_196,milk or buttermilk,1,cup,1 cup milk or buttermilk
+recipe_16_023,vegetable oil,0.5,cup,½ cup vegetable oil
+recipe_16_023,white granulated sugar,0.25,cup,¼ cup white granulated sugar
+recipe_16_023,brown sugar,0.25,cup,¼ cup brown sugar
+recipe_16_023,molasses,1,cup,1 cup molasses
+recipe_16_023,egg,1,,1 egg
+recipe_16_023,all-purpose flour,3,cup,3 cups all-purpose flour
+recipe_16_023,baking soda,1.5,tsp,1½ tsp baking soda
+recipe_16_023,ground cinnamon,1,tsp,1 tsp ground cinnamon
+recipe_16_023,ground ginger,1,tsp,1 tsp ground ginger
+recipe_16_023,salt,0.5,tsp,½ tsp salt
+recipe_16_023,water,1,cup,1 cup water
+recipe_16_025,butter,0.75,cup,¾ cup butter
+recipe_16_025,white granulated sugar,2,cup,2 cups white granulated sugar
+recipe_16_025,milk,1,cup,1 cup milk
+recipe_16_025,flour,3,cup,3 cups flour
+recipe_16_025,egg,2,,2 eggs
+recipe_16_025,cream of tartar,2,tsp,2 tsp cream of tartar
+recipe_16_025,baking soda,1,tsp,1 tsp baking soda
+recipe_16_025,sugar,,,Sugar
+recipe_16_025,ground cinnamon,,,Ground cinnamon
+recipe_16_026,white granulated sugar,2,cup,2 cups white granulated sugar
+recipe_16_026,butter,0.5,cup,½ cup butter
+recipe_16_026,egg,2,,2 eggs
+recipe_16_026,milk,1,cup,1 cup milk
+recipe_16_026,baking soda,1,tsp,1 tsp baking soda
+recipe_16_026,flour,2.5,cup,2½ cups flour
+recipe_16_026,cream of tartar,2,tsp,2 tsp cream of tartar
+recipe_16_026,salt,0.5,tsp,½ tsp salt
+recipe_16_026,cinnamon,,,Cinnamon
+recipe_16_026,sugar,,,Sugar
+recipe_16_027,all-purpose flour,344,g,344 g (2 ¾ cups or 24 oz) all-purpose flour
+recipe_16_027,salt,0.25,tsp,¼ tsp salt
+recipe_16_027,baking soda,1,tsp,1 tsp baking soda
+recipe_16_027,cream of tartar,2,tsp,2 tsp cream of tartar
+recipe_16_027,white sugar,300,g,300 g (1 ½ cups or 12 oz) white sugar
+recipe_16_027,soft shortening,205,g,205 g (1 cup or 8 oz) soft shortening
+recipe_16_027,egg,2,,"2 eggs, beaten"
+recipe_16_027,cinnamon,,,Cinnamon
+recipe_16_028,all-purpose flour,344,g,344 g (2 ¾ cups or 24 oz) all-purpose flour
+recipe_16_028,salt,0.25,tsp,¼ tsp salt
+recipe_16_028,baking soda,1,tsp,1 tsp baking soda
+recipe_16_028,cream of tartar,2,tsp,2 tsp cream of tartar
+recipe_16_028,white sugar,200,g,200 g (1 cups or 6 oz) white sugar
+recipe_16_028,soft shortening,100,g,100 g (½ cup or 4 oz) soft shortening
+recipe_16_028,butter,110,g,110 g (½ cup or 4 oz) butter
+recipe_16_028,egg,2,,"2 eggs, beaten"
+recipe_16_028,sugar,2,tbsp,2 tbsp sugar
+recipe_16_028,cinnamon,1,tsp,1 tsp cinnamon
+recipe_16_030,all-purpose flour,344,g,344 g (2 ¾ cups or 24 oz) all-purpose flour
+recipe_16_030,salt,0.25,tsp,¼ tsp salt
+recipe_16_030,baking soda,1,tsp,1 tsp baking soda
+recipe_16_030,cream of tartar,2,tsp,2 tsp cream of tartar
+recipe_16_030,superfine sugar,300,g,300 g (1½ cups or 9 oz) superfine sugar
+recipe_16_030,butter,110,g,110 g (½ cup or 4 oz) butter
+recipe_16_030,shortening,100,g,100 g (½ cup or 4 oz) shortening
+recipe_16_030,egg,2,,2 eggs
+recipe_16_030,vanilla extract,1,tsp,1 tsp vanilla extract
+recipe_16_030,sugar,3,tbsp,3 tbsp sugar
+recipe_16_030,cinnamon,1.5,tsp,1½ tsp cinnamon
+recipe_16_036,egg,3,,3 eggs
+recipe_16_036,shortening or butter,1,cup,1 cup (230 g) shortening or butter
+recipe_16_036,vanilla,,,"Vanilla, to taste"
+recipe_16_036,white granulated sugar,1,cup,1 cup (200 g) white granulated sugar
+recipe_16_036,salt,1,pinch,1 pinch of salt
+recipe_16_036,baking powder,2,tsp,2 tsp (10 g) baking powder
+recipe_16_036,flour,2,cup,2–3 cups (250–375 g) flour
+recipe_16_061,yellow or white self-rising corn meal,2,cup,2 cups yellow or white self-rising corn meal
+recipe_16_061,egg,1,,1 large egg
+recipe_16_061,buttermilk or whole milk,1.25,cup,1¼–1½ cups buttermilk or whole milk
+recipe_16_061,olive oil or vegetable oil,0.25,cup,¼ cup olive oil or vegetable oil
+recipe_16_072,yeast,30,g,30 g (1 oz) fresh yeast
+recipe_16_072,egg,2,,2 eggs
+recipe_16_072,vegetable oil,1,cup,1 cup vegetable oil
+recipe_16_072,milk,3,cup,3 cups warm milk
+recipe_16_072,white granulated sugar,1,tbsp,1 tbsp white granulated sugar
+recipe_16_072,salt,1,tbsp,1 tbsp salt
+recipe_16_072,texturized soy protein,1,cup,1 cup texturized soy protein
+recipe_16_072,all-purpose flour,8,cup,8 cups all-purpose flour
+recipe_16_074,finely-ground pure cannabi,1,cup,1 cup finely-ground pure cannabis
+recipe_16_074,flour,1,cup,1 cup flour
+recipe_16_074,water,1,cup,1 cup water
+recipe_16_074,baking powder,1,tsp,1 tsp baking powder
+recipe_16_074,cocoa powder,1,tbsp,1 tbsp cocoa powder
+recipe_16_074,butter or margarine,5,tbsp,5 tbsp butter or margarine
+recipe_16_074,white granulated sugar,1,cup,1 cup white granulated sugar
+recipe_16_089,spinach or 580 g frozen,900,g,"900 g (2 lbs) fresh spinach or 580 g (20 oz) frozen, thawed, and drained spinach"
+recipe_16_089,onion,1,,"1 large onion, finely chopped"
+recipe_16_089,extra-virgin olive oil,0.25,cup,¼ cup extra-virgin olive oil
+recipe_16_089,scallion,1,cup,1 cup chopped scallions
+recipe_16_089,parsley,0.5,cup,½ cup minced fresh parsley
+recipe_16_089,dill,1,tbsp,1 tbsp minced fresh dill
+recipe_16_089,ground nutmeg,0.25,tsp,¼ tsp freshly ground nutmeg
+recipe_16_089,lemon juice,1,tbsp,1 tbsp lemon juice
+recipe_16_089,crumbled feta cheese,0.75,cup,¾ cup crumbled feta cheese
+recipe_16_089,curd cottage cheese,0.75,cup,¾ cup small curd cottage cheese
+recipe_16_089,grated parmesan cheese,0.25,cup,¼ cup freshly grated parmesan cheese
+recipe_16_089,egg,4,,"4 eggs, beaten"
+recipe_16_089,sheets phyllo pastry,12,,12–20 sheets phyllo pastry
+recipe_16_089,clarified butter,0.666667,cup,⅔ cup clarified butter
+recipe_16_089,freshly-ground black pepper,0.25,tsp,¼ tsp freshly-ground black pepper
+recipe_16_089,salt,0.5,tsp,½ tsp salt (or to taste)
+recipe_16_095,butter,110,g,110 g butter
+recipe_16_095,light brown sugar,90,g,90 g light brown sugar
+recipe_16_095,table salt,1,g,1 g table salt
+recipe_16_095,speculaas spice,3,tsp,3 teaspoons speculaas spices
+recipe_16_095,flour,100,g,100 g flour
+recipe_16_095,self-raising flour,100,g,100 g self-raising flour
+recipe_16_095,egg,1,,"1 egg, beaten"
+recipe_16_096,spelt flour,750,g,750 g spelt flour
+recipe_16_096,salt,2,tsp,2 tsp salt
+recipe_16_096,white granulated sugar,1,tsp,1 tsp white granulated sugar
+recipe_16_096,sachet dried yeast,1,,1 sachet (7 g) dried yeast
+recipe_16_096,olive oil,2.5,tbsp,2 ½ tbsp (40 ml) olive oil
+recipe_16_096,water,500,ml,500 ml lukewarm water
+recipe_16_119,corn meal,1,cup,1 cup corn meal
+recipe_16_119,all-purpose flour,1,cup,1 cup all-purpose flour
+recipe_16_119,baking powder,4,tsp,4 tsp baking powder
+recipe_16_119,salt,0.5,tsp,½ tsp salt
+recipe_16_119,milk,1,cup,1 cup milk
+recipe_16_119,egg,1,,1 egg
+recipe_16_119,shortening,0.25,cup,¼ cup shortening
+recipe_16_119,tsp cup chopped jalape os,1,,"1 tsp–¼ cup chopped jalapeños, to taste"
+recipe_16_119,sugar,0.25,cup,¼ cup sugar (optional)
+recipe_16_119,15 ounce can whole corn,0.5,,"½ of a 15 ounce can whole corn, drained (optional)"
+recipe_16_138,ricotta cheese,426,g,426 g ricotta cheese
+recipe_16_138,egg,2,,2 eggs
+recipe_16_138,dried italian seasoning,9,g,9 g dried Italian seasoning
+recipe_16_138,shredded mozzarella cheese,340,g,340 g shredded mozzarella cheese
+recipe_16_138,grated parmesan cheese,100,g,100 g freshly grated Parmesan cheese
+recipe_16_138,frozen chopped spinach,284,g,"284 g frozen chopped spinach, thawed and squeezed dry"
+recipe_16_138,salt,,,Salt to taste
+recipe_16_138,pepper,,,Pepper to taste
+recipe_16_138,frozen white bread dough,908,g,"908 g frozen white bread dough, thawed"
+recipe_16_144,onion,3,,"3 onions, chopped finely"
+recipe_16_144,frozen spinach,1,kg,"1 kg frozen spinach, defrosted"
+recipe_16_144,grated nutmeg,0.5,tsp,½ tsp freshly grated nutmeg
+recipe_16_144,cream cheese or ricotta,250,g,250 g cream cheese or ricotta
+recipe_16_144,egg,6,,6 eggs
+recipe_16_144,sheets frozen puff pastry,4,,4 sheets frozen puff pastry
+recipe_16_144,olive oil,,,Olive oil
+recipe_16_144,salt,,,Salt to taste
+recipe_16_144,pepper,,,Pepper to taste
+recipe_16_144,egg wash,,,Egg wash
+recipe_16_147,egg,2,,2 eggs
+recipe_16_147,self raising flour,4,oz,4 oz self raising flour
+recipe_16_147,baking powder,1.5,tsp,1 ½ tsp baking powder
+recipe_16_147,superfine sugar,4,oz,4 oz superfine sugar
+recipe_16_147,butter or margarine,4,oz,4 oz butter or margarine
+recipe_16_147,vanilla extract,1,tbsp,1–2 tbsp vanilla extract (optional)
+recipe_16_147,food coloring,,,"Food coloring (optional), as desired"
+recipe_16_147,jam,2,tbsp,"2–4 tbsp jam, loosened with palette knife or similar"
+recipe_16_147,buttercream,,,Buttercream
+recipe_16_147,icing sugar,1,tbsp,1 tbsp icing sugar
+recipe_16_148,caster sugar,200,g,200 g caster sugar
+recipe_16_148,butter,200,g,200 g butter
+recipe_16_148,egg,200,g,200 g (4 whole) eggs
+recipe_16_148,vanilla extract,1,tsp,1–2 tsp vanilla extract
+recipe_16_148,self-raising flour,200,g,200 g self-raising flour
+recipe_16_148,baking powder,2,tsp,2 tsp baking powder
+recipe_16_148,jam,2,tbsp,"2–4 tbsp jam, stirred"
+recipe_16_148,buttercream frosting,,,Buttercream frosting
+recipe_16_148,icing sugar,75,g,75 g icing sugar
+recipe_16_148,superfine sugar,70,g,70 g superfine sugar
+recipe_16_148,granulated sugar,65,g,65 g granulated sugar
+recipe_16_148,demerara sugar,55,g,55 g demerara sugar
+recipe_16_149,milk,3,cup,3 cups milk
+recipe_16_149,white or yellow corn meal,1,cup,1 cup white or yellow corn meal
+recipe_16_149,black pepper,0.25,tsp,¼ teaspoon black pepper
+recipe_16_149,red pepper flake,0.125,tsp,"⅛–1 teaspoon red pepper flakes, to taste"
+recipe_16_149,scallion,1,cup,1 cup minced scallions
+recipe_16_149,salt,1,tsp,1 teaspoon salt
+recipe_16_149,egg,4,,"4 eggs, separated"
+recipe_16_149,grated cheese,0.333333,cup,"⅓ cup grated cheese, mild or sharp to taste (if used, reduce salt)"
+recipe_16_151,egg,4.5,,4.5 eggs
+recipe_16_151,powdered sugar,1,lb,"1 pound (3.5 cups) powdered sugar, sifted"
+recipe_16_151,flour,1,lb,1 pound (3–4 cups) flour
+recipe_16_151,baking powder,1,tsp,1 tsp baking powder
+recipe_16_151,anise seed,,,"Anise seeds, crushed"
+recipe_17_009,mini marshmallow,1,cup,1 cup mini marshmallows
+recipe_17_009,frozen,2,cup,"2 cups (20 oz) frozen, sliced strawberries in syrup, completely thawed"
+recipe_17_009,strawberry jello powder,1,package,1 pkg (3 oz) strawberry jello powder (known as jelly outside of North America)
+recipe_17_009,flour,2.25,cup,2¼ cups flour
+recipe_17_009,white granulated sugar,1.5,cup,1½ cups white granulated sugar
+recipe_17_009,baking powder,3,tsp,3 tsp baking powder
+recipe_17_009,salt,0.5,tsp,½ tsp salt
+recipe_17_009,shortening,0.5,cup,½ cup shortening
+recipe_17_009,milk,1,cup,1 cup milk
+recipe_17_009,egg,3,,3 eggs
+recipe_17_009,vanilla,1,tsp,1 tsp vanilla
+recipe_17_013,active dry yeast,1,package,1 package (¼ ounce) active dry yeast
+recipe_17_013,water,0.5,cup,½ cup warm water
+recipe_17_013,all-purpose flour,4,cup,4 cups all-purpose flour
+recipe_17_013,butter,1,cup,1 cup unsalted butter | 1 cup unsalted butter
+recipe_17_013,ground cinnamon,0.5,tsp,½ tsp ground cinnamon | 1 tsp ground cinnamon
+recipe_17_013,white sugar,0.5,cup,½ cup white sugar
+recipe_17_013,egg,2,,2 large eggs
+recipe_17_013,packed brown sugar,1.5,cup,1½ cups packed brown sugar
+recipe_17_013,dark corn syrup,6,tbsp,6 tbsp dark corn syrup
+recipe_17_013,finely-ground hazelnut,0.5,cup,"½ cup finely-ground hazelnuts, optional"
+recipe_17_014,apple,4,,"4 fresh apples, preferably red"
+recipe_17_014,ground cinnamon,0.5,tsp,½ tsp ground cinnamon
+recipe_17_014,white sugar,2,tbsp,2 tbsp white sugar
+recipe_17_014,butter,0.5,cup,½ cup melted butter
+recipe_17_014,filo pastry sheet,,,Filo pastry sheets
+recipe_17_041,egg,6,,"6 eggs, separated"
+recipe_17_041,cream of tartar,0.333333,tsp,⅓ tsp cream of tartar
+recipe_17_041,white granulated sugar,1,cup,1 cup white granulated sugar
+recipe_17_041,flour,0.75,cup,¾ cup flour
+recipe_17_041,lemon juice,1,tsp,1 tsp lemon juice
+recipe_17_041,vanilla,1,tsp,1 tsp vanilla
+recipe_17_043,corn meal,1,cup,1 cup corn meal
+recipe_17_043,flour,1,cup,1 cup flour
+recipe_17_043,baking powder,2,tsp,2 teaspoons baking powder
+recipe_17_043,baking soda,0.5,tsp,½ teaspoon baking soda
+recipe_17_043,brown sugar,0.25,cup,¼ cup brown sugar (optional)
+recipe_17_043,milk,0.5,cup,½ cup milk
+recipe_17_043,plain yogurt,0.5,cup,½ cup plain yogurt
+recipe_17_043,egg,1,,"1 egg, lightly beaten"
+recipe_17_043,butter or olive oil,0.25,cup,¼ cup melted butter or olive oil
+recipe_17_047,butter or margarine,200,g,200 g butter or margarine | 150 g butter or margarine
+recipe_17_047,flour,250,g,250 g flour
+recipe_17_047,dl cold water,2,,2 dl (200 ml) cold water
+recipe_17_047,baking powder,2,tsp,2 tsp baking powder
+recipe_17_047,salt,1,tsp,1 tsp salt
+recipe_17_047,pieces of chicken,3,,"3 large pieces of chicken (drumstick, thigh, breast, etc.)"
+recipe_17_047,onion,1,,"1 large onion, finely chopped"
+recipe_17_047,salt or bouillon cube,,,Salt or bouillon cubes to taste
+recipe_17_047,chile pepper or bell pepper,1,,1 fresh chile pepper or bell pepper (optional)
+recipe_17_047,bay leaf,1,,1 bay leaf
+recipe_17_047,allspice,,,Whole allspice
+recipe_17_047,peas and carrot,1,can,1–2 cans of peas and carrots
+recipe_17_047,tomato,2,,2 large tomatoes
+recipe_17_047,piece of young celery,1,,"1 piece of young celery, chopped"
+recipe_17_047,pickle,3,,"3 pickles, chopped"
+recipe_17_047,ketchup,2,tbsp,2 tbsp ketchup
+recipe_17_047,worcestershire sauce,1,tsp,1 tsp Worcestershire sauce (optional)
+recipe_17_047,piccalilli,1,tbsp,1 tbsp piccalilli (mustard can be substituted)
+recipe_17_047,hard boiled egg,3,,3 hard boiled eggs
+recipe_17_065,cornmeal,1,cup,1 cup (140 g / 4.9 oz) cornmeal
+recipe_17_065,all-purpose flour,2,cup,2 cups (275 g / 9.7 oz) all-purpose flour
+recipe_17_065,baking powder,1.5,tsp,1½ teaspoons baking powder
+recipe_17_065,maple syrup,0.5,cup,½ cup (160 g / 5.6 oz) maple syrup
+recipe_17_065,brown sugar,0.5,cup,½ cup (90 g / 3.2 oz) brown sugar
+recipe_17_065,butter,0.5,cup,"½ cup (125 g / 4.4 oz) butter, softened"
+recipe_17_065,salt,1,tsp,1 teaspoon salt
+recipe_17_065,egg,2,,2 eggs
+recipe_17_081,butter or margarine,0.25,cup,"¼ cup butter or margarine, softened slightly"
+recipe_17_081,white sugar,0.25,cup,¼ cup white sugar
+recipe_17_081,egg,1,,1 egg
+recipe_17_081,corn syrup,2,tbsp,2 tbsp corn syrup
+recipe_17_081,cooked,1,cup,"1 cup cooked, mashed butternut squash, pumpkin, or other squash"
+recipe_17_081,all-purpose flour,2.66667,cup,2 ⅔ cups all-purpose flour
+recipe_17_081,cream of tartar,2,tsp,2 tsp cream of tartar
+recipe_17_081,baking soda,1,tsp,1 tsp baking soda
+recipe_17_081,salt,1,pinch,1 pinch salt
+recipe_17_081,ground nutmeg,0.5,tsp,½ tsp ground nutmeg
+recipe_17_081,ground ginger,1,pinch,1 pinch ground ginger
+recipe_17_081,milk,0.333333,cup,⅓ cup milk (or less)
+recipe_17_107,all-purpose wheat flour,2,cup,2 cups all-purpose wheat flour
+recipe_17_107,whole-wheat flour,1,cup,1 cup whole-wheat flour
+recipe_17_107,salt,1,tsp,1 tsp salt
+recipe_17_107,dried yeast,1,tsp,1 tsp dried yeast
+recipe_17_107,olive oil,1,tbsp,1 tbsp olive oil
+recipe_17_107,water,,,Water
+recipe_17_117,tahini,6,tbsp,6 tablespoons tahini
+recipe_17_117,honey,0.5,cup,½ cup honey
+recipe_17_117,ground cinnamon,0.5,tsp,½ teaspoon ground cinnamon
+recipe_17_117,quick-cooking oats,1.5,cup,1½ cups quick-cooking oats
+recipe_17_117,walnut,0.5,cup,½ cup chopped walnuts
+recipe_17_133,all-purpose flour,500,g,500 g all-purpose flour
+recipe_17_133,instant yeast,2,tsp,2 teaspoons instant yeast
+recipe_17_133,salt,1,tsp,1 teaspoon salt
+recipe_17_133,sugar,2,tbsp,2 tablespoons sugar
+recipe_17_133,vegetable oil,2,tbsp,2 tablespoons vegetable oil
+recipe_17_133,water,300,ml,300 ml warm water
+recipe_17_144,floury potato,1,kg,1 kg floury potatoes (e.g. Yukon gold)
+recipe_17_144,butter,,,Butter
+recipe_17_144,salt and pepper,,,Salt and pepper
+recipe_17_144,flour,,,Flour
+recipe_18_005,or more slices of bread,1,,"1 or more slices of bread, sized to fit your toaster"
+recipe_18_005,butter,,,Butter
+recipe_18_005,cinnamon,,,Cinnamon
+recipe_18_005,honey,,,Honey
+recipe_18_005,jam,,,Jam
+recipe_18_005,jelly,,,Jelly
+recipe_18_005,lard,,,Lard
+recipe_18_005,margarine,,,Margarine
+recipe_18_005,sugar,,,Sugar
+recipe_18_005,peanut butter,,,Peanut butter
+recipe_18_005,avocado,,,Avocado
+recipe_18_005,scrambled egg,,,Scrambled eggs
+recipe_18_034,mozzarella cheese,0.75,lb,"¾ pound mozzarella cheese, sliced"
+recipe_18_034,extra-virgin olive oil,3,tbsp,3 tablespoons extra-virgin olive oil
+recipe_18_034,garlic,2,clove,2 cloves garlic
+recipe_18_034,can crushed tomato,1,,1 large can crushed tomatoes
+recipe_18_034,dried pepper,1,tsp,1 teaspoon dried pepper
+recipe_18_034,pizza dough,1,lb,1 pound (450 g) pizza dough
+recipe_18_034,grated pecorino romano cheese,3,tbsp,3 tablespoons grated Pecorino Romano cheese
+recipe_18_043,package puff pastry,1,,1 small package puff pastry
+recipe_18_043,bunches of acelga,6,,6 bunches of acelga (chard)
+recipe_18_043,egg,6,,6 eggs
+recipe_18_043,breadcrumb,,,Breadcrumbs
+recipe_18_043,grated cheese,,,Grated cheese
+recipe_18_043,parsley,,,Parsley
+recipe_18_043,garlic,2,tsp,2 teaspoons minced garlic
+recipe_18_043,seasoning,,,Seasoning to taste
+recipe_18_054,puff pastry,4,oz,4 oz puff pastry
+recipe_18_054,pie dough,4,oz,4 oz pie dough
+recipe_18_054,pork,4,oz,"4 oz fresh pork, diced"
+recipe_18_054,veal,4,oz,"4 oz veal, diced"
+recipe_18_054,riesling wine,1,cup,1 cup Riesling wine
+recipe_18_054,shallot,2,,"2 shallots, chopped"
+recipe_18_054,onion,1,,1 onion
+recipe_18_054,garlic clove,2,,"2 garlic cloves, minced"
+recipe_18_054,bay leave,2,,2 bay leaves
+recipe_18_054,sprigs thyme,2,,2 sprigs thyme
+recipe_18_054,salt,,,Salt
+recipe_18_054,pepper,,,Pepper
+recipe_18_054,-spice powder,4,,4-spice powder
+recipe_18_054,parsley,,,"Parsley, chopped"
+recipe_18_054,heavy cream,0.5,cup,½ cup heavy cream
+recipe_18_054,egg,1,,1 whole egg
+recipe_18_054,egg yolk,1,,1 egg yolk
+recipe_18_054,nutmeg,,,Nutmeg
+recipe_18_061,self-raising flour,0.5,lb,½ pound self-raising flour (or rice flour for gluten-free)
+recipe_18_061,butter,0.5,lb,½ pound butter
+recipe_18_061,egg,0.5,lb,½ pound (4 ea.) eggs
+recipe_18_061,caster sugar,0.5,lb,½ pound caster sugar
+recipe_18_061,vanilla extract,1,tsp,1 tsp vanilla extract (optional)
+recipe_18_061,assorted dried fruit,0.5,lb,"½ pound assorted dried fruit (currants, sultanas, and raisins, with perhaps a lesser quantity of glacé cherries; optional)"
+recipe_18_063,egg,5,,"5 eggs, yolks and whites separated"
+recipe_18_063,white granulated sugar,1,cup,1 cup white granulated sugar | 1 cup white granulated sugar
+recipe_18_063,vanilla,1,tbsp,1 tbsp vanilla | 1 tbsp vanilla
+recipe_18_063,self rising flour,1,cup,1 cup self rising flour
+recipe_18_063,sweetened condensed milk,1,can,1 can sweetened condensed milk
+recipe_18_063,evaporated milk,1,can,1 can evaporated milk
+recipe_18_063,heavy whipping cream,1.5,cup,1½ cup heavy whipping cream
+recipe_18_063,egg white,3,,3 egg whites
+recipe_18_063,cream of tartar,0.5,tsp,½ tsp cream of tartar (optional but used for stabilizing the egg whites; increasing their heat tolerance and volume)
+recipe_18_064,box of white cake mix,1,,"1 box of white cake mix, preferably with pudding in the mix"
+recipe_18_064,sweetened condensed milk,1,can,1 can of sweetened condensed milk
+recipe_18_064,evaporated milk,1,can,1 can of evaporated milk
+recipe_18_064,container of cool whip,1,,1 container of cool whip
+recipe_18_108,feta cheese,1.5,lb,1½ pounds (675 g) feta cheese
+recipe_18_108,butter,5,tbsp,"5 tablespoons butter | Butter, melted"
+recipe_18_108,flour,8,tbsp,8 tablespoons flour
+recipe_18_108,scalded milk,2,cup,2 cups (480 ml) scalded milk
+recipe_18_108,egg,7,,"7 eggs, lightly beaten"
+recipe_18_108,phyllo pastry,0.75,lb,¾ pound (330 g) phyllo pastry
+recipe_18_108,salt,,,Salt to taste
+recipe_18_108,pepper,,,Pepper to taste
+recipe_18_131,bag dark chocolate heart,1,,1 bag dark chocolate hearts | 1 bag dark chocolate hearts
+recipe_18_131,flour,3,cup,3 cups (450 g) flour
+recipe_18_131,baking powder,2.5,tsp,2½ teaspoons baking powder
+recipe_18_131,soda,0.5,tsp,½ teaspoon soda
+recipe_18_131,salt,1,tsp,1 teaspoon salt
+recipe_18_131,vegetable shortening,0.75,cup,¾ cup (180 g) vegetable shortening
+recipe_18_131,white granulated sugar,1.66667,cup,1⅔ cups (400 g) white granulated sugar
+recipe_18_131,orange zest,1,tsp,1 teaspoon orange zest
+recipe_18_131,egg,3,,3 eggs
+recipe_18_131,milk,1,cup,1 cup (240 ml) milk
+recipe_18_131,sour cream,0.5,cup,½ cup (120 ml) sour cream
+recipe_18_131,light corn syrup,0.25,cup,¼ cup (60 g) light corn syrup
+recipe_18_131,heavy cream,0.5,cup,½ cup (120 ml) heavy cream
+recipe_18_132,cream cheese,500,ml,"500 ml cream cheese, softened to room temperature"
+recipe_18_132,ricotta cheese,125,ml,125 ml ricotta cheese
+recipe_18_132,egg,6,,6 large eggs
+recipe_18_132,whipping cream,250,ml,250 ml whipping cream
+recipe_18_132,white sugar,80,ml,80 ml white sugar
+recipe_18_132,lemon juice,5,ml,5 ml lemon juice
+recipe_18_132,vanilla bean,1,,"1 vanilla bean, or 10 ml pure vanilla extract"
+recipe_18_132,fresh,250,ml,"250 ml fresh, cleaned raspberries"
+recipe_18_132,water,125,ml,125 ml water
+recipe_18_132,brown sugar,60,ml,60 ml brown sugar
+recipe_18_132,rum,30,ml,30 ml rum
+recipe_18_132,raspberry,,,Raspberries
+recipe_18_134,butter or margarine,0.5,cup,½ cup butter or margarine
+recipe_18_134,shortening,0.5,cup,½ cup shortening
+recipe_18_134,white granulated sugar,0.666667,cup,⅔ cup white granulated sugar
+recipe_18_134,salt,1,tsp,1 teaspoon salt
+recipe_18_134,vanilla,2,tsp,2 teaspoons vanilla
+recipe_18_134,egg,2,,2 eggs
+recipe_18_134,all-purpose flour,2.5,cup,2 ½ cups all-purpose flour
+recipe_18_139,butter,0.75,cup,"¾ cup unsalted butter, softened"
+recipe_18_139,white sugar,0.5,cup,½ cup white sugar
+recipe_18_139,vanilla extract,1,tsp,1 teaspoon vanilla extract
+recipe_18_139,egg yolk,2,,2 egg yolks
+recipe_18_139,all-purpose flour,2,cup,2 cups all-purpose flour
+recipe_18_139,vanilla sugar,0.5,cup,½ cup vanilla sugar
+recipe_18_139,squares semisweet chocolate,2,,"2 squares (1 ounce) semisweet chocolate, chopped"
+recipe_18_140,plain flour,350,g,350 g plain flour
+recipe_18_140,butter,200,g,200 g cold unsalted butter
+recipe_18_140,icing sugar,100,g,100 g icing sugar | 60 g icing sugar
+recipe_18_140,finely-ground almond,100,g,100 g finely-ground almonds
+recipe_18_140,egg,1,,1 egg
+recipe_18_140,vanilla sugar,1,packet,1 packet (8 g) vanilla sugar | 2 packets (16 g) of vanilla sugar
+recipe_18_140,salt,1,pinch,1 pinch salt
+recipe_18_144,toor dal,0.5,kg,½ kg toor dal
+recipe_18_144,salt,,,Salt to taste
+recipe_18_144,cardamom powder,1,tsp,1 tsp cardamom powder
+recipe_18_144,jaggery,0.5,kg,½ kg jaggery
+recipe_18_144,wheat flour,0.5,kg,½ kg wheat flour (maida)
+recipe_18_144,oil,100,ml,100 ml oil
+recipe_18_144,ghee,1,tsp,1 tsp ghee
+recipe_18_163,white granulated sugar,1,cup,1 cup white granulated sugar
+recipe_18_163,butter,2,stick,"2 sticks (1 cup, 8 ounces, or 225 g) butter, melted"
+recipe_18_163,flour,3,cup,3 cups flour
+recipe_18_163,chocolate chip,,,Chocolate chips (optional)
+recipe_18_163,oats,,,Oats (optional)
+recipe_18_166,self-raising flour,170,g,170 g (⅔ cup or 6 oz) self-raising flour
+recipe_18_166,butter or margarine,170,g,170 g (⅔ cup or 6 oz) unsalted butter or margarine
+recipe_18_166,caster sugar,170,g,170 g (⅔ cup or 6 oz) caster sugar
+recipe_18_166,egg,3,,3 eggs (170 g without shell)
+recipe_18_166,vanilla essence,1,tsp,1 tsp vanilla essence
+recipe_18_166,fruit jam,,,Fruit jam
+recipe_18_166,whipped cream or buttercream,,,Whipped cream or buttercream
+recipe_18_176,flour,3,cup,3 cups sifted flour
+recipe_18_176,white granulated sugar,1.5,cup,1½ cups white granulated sugar
+recipe_18_176,cocoa powder,1,cup,1 cup cocoa powder
+recipe_18_176,baking soda,2,tsp,2 tsp baking soda
+recipe_18_176,salt,1,tsp,1 tsp salt
+recipe_18_176,water,2,cup,2 cups water
+recipe_18_176,vegetable oil,0.75,cup,¾ cups vegetable oil
+recipe_18_176,vinegar,2,tbsp,2 tbsp vinegar
+recipe_18_176,vanilla,2,tsp,2 tsp vanilla
+recipe_18_192,fl oz milk,8,,8 fl oz (225 ml) milk
+recipe_18_192,brown sugar,2,oz,"2 oz (50 g) brown sugar, plus 1 teaspoon"
+recipe_18_192,teaspoons dried yeast,4,,4 level teaspoons dried yeast
+recipe_18_192,strong plain flour,1,lb,1 lb (450 g) strong plain flour
+recipe_18_192,teaspoon salt,1,,1 level teaspoon salt
+recipe_18_192,butter or margarine,3,oz,3 oz (75 g) butter or margarine
+recipe_18_192,teaspoon mixed spice,1,,1 level teaspoon mixed spice
+recipe_18_192,egg,1,,"1 egg, beaten"
+recipe_18_192,mixed dried fruit,12,oz,12 oz (350 g) mixed dried fruit
+recipe_18_192,clear honey,,,"Clear honey, to glaze"
+recipe_18_192,loaf tin,2,lb,"2 lb (900 g) loaf tin, well greased"
+recipe_18_194,dried fruit,4,oz,4 oz dried fruit
+recipe_18_194,brewed black tea,,,Brewed black tea
+recipe_18_194,brown or wholemeal flour,12,oz,12–14 oz brown or wholemeal flour
+recipe_18_194,brown sugar,3,oz,3–4 oz brown sugar
+recipe_18_194,mixed spice,1,tsp,1 teaspoon mixed spice
+recipe_18_194,baking powder,1,tsp,1 teaspoon baking powder
+recipe_18_194,bicarbonate of soda,0.5,tsp,½ teaspoon bicarbonate of soda
+recipe_18_194,egg,1,,1 egg
+recipe_18_194,glac cherry,,,"Glacé cherries (optional), chopped"
+recipe_19_004,shortbread crumb,1.25,cup,1¼ cups shortbread crumbs
+recipe_19_004,ground almond,0.25,cup,¼ cup ground almonds
+recipe_19_004,white granulated sugar,2,tbsp,2 tablespoons white granulated sugar | ¾ cup white granulated sugar
+recipe_19_004,almond extract,0.125,tsp,⅛ teaspoon almond extract | ¼ teaspoon almond extract
+recipe_19_004,butter,3,tbsp,3 tablespoons melted butter
+recipe_19_004,white chocolate,175,g,175 grams chopped white chocolate
+recipe_19_004,soft cream cheese,1.5,kg,1.5 kilograms soft cream cheese
+recipe_19_004,soft light cream cheese,250,g,250 grams soft light cream cheese
+recipe_19_004,egg,5,,"5 large eggs, at room temperature"
+recipe_19_004,flour,3,tbsp,3 tablespoons flour
+recipe_19_004,vanilla essence,1,tsp,1 teaspoon vanilla essence
+recipe_19_012,water,1,cup,1 cup warm water (105–115°F)
+recipe_19_012,active dry yeast,2,tbsp,2 tbsp (2 packages) of active dry yeast
+recipe_19_012,unrefined sugar,1,pinch,1 pinch unrefined sugar | ⅓ cup (packed) unrefined sugar
+recipe_19_012,soy milk,1,cup,1 cup soy milk
+recipe_19_012,vegan butter or margarine,3,tbsp,3 tbsp vegan butter or margarine
+recipe_19_012,salt,1,tbsp,1 tbsp salt
+recipe_19_012,walnut,1.5,cup,1½ cup walnuts (optional)
+recipe_19_012,soft tofu,0.25,cup,"¼ cup soft tofu (mashed), stirred until smooth"
+recipe_19_012,fine-milled or medium-milled whole-wheat flour,2.5,cup,2½ cups fine-milled or medium-milled whole-wheat flour
+recipe_19_012,14 tbsp unbleached all-purpose white flour,3,cup,3 cups + 14 tbsp unbleached all-purpose white flour
+recipe_19_013,whole-wheat,2,cup,2 cups whole-wheat
+recipe_19_013,flour,2,cup,2 cups flour
+recipe_19_013,baking soda,1,tsp,1 teaspoon baking soda
+recipe_19_013,salt,1,tsp,1 teaspoon salt
+recipe_19_013,buttermilk,2,cup,2 cups buttermilk
+recipe_19_024,shredded wisconsin ackawi cheese,2,cup,2 cups (8 ounces / 225 g) shredded Wisconsin Ackawi cheese
+recipe_19_024,parsley,0.5,cup,½ cup (120 ml) chopped fresh parsley
+recipe_19_024,onion,0.25,cup,¼ cup (60 ml) chopped onion
+recipe_19_024,egg white,1,,"1 egg white, slightly beaten"
+recipe_19_024,ground red pepper,0.25,tsp,¼ teaspoon (1.25 ml) ground red pepper
+recipe_19_024,sheets frozen puff pastry,2,,"2 sheets frozen puff pastry,"
+recipe_19_041,milk,0.25,cup,"¼ cup milk, warmed"
+recipe_19_041,yeast,1,tbsp,1 tbsp yeast
+recipe_19_041,white granulated sugar,1,tsp,1 tsp white granulated sugar | 3½ tbsp white granulated sugar
+recipe_19_041,all-purpose flour,3,cup,3 cups all-purpose flour
+recipe_19_041,butter,0.5,lb,½ lb (1 cup) butter
+recipe_19_041,salt,1,pinch,1 pinch salt
+recipe_19_041,baking powder,0.5,tsp,½ tsp baking powder
+recipe_19_041,egg yolk,3,,3 egg yolks
+recipe_19_041,sour cream,0.5,cup,½ cup sour cream
+recipe_19_041,vanilla,0.5,tsp,½ tsp vanilla
+recipe_19_041,filling,,,"Filling (e.g. walnut filling, jam, etc.)"
+recipe_19_042,bread flour,3.25,cup,3¼ cups bread flour
+recipe_19_042,salt,1,tsp,1 tsp salt
+recipe_19_042,milk,7,oz,7–8 oz milk
+recipe_19_042,water,0.25,cup,¼ cup water
+recipe_19_042,active dry yeast,2,tsp,2 tsp active dry yeast
+recipe_19_042,white sugar,2,tbsp,2 tbsp white sugar
+recipe_19_042,butter,0.25,cup,¼ cup unsalted butter
+recipe_19_042,egg,1,,1 egg
+recipe_19_043,active dry yeast,1,tsp,1 teaspoon active dry yeast
+recipe_19_043,milk,1.25,cup,1¼ cups (300 ml) lukewarm milk
+recipe_19_043,white sugar,1,tbsp,1 tablespoon white sugar
+recipe_19_043,unbleached all-purpose flour,3,cup,3 cups (360 g) unbleached all-purpose flour
+recipe_19_043,salt,0.25,tsp,¼ teaspoon salt
+recipe_19_043,butter,2,tbsp,"2 tablespoons butter, melted and cooled"
+recipe_19_056,plain yoghurt,125,g,125 g (½ cup) plain yoghurt
+recipe_19_056,water,125,g,125 g (½ cup) water
+recipe_19_056,honey,2,tsp,2 tsp honey
+recipe_19_056,all-purpose flour,250,g,250 g (1 cup) all-purpose flour
+recipe_19_085,all-purpose flour,3,cup,3 cups all-purpose flour
+recipe_19_085,salt,1,tsp,1 teaspoon salt
+recipe_19_085,baking soda,1,tsp,1 teaspoon baking soda
+recipe_19_085,baking powder,1,tsp,1 teaspoon baking powder
+recipe_19_085,ground cinnamon,3,tsp,3 teaspoons ground cinnamon
+recipe_19_085,egg,3,,3 eggs
+recipe_19_085,vegetable oil,1,cup,1 cup vegetable oil
+recipe_19_085,white sugar,2.25,cup,2¼ cups white sugar
+recipe_19_085,vanilla extract,3,tsp,3 teaspoons vanilla extract
+recipe_19_085,grated zucchini,2,cup,2 cups grated zucchini

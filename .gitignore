@@ -1,0 +1,10 @@
+.env
+target/
+.cache/
+relate-data/
+.relate.pid
+.relate.log
+relate-data.auth-token
+bkup/relate-embedded-aura/.env.aura
+bkup/relate-embedded-aura/.aura-create.out
+.idea/

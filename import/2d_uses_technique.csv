@@ -1,0 +1,1374 @@
+recipeId,techniqueName
+recipe_00_001,beating
+recipe_00_001,baking
+recipe_00_001,cooling
+recipe_00_002,creaming
+recipe_00_002,beating
+recipe_00_002,sifting
+recipe_00_002,greasing the pan
+recipe_00_002,preheating
+recipe_00_002,baking
+recipe_00_051,baking
+recipe_00_052,creaming
+recipe_00_052,beating
+recipe_00_052,sifting
+recipe_00_052,baking
+recipe_00_054,whisking
+recipe_00_054,greasing the pan
+recipe_00_061,proofing
+recipe_00_061,sifting
+recipe_00_061,greasing the pan
+recipe_00_062,creaming
+recipe_00_062,folding
+recipe_00_062,whisking
+recipe_00_062,beating
+recipe_00_062,greasing the pan
+recipe_00_062,baking
+recipe_00_062,cooling
+recipe_00_064,baking
+recipe_00_090,baking
+recipe_00_090,melting
+recipe_00_091,sifting
+recipe_00_091,greasing the pan
+recipe_00_091,baking
+recipe_00_091,melting
+recipe_00_091,cooling
+recipe_00_092,proofing
+recipe_00_092,shaping
+recipe_00_093,greasing the pan
+recipe_00_093,preheating
+recipe_00_093,baking
+recipe_00_093,melting
+recipe_00_093,glazing and icing
+recipe_00_093,cooling
+recipe_00_097,sifting
+recipe_00_097,baking
+recipe_00_098,creaming
+recipe_00_098,folding
+recipe_00_098,beating
+recipe_00_098,sifting
+recipe_00_098,greasing the pan
+recipe_00_098,baking
+recipe_00_122,creaming
+recipe_00_122,greasing the pan
+recipe_00_122,preheating
+recipe_00_122,baking
+recipe_00_156,sifting
+recipe_00_156,greasing the pan
+recipe_00_156,preheating
+recipe_00_156,baking
+recipe_00_156,melting
+recipe_00_156,glazing and icing
+recipe_00_156,cooling
+recipe_00_160,rolling out
+recipe_00_160,shaping
+recipe_00_160,baking
+recipe_00_181,proofing
+recipe_00_181,beating
+recipe_00_181,preheating
+recipe_00_181,baking
+recipe_01_019,preheating
+recipe_01_019,baking
+recipe_01_023,creaming
+recipe_01_023,whisking
+recipe_01_023,beating
+recipe_01_023,greasing the pan
+recipe_01_023,baking
+recipe_01_023,cooling
+recipe_01_033,folding
+recipe_01_033,whisking
+recipe_01_036,greasing the pan
+recipe_01_036,preheating
+recipe_01_036,baking
+recipe_01_038,creaming
+recipe_01_038,sifting
+recipe_01_038,preheating
+recipe_01_038,baking
+recipe_01_115,folding
+recipe_01_115,rolling out
+recipe_01_115,preheating
+recipe_01_115,baking
+recipe_01_124,rolling out
+recipe_01_124,baking
+recipe_01_152,kneading
+recipe_01_152,folding
+recipe_01_152,rolling out
+recipe_01_152,baking
+recipe_01_159,kneading
+recipe_01_159,sifting
+recipe_01_159,rolling out
+recipe_01_159,greasing the pan
+recipe_01_159,preheating
+recipe_01_159,baking
+recipe_01_160,beating
+recipe_01_160,rolling out
+recipe_01_160,greasing the pan
+recipe_01_160,preheating
+recipe_01_160,baking
+recipe_01_164,creaming
+recipe_01_164,kneading
+recipe_01_164,whisking
+recipe_01_164,beating
+recipe_01_164,preheating
+recipe_01_164,baking
+recipe_01_171,creaming
+recipe_01_171,folding
+recipe_01_171,beating
+recipe_01_171,sifting
+recipe_01_171,shaping
+recipe_01_171,greasing the pan
+recipe_01_171,baking
+recipe_01_171,melting
+recipe_01_171,cooling
+recipe_01_183,folding
+recipe_01_183,beating
+recipe_01_183,greasing the pan
+recipe_01_183,preheating
+recipe_01_183,baking
+recipe_01_183,cooling
+recipe_02_022,creaming
+recipe_02_022,greasing the pan
+recipe_02_022,baking
+recipe_02_047,folding
+recipe_02_047,whisking
+recipe_02_047,beating
+recipe_02_047,rolling out
+recipe_02_047,preheating
+recipe_02_047,baking
+recipe_02_047,melting
+recipe_02_047,cooling
+recipe_02_055,creaming
+recipe_02_055,beating
+recipe_02_055,greasing the pan
+recipe_02_055,preheating
+recipe_02_055,baking
+recipe_02_055,melting
+recipe_02_055,cooling
+recipe_02_058,beating
+recipe_02_058,shaping
+recipe_02_058,greasing the pan
+recipe_02_058,preheating
+recipe_02_058,baking
+recipe_02_058,melting
+recipe_02_058,cooling
+recipe_02_082,shaping
+recipe_02_082,preheating
+recipe_02_082,baking
+recipe_02_126,folding
+recipe_02_126,preheating
+recipe_02_126,baking
+recipe_02_149,folding
+recipe_02_149,beating
+recipe_02_149,greasing the pan
+recipe_02_149,baking
+recipe_02_149,cooling
+recipe_02_159,beating
+recipe_02_159,shaping
+recipe_02_159,baking
+recipe_02_159,cooling
+recipe_02_162,beating
+recipe_02_162,greasing the pan
+recipe_02_162,baking
+recipe_02_162,melting
+recipe_02_162,glazing and icing
+recipe_02_163,creaming
+recipe_02_163,baking
+recipe_02_163,glazing and icing
+recipe_02_163,cooling
+recipe_03_017,greasing the pan
+recipe_03_017,preheating
+recipe_03_017,baking
+recipe_03_026,folding
+recipe_03_026,preheating
+recipe_03_026,baking
+recipe_03_026,melting
+recipe_03_041,creaming
+recipe_03_041,whisking
+recipe_03_041,beating
+recipe_03_041,shaping
+recipe_03_041,greasing the pan
+recipe_03_041,preheating
+recipe_03_041,baking
+recipe_03_045,baking
+recipe_03_049,folding
+recipe_03_049,rolling out
+recipe_03_049,preheating
+recipe_03_049,baking
+recipe_03_080,baking
+recipe_03_080,melting
+recipe_03_143,baking
+recipe_03_143,cooling
+recipe_03_144,proofing
+recipe_03_144,preheating
+recipe_03_144,baking
+recipe_03_149,whisking
+recipe_03_149,beating
+recipe_03_149,rolling out
+recipe_03_149,preheating
+recipe_03_149,baking
+recipe_03_149,cooling
+recipe_03_150,beating
+recipe_03_150,sifting
+recipe_03_150,preheating
+recipe_03_150,baking
+recipe_03_150,melting
+recipe_03_151,beating
+recipe_03_151,preheating
+recipe_03_151,baking
+recipe_03_151,melting
+recipe_03_151,cooling
+recipe_03_152,creaming
+recipe_03_152,beating
+recipe_03_152,sifting
+recipe_03_152,preheating
+recipe_03_152,baking
+recipe_03_154,creaming
+recipe_03_154,folding
+recipe_03_154,preheating
+recipe_03_154,baking
+recipe_03_155,creaming
+recipe_03_155,preheating
+recipe_03_155,baking
+recipe_03_157,creaming
+recipe_03_157,beating
+recipe_03_157,greasing the pan
+recipe_03_157,preheating
+recipe_03_157,baking
+recipe_03_157,cooling
+recipe_03_158,creaming
+recipe_03_158,folding
+recipe_03_158,baking
+recipe_03_159,creaming
+recipe_03_159,folding
+recipe_03_159,beating
+recipe_03_159,sifting
+recipe_03_159,preheating
+recipe_03_159,baking
+recipe_03_163,sifting
+recipe_03_163,greasing the pan
+recipe_03_163,preheating
+recipe_03_163,baking
+recipe_03_166,shaping
+recipe_03_166,greasing the pan
+recipe_03_166,baking
+recipe_03_166,melting
+recipe_03_170,beating
+recipe_03_170,sifting
+recipe_03_170,greasing the pan
+recipe_03_170,preheating
+recipe_03_170,baking
+recipe_03_170,cooling
+recipe_03_175,whisking
+recipe_03_175,preheating
+recipe_03_175,baking
+recipe_03_175,melting
+recipe_03_175,cooling
+recipe_03_185,creaming
+recipe_03_185,sifting
+recipe_03_185,greasing the pan
+recipe_03_185,preheating
+recipe_03_185,baking
+recipe_03_188,rolling out
+recipe_03_198,rolling out
+recipe_03_198,greasing the pan
+recipe_03_198,baking
+recipe_03_198,glazing and icing
+recipe_04_011,kneading
+recipe_04_011,proofing
+recipe_04_011,folding
+recipe_04_011,sifting
+recipe_04_011,baking
+recipe_04_019,kneading
+recipe_04_019,shaping
+recipe_04_019,baking
+recipe_04_025,rolling out
+recipe_04_025,shaping
+recipe_04_025,baking
+recipe_04_025,cooling
+recipe_04_035,folding
+recipe_04_035,preheating
+recipe_04_035,baking
+recipe_04_039,whisking
+recipe_04_039,beating
+recipe_04_039,cooling
+recipe_04_040,proofing
+recipe_04_040,whisking
+recipe_04_040,beating
+recipe_04_040,preheating
+recipe_04_040,baking
+recipe_04_040,cooling
+recipe_04_052,creaming
+recipe_04_052,folding
+recipe_04_052,beating
+recipe_04_052,greasing the pan
+recipe_04_052,baking
+recipe_04_052,cooling
+recipe_04_059,beating
+recipe_04_059,baking
+recipe_04_059,glazing and icing
+recipe_04_072,folding
+recipe_04_072,beating
+recipe_04_072,baking
+recipe_04_076,preheating
+recipe_04_076,baking
+recipe_04_080,kneading
+recipe_04_080,proofing
+recipe_04_080,folding
+recipe_04_080,preheating
+recipe_04_080,baking
+recipe_04_085,folding
+recipe_04_085,whisking
+recipe_04_085,baking
+recipe_04_085,melting
+recipe_04_088,proofing
+recipe_04_088,beating
+recipe_04_088,baking
+recipe_04_090,beating
+recipe_04_090,greasing the pan
+recipe_04_090,preheating
+recipe_04_090,baking
+recipe_04_092,folding
+recipe_04_092,beating
+recipe_04_092,greasing the pan
+recipe_04_092,preheating
+recipe_04_092,baking
+recipe_04_096,sifting
+recipe_04_096,rolling out
+recipe_04_096,preheating
+recipe_04_096,baking
+recipe_04_096,cooling
+recipe_04_098,whisking
+recipe_04_098,preheating
+recipe_04_098,baking
+recipe_04_117,whisking
+recipe_04_117,baking
+recipe_04_117,melting
+recipe_04_125,whisking
+recipe_04_125,beating
+recipe_04_125,sifting
+recipe_04_125,shaping
+recipe_04_125,greasing the pan
+recipe_04_125,baking
+recipe_04_125,cooling
+recipe_04_143,rolling out
+recipe_04_143,preheating
+recipe_04_143,baking
+recipe_04_143,cooling
+recipe_04_176,preheating
+recipe_04_176,baking
+recipe_04_176,glazing and icing
+recipe_04_184,kneading
+recipe_04_184,folding
+recipe_04_184,beating
+recipe_04_184,rolling out
+recipe_04_184,shaping
+recipe_04_184,preheating
+recipe_04_184,baking
+recipe_04_184,cooling
+recipe_04_198,greasing the pan
+recipe_04_198,baking
+recipe_05_005,folding
+recipe_05_005,sifting
+recipe_05_005,greasing the pan
+recipe_05_005,baking
+recipe_05_005,glazing and icing
+recipe_05_008,kneading
+recipe_05_008,rolling out
+recipe_05_008,shaping
+recipe_05_008,greasing the pan
+recipe_05_008,preheating
+recipe_05_008,baking
+recipe_05_008,melting
+recipe_05_041,creaming
+recipe_05_041,folding
+recipe_05_041,beating
+recipe_05_041,sifting
+recipe_05_041,baking
+recipe_05_041,melting
+recipe_05_052,beating
+recipe_05_052,sifting
+recipe_05_052,greasing the pan
+recipe_05_052,preheating
+recipe_05_052,baking
+recipe_05_052,cooling
+recipe_05_053,creaming
+recipe_05_053,beating
+recipe_05_053,baking
+recipe_05_053,melting
+recipe_05_053,cooling
+recipe_05_061,kneading
+recipe_05_061,shaping
+recipe_05_061,greasing the pan
+recipe_05_076,greasing the pan
+recipe_05_076,preheating
+recipe_05_076,baking
+recipe_05_091,creaming
+recipe_05_091,beating
+recipe_05_091,greasing the pan
+recipe_05_091,baking
+recipe_05_091,cooling
+recipe_05_104,folding
+recipe_05_104,beating
+recipe_05_104,sifting
+recipe_05_104,shaping
+recipe_05_104,preheating
+recipe_05_104,baking
+recipe_05_104,melting
+recipe_05_104,glazing and icing
+recipe_05_104,cooling
+recipe_05_130,preheating
+recipe_05_130,baking
+recipe_05_162,kneading
+recipe_05_162,folding
+recipe_05_162,rolling out
+recipe_05_162,baking
+recipe_05_162,cooling
+recipe_05_189,whisking
+recipe_05_189,beating
+recipe_05_189,preheating
+recipe_05_190,creaming
+recipe_05_190,folding
+recipe_05_190,beating
+recipe_05_190,sifting
+recipe_05_190,greasing the pan
+recipe_05_190,baking
+recipe_05_190,glazing and icing
+recipe_05_190,cooling
+recipe_06_021,kneading
+recipe_06_021,baking
+recipe_06_035,kneading
+recipe_06_035,folding
+recipe_06_035,whisking
+recipe_06_035,beating
+recipe_06_035,rolling out
+recipe_06_035,baking
+recipe_06_035,melting
+recipe_06_036,proofing
+recipe_06_036,rolling out
+recipe_06_036,preheating
+recipe_06_036,baking
+recipe_06_039,greasing the pan
+recipe_06_039,baking
+recipe_06_039,melting
+recipe_06_039,cooling
+recipe_06_041,greasing the pan
+recipe_06_041,baking
+recipe_06_041,melting
+recipe_06_042,kneading
+recipe_06_042,rolling out
+recipe_06_042,shaping
+recipe_06_045,creaming
+recipe_06_045,whisking
+recipe_06_045,beating
+recipe_06_045,shaping
+recipe_06_045,preheating
+recipe_06_045,baking
+recipe_06_045,melting
+recipe_06_045,glazing and icing
+recipe_06_045,cooling
+recipe_06_073,folding
+recipe_06_073,beating
+recipe_06_073,preheating
+recipe_06_073,baking
+recipe_06_073,cooling
+recipe_06_075,kneading
+recipe_06_075,folding
+recipe_06_075,rolling out
+recipe_06_075,cooling
+recipe_06_101,kneading
+recipe_06_101,sifting
+recipe_06_114,folding
+recipe_06_114,greasing the pan
+recipe_06_114,baking
+recipe_06_123,kneading
+recipe_06_123,melting
+recipe_06_124,shaping
+recipe_06_124,greasing the pan
+recipe_06_135,creaming
+recipe_06_135,preheating
+recipe_06_135,baking
+recipe_06_157,preheating
+recipe_06_157,baking
+recipe_06_198,beating
+recipe_06_198,preheating
+recipe_06_198,baking
+recipe_07_000,rolling out
+recipe_07_000,greasing the pan
+recipe_07_000,preheating
+recipe_07_000,baking
+recipe_07_004,rolling out
+recipe_07_004,preheating
+recipe_07_004,baking
+recipe_07_004,melting
+recipe_07_004,cooling
+recipe_07_007,beating
+recipe_07_007,greasing the pan
+recipe_07_007,baking
+recipe_07_007,melting
+recipe_07_007,cooling
+recipe_07_008,creaming
+recipe_07_008,sifting
+recipe_07_008,rolling out
+recipe_07_008,preheating
+recipe_07_008,baking
+recipe_07_008,glazing and icing
+recipe_07_008,cooling
+recipe_07_031,whisking
+recipe_07_031,baking
+recipe_07_031,cooling
+recipe_07_032,creaming
+recipe_07_032,folding
+recipe_07_032,beating
+recipe_07_032,greasing the pan
+recipe_07_032,baking
+recipe_07_032,glazing and icing
+recipe_07_032,cooling
+recipe_07_087,creaming
+recipe_07_087,greasing the pan
+recipe_07_100,rolling out
+recipe_07_100,baking
+recipe_07_100,cooling
+recipe_07_128,greasing the pan
+recipe_07_128,preheating
+recipe_07_128,baking
+recipe_07_149,proofing
+recipe_07_149,shaping
+recipe_07_149,greasing the pan
+recipe_07_149,preheating
+recipe_07_149,baking
+recipe_07_155,shaping
+recipe_07_155,greasing the pan
+recipe_07_155,preheating
+recipe_07_155,baking
+recipe_07_155,cooling
+recipe_07_166,kneading
+recipe_07_166,rolling out
+recipe_07_166,shaping
+recipe_07_166,greasing the pan
+recipe_07_166,baking
+recipe_07_166,glazing and icing
+recipe_07_170,creaming
+recipe_07_170,folding
+recipe_07_170,beating
+recipe_07_170,sifting
+recipe_07_170,preheating
+recipe_07_170,baking
+recipe_07_184,kneading
+recipe_07_194,folding
+recipe_07_194,rolling out
+recipe_07_194,shaping
+recipe_08_001,kneading
+recipe_08_003,beating
+recipe_08_003,greasing the pan
+recipe_08_003,preheating
+recipe_08_003,baking
+recipe_08_010,beating
+recipe_08_010,baking
+recipe_08_010,glazing and icing
+recipe_08_031,folding
+recipe_08_031,beating
+recipe_08_031,sifting
+recipe_08_031,greasing the pan
+recipe_08_031,baking
+recipe_08_031,glazing and icing
+recipe_08_031,cooling
+recipe_08_085,kneading
+recipe_08_104,creaming
+recipe_08_104,folding
+recipe_08_104,whisking
+recipe_08_104,beating
+recipe_08_104,sifting
+recipe_08_104,greasing the pan
+recipe_08_104,preheating
+recipe_08_104,baking
+recipe_08_104,cooling
+recipe_08_107,greasing the pan
+recipe_08_107,preheating
+recipe_08_107,baking
+recipe_08_107,cooling
+recipe_08_137,kneading
+recipe_08_137,folding
+recipe_08_137,shaping
+recipe_08_137,greasing the pan
+recipe_08_137,preheating
+recipe_08_137,baking
+recipe_08_159,folding
+recipe_08_159,beating
+recipe_08_159,shaping
+recipe_08_159,preheating
+recipe_08_159,baking
+recipe_08_159,melting
+recipe_08_171,rolling out
+recipe_08_171,preheating
+recipe_08_171,baking
+recipe_08_188,kneading
+recipe_08_188,beating
+recipe_08_188,rolling out
+recipe_08_188,shaping
+recipe_08_188,baking
+recipe_08_188,melting
+recipe_09_006,kneading
+recipe_09_006,rolling out
+recipe_09_006,shaping
+recipe_09_009,kneading
+recipe_09_009,proofing
+recipe_09_009,rolling out
+recipe_09_009,shaping
+recipe_09_009,greasing the pan
+recipe_09_009,preheating
+recipe_09_009,baking
+recipe_09_021,folding
+recipe_09_021,shaping
+recipe_09_025,preheating
+recipe_09_025,baking
+recipe_09_031,proofing
+recipe_09_031,whisking
+recipe_09_031,preheating
+recipe_09_051,kneading
+recipe_09_051,greasing the pan
+recipe_09_051,preheating
+recipe_09_051,baking
+recipe_09_072,beating
+recipe_09_072,shaping
+recipe_09_072,baking
+recipe_09_073,folding
+recipe_09_073,sifting
+recipe_09_073,preheating
+recipe_09_073,baking
+recipe_09_073,cooling
+recipe_09_075,greasing the pan
+recipe_09_076,whisking
+recipe_09_076,greasing the pan
+recipe_09_083,greasing the pan
+recipe_09_083,preheating
+recipe_09_083,baking
+recipe_09_083,melting
+recipe_09_084,creaming
+recipe_09_084,folding
+recipe_09_084,beating
+recipe_09_084,sifting
+recipe_09_084,greasing the pan
+recipe_09_084,baking
+recipe_09_085,beating
+recipe_09_085,sifting
+recipe_09_085,greasing the pan
+recipe_09_085,preheating
+recipe_09_085,baking
+recipe_09_098,rolling out
+recipe_09_098,shaping
+recipe_09_098,melting
+recipe_09_101,creaming
+recipe_09_101,whisking
+recipe_09_101,preheating
+recipe_09_101,baking
+recipe_09_101,glazing and icing
+recipe_09_101,cooling
+recipe_09_106,folding
+recipe_09_106,beating
+recipe_09_106,greasing the pan
+recipe_09_106,preheating
+recipe_09_106,baking
+recipe_09_106,glazing and icing
+recipe_09_112,beating
+recipe_09_112,baking
+recipe_09_112,melting
+recipe_09_112,cooling
+recipe_09_113,whisking
+recipe_09_113,baking
+recipe_09_113,cooling
+recipe_09_114,whisking
+recipe_09_114,beating
+recipe_09_114,sifting
+recipe_09_114,rolling out
+recipe_09_114,greasing the pan
+recipe_09_114,preheating
+recipe_09_114,baking
+recipe_09_114,glazing and icing
+recipe_09_114,cooling
+recipe_09_117,folding
+recipe_09_117,sifting
+recipe_09_117,greasing the pan
+recipe_09_117,preheating
+recipe_09_117,baking
+recipe_09_117,glazing and icing
+recipe_09_117,cooling
+recipe_09_119,folding
+recipe_09_119,whisking
+recipe_09_119,sifting
+recipe_09_119,greasing the pan
+recipe_09_119,baking
+recipe_09_119,melting
+recipe_09_119,glazing and icing
+recipe_09_119,cooling
+recipe_09_124,folding
+recipe_09_124,beating
+recipe_09_124,baking
+recipe_09_125,beating
+recipe_09_125,greasing the pan
+recipe_09_125,baking
+recipe_09_125,cooling
+recipe_09_154,beating
+recipe_09_154,melting
+recipe_09_154,glazing and icing
+recipe_09_177,kneading
+recipe_09_177,proofing
+recipe_09_177,beating
+recipe_09_177,shaping
+recipe_09_177,baking
+recipe_09_177,melting
+recipe_09_179,creaming
+recipe_09_179,sifting
+recipe_09_179,shaping
+recipe_09_179,greasing the pan
+recipe_09_179,preheating
+recipe_09_179,baking
+recipe_09_179,cooling
+recipe_09_184,kneading
+recipe_09_184,folding
+recipe_09_184,greasing the pan
+recipe_09_185,kneading
+recipe_09_185,folding
+recipe_09_185,beating
+recipe_09_185,sifting
+recipe_09_185,shaping
+recipe_09_185,preheating
+recipe_09_185,baking
+recipe_09_185,melting
+recipe_09_185,glazing and icing
+recipe_09_197,folding
+recipe_09_197,beating
+recipe_09_197,greasing the pan
+recipe_09_197,preheating
+recipe_09_197,baking
+recipe_09_197,melting
+recipe_10_007,kneading
+recipe_10_007,preheating
+recipe_10_007,baking
+recipe_10_010,kneading
+recipe_10_010,shaping
+recipe_10_010,preheating
+recipe_10_013,kneading
+recipe_10_013,folding
+recipe_10_013,rolling out
+recipe_10_013,greasing the pan
+recipe_10_013,melting
+recipe_10_015,shaping
+recipe_10_015,baking
+recipe_10_019,folding
+recipe_10_019,beating
+recipe_10_019,greasing the pan
+recipe_10_019,preheating
+recipe_10_019,baking
+recipe_10_019,glazing and icing
+recipe_10_019,cooling
+recipe_10_050,folding
+recipe_10_050,whisking
+recipe_10_050,beating
+recipe_10_050,greasing the pan
+recipe_10_050,baking
+recipe_10_055,kneading
+recipe_10_055,beating
+recipe_10_055,sifting
+recipe_10_055,rolling out
+recipe_10_055,preheating
+recipe_10_055,baking
+recipe_10_055,melting
+recipe_10_055,cooling
+recipe_10_056,beating
+recipe_10_056,baking
+recipe_10_056,glazing and icing
+recipe_10_080,kneading
+recipe_10_080,rolling out
+recipe_10_080,greasing the pan
+recipe_10_080,preheating
+recipe_10_080,baking
+recipe_10_080,melting
+recipe_10_121,beating
+recipe_10_121,sifting
+recipe_10_121,preheating
+recipe_10_121,baking
+recipe_10_121,melting
+recipe_10_121,glazing and icing
+recipe_10_121,cooling
+recipe_10_131,proofing
+recipe_10_131,beating
+recipe_10_133,proofing
+recipe_10_133,greasing the pan
+recipe_10_161,baking
+recipe_10_162,kneading
+recipe_10_162,proofing
+recipe_10_162,shaping
+recipe_10_162,baking
+recipe_10_163,preheating
+recipe_10_163,baking
+recipe_10_185,whisking
+recipe_10_185,beating
+recipe_10_185,greasing the pan
+recipe_10_185,preheating
+recipe_10_185,baking
+recipe_10_185,melting
+recipe_10_185,glazing and icing
+recipe_10_185,cooling
+recipe_10_191,kneading
+recipe_10_191,rolling out
+recipe_10_191,greasing the pan
+recipe_10_194,creaming
+recipe_10_194,beating
+recipe_10_194,greasing the pan
+recipe_10_194,baking
+recipe_11_043,kneading
+recipe_11_043,rolling out
+recipe_11_043,preheating
+recipe_11_043,baking
+recipe_11_044,kneading
+recipe_11_044,shaping
+recipe_11_044,greasing the pan
+recipe_11_044,preheating
+recipe_11_044,baking
+recipe_11_060,beating
+recipe_11_060,rolling out
+recipe_11_068,creaming
+recipe_11_068,beating
+recipe_11_068,preheating
+recipe_11_068,baking
+recipe_11_068,melting
+recipe_11_069,kneading
+recipe_11_069,proofing
+recipe_11_069,shaping
+recipe_11_069,preheating
+recipe_11_069,baking
+recipe_11_069,melting
+recipe_11_069,cooling
+recipe_11_088,kneading
+recipe_11_088,whisking
+recipe_11_088,beating
+recipe_11_088,shaping
+recipe_11_088,baking
+recipe_11_091,creaming
+recipe_11_091,whisking
+recipe_11_091,sifting
+recipe_11_091,preheating
+recipe_11_091,baking
+recipe_11_091,cooling
+recipe_11_102,kneading
+recipe_11_102,proofing
+recipe_11_102,greasing the pan
+recipe_11_102,baking
+recipe_11_102,melting
+recipe_11_131,kneading
+recipe_11_131,folding
+recipe_11_131,sifting
+recipe_11_131,rolling out
+recipe_11_148,kneading
+recipe_11_148,folding
+recipe_11_148,beating
+recipe_11_148,sifting
+recipe_11_148,rolling out
+recipe_11_148,greasing the pan
+recipe_11_148,preheating
+recipe_11_148,baking
+recipe_11_148,glazing and icing
+recipe_11_148,cooling
+recipe_11_150,kneading
+recipe_11_150,folding
+recipe_11_150,beating
+recipe_11_150,rolling out
+recipe_11_150,greasing the pan
+recipe_11_150,baking
+recipe_11_189,kneading
+recipe_11_189,proofing
+recipe_11_189,sifting
+recipe_11_189,greasing the pan
+recipe_11_189,baking
+recipe_11_189,cooling
+recipe_11_190,kneading
+recipe_11_190,folding
+recipe_11_190,beating
+recipe_11_190,sifting
+recipe_11_190,rolling out
+recipe_11_190,shaping
+recipe_11_190,greasing the pan
+recipe_11_190,preheating
+recipe_11_190,baking
+recipe_11_193,folding
+recipe_12_023,baking
+recipe_12_023,melting
+recipe_12_032,kneading
+recipe_12_039,kneading
+recipe_12_039,sifting
+recipe_12_039,rolling out
+recipe_12_039,baking
+recipe_12_039,cooling
+recipe_12_040,folding
+recipe_12_040,rolling out
+recipe_12_040,shaping
+recipe_12_040,preheating
+recipe_12_040,baking
+recipe_12_053,beating
+recipe_12_053,greasing the pan
+recipe_12_053,baking
+recipe_12_054,creaming
+recipe_12_054,beating
+recipe_12_054,sifting
+recipe_12_054,greasing the pan
+recipe_12_054,preheating
+recipe_12_054,baking
+recipe_12_055,creaming
+recipe_12_055,greasing the pan
+recipe_12_055,preheating
+recipe_12_055,baking
+recipe_12_057,greasing the pan
+recipe_12_057,baking
+recipe_12_059,beating
+recipe_12_059,greasing the pan
+recipe_12_059,baking
+recipe_12_089,kneading
+recipe_12_089,proofing
+recipe_12_089,shaping
+recipe_12_089,greasing the pan
+recipe_12_089,preheating
+recipe_12_089,baking
+recipe_12_111,sifting
+recipe_12_111,greasing the pan
+recipe_12_111,preheating
+recipe_12_111,baking
+recipe_12_141,kneading
+recipe_12_141,proofing
+recipe_12_141,folding
+recipe_12_141,shaping
+recipe_12_141,preheating
+recipe_12_141,baking
+recipe_12_149,kneading
+recipe_12_149,proofing
+recipe_12_149,beating
+recipe_12_149,preheating
+recipe_12_149,baking
+recipe_12_149,melting
+recipe_12_149,cooling
+recipe_12_160,folding
+recipe_12_160,beating
+recipe_12_160,melting
+recipe_12_177,beating
+recipe_12_177,greasing the pan
+recipe_12_177,preheating
+recipe_12_177,baking
+recipe_12_178,folding
+recipe_12_178,beating
+recipe_12_178,greasing the pan
+recipe_12_178,preheating
+recipe_12_178,baking
+recipe_12_178,cooling
+recipe_13_000,kneading
+recipe_13_000,folding
+recipe_13_000,rolling out
+recipe_13_000,preheating
+recipe_13_000,baking
+recipe_13_017,creaming
+recipe_13_017,preheating
+recipe_13_017,baking
+recipe_13_017,melting
+recipe_13_017,cooling
+recipe_13_018,preheating
+recipe_13_018,baking
+recipe_13_020,creaming
+recipe_13_020,kneading
+recipe_13_062,kneading
+recipe_13_062,folding
+recipe_13_062,shaping
+recipe_13_086,baking
+recipe_13_086,melting
+recipe_13_086,cooling
+recipe_13_087,folding
+recipe_13_087,beating
+recipe_13_087,preheating
+recipe_13_087,baking
+recipe_13_087,melting
+recipe_13_087,cooling
+recipe_13_089,kneading
+recipe_13_089,proofing
+recipe_13_089,shaping
+recipe_13_089,greasing the pan
+recipe_13_089,baking
+recipe_13_093,preheating
+recipe_13_093,baking
+recipe_13_096,kneading
+recipe_13_096,rolling out
+recipe_13_096,preheating
+recipe_13_096,baking
+recipe_13_121,kneading
+recipe_13_121,proofing
+recipe_13_121,whisking
+recipe_13_121,rolling out
+recipe_13_123,greasing the pan
+recipe_13_123,preheating
+recipe_13_123,baking
+recipe_13_135,baking
+recipe_13_135,melting
+recipe_13_169,baking
+recipe_13_199,creaming
+recipe_13_199,kneading
+recipe_13_199,sifting
+recipe_13_199,rolling out
+recipe_13_199,shaping
+recipe_13_199,greasing the pan
+recipe_13_199,baking
+recipe_13_199,glazing and icing
+recipe_14_002,kneading
+recipe_14_002,rolling out
+recipe_14_002,shaping
+recipe_14_002,baking
+recipe_14_023,preheating
+recipe_14_023,baking
+recipe_14_023,cooling
+recipe_14_024,beating
+recipe_14_024,greasing the pan
+recipe_14_024,preheating
+recipe_14_024,baking
+recipe_14_026,beating
+recipe_14_026,sifting
+recipe_14_026,greasing the pan
+recipe_14_026,baking
+recipe_14_036,shaping
+recipe_14_036,greasing the pan
+recipe_14_037,kneading
+recipe_14_037,rolling out
+recipe_14_052,baking
+recipe_14_052,melting
+recipe_14_052,cooling
+recipe_14_074,proofing
+recipe_14_092,greasing the pan
+recipe_14_102,rolling out
+recipe_14_102,greasing the pan
+recipe_14_102,baking
+recipe_14_102,melting
+recipe_14_102,cooling
+recipe_14_106,creaming
+recipe_14_106,beating
+recipe_14_106,greasing the pan
+recipe_14_106,baking
+recipe_14_113,baking
+recipe_14_113,cooling
+recipe_14_177,sifting
+recipe_14_177,preheating
+recipe_14_177,baking
+recipe_14_194,kneading
+recipe_14_194,shaping
+recipe_14_194,preheating
+recipe_14_194,melting
+recipe_15_007,whisking
+recipe_15_007,beating
+recipe_15_007,rolling out
+recipe_15_007,preheating
+recipe_15_007,baking
+recipe_15_007,cooling
+recipe_15_014,melting
+recipe_15_014,cooling
+recipe_15_015,kneading
+recipe_15_015,greasing the pan
+recipe_15_015,preheating
+recipe_15_015,baking
+recipe_15_017,proofing
+recipe_15_017,shaping
+recipe_15_017,baking
+recipe_15_017,cooling
+recipe_15_022,folding
+recipe_15_022,whisking
+recipe_15_022,beating
+recipe_15_022,sifting
+recipe_15_022,preheating
+recipe_15_022,baking
+recipe_15_022,melting
+recipe_15_022,glazing and icing
+recipe_15_031,kneading
+recipe_15_031,folding
+recipe_15_031,rolling out
+recipe_15_031,baking
+recipe_15_072,baking
+recipe_15_072,melting
+recipe_15_084,folding
+recipe_15_084,rolling out
+recipe_15_084,preheating
+recipe_15_084,baking
+recipe_15_093,kneading
+recipe_15_093,shaping
+recipe_15_093,preheating
+recipe_15_093,baking
+recipe_15_104,kneading
+recipe_15_104,rolling out
+recipe_15_104,baking
+recipe_15_120,kneading
+recipe_15_120,proofing
+recipe_15_120,whisking
+recipe_15_120,shaping
+recipe_15_120,preheating
+recipe_15_120,baking
+recipe_15_120,cooling
+recipe_15_125,kneading
+recipe_15_125,greasing the pan
+recipe_15_125,baking
+recipe_15_148,kneading
+recipe_15_148,sifting
+recipe_15_148,preheating
+recipe_15_148,baking
+recipe_15_148,melting
+recipe_15_154,creaming
+recipe_15_154,sifting
+recipe_15_154,rolling out
+recipe_15_154,shaping
+recipe_15_154,preheating
+recipe_15_154,baking
+recipe_15_154,cooling
+recipe_15_155,creaming
+recipe_15_155,kneading
+recipe_15_155,sifting
+recipe_15_175,folding
+recipe_15_196,beating
+recipe_15_196,sifting
+recipe_15_196,greasing the pan
+recipe_15_196,preheating
+recipe_15_196,baking
+recipe_15_196,melting
+recipe_16_023,beating
+recipe_16_023,greasing the pan
+recipe_16_023,preheating
+recipe_16_023,baking
+recipe_16_023,cooling
+recipe_16_025,creaming
+recipe_16_025,beating
+recipe_16_025,greasing the pan
+recipe_16_025,baking
+recipe_16_026,beating
+recipe_16_026,baking
+recipe_16_026,cooling
+recipe_16_027,creaming
+recipe_16_027,beating
+recipe_16_027,shaping
+recipe_16_027,greasing the pan
+recipe_16_027,preheating
+recipe_16_027,baking
+recipe_16_028,creaming
+recipe_16_028,preheating
+recipe_16_028,baking
+recipe_16_030,creaming
+recipe_16_030,beating
+recipe_16_030,preheating
+recipe_16_030,baking
+recipe_16_030,cooling
+recipe_16_036,beating
+recipe_16_036,shaping
+recipe_16_036,greasing the pan
+recipe_16_036,baking
+recipe_16_061,beating
+recipe_16_061,preheating
+recipe_16_061,baking
+recipe_16_061,cooling
+recipe_16_072,preheating
+recipe_16_072,baking
+recipe_16_074,greasing the pan
+recipe_16_074,preheating
+recipe_16_074,baking
+recipe_16_089,folding
+recipe_16_089,preheating
+recipe_16_089,baking
+recipe_16_095,creaming
+recipe_16_095,baking
+recipe_16_096,kneading
+recipe_16_096,shaping
+recipe_16_096,greasing the pan
+recipe_16_096,preheating
+recipe_16_096,baking
+recipe_16_119,beating
+recipe_16_119,greasing the pan
+recipe_16_119,preheating
+recipe_16_119,baking
+recipe_16_138,folding
+recipe_16_138,greasing the pan
+recipe_16_138,preheating
+recipe_16_138,baking
+recipe_16_144,preheating
+recipe_16_144,baking
+recipe_16_147,creaming
+recipe_16_147,beating
+recipe_16_147,greasing the pan
+recipe_16_147,preheating
+recipe_16_147,glazing and icing
+recipe_16_148,creaming
+recipe_16_148,beating
+recipe_16_148,greasing the pan
+recipe_16_148,preheating
+recipe_16_148,baking
+recipe_16_148,glazing and icing
+recipe_16_148,cooling
+recipe_16_149,folding
+recipe_16_149,whisking
+recipe_16_149,beating
+recipe_16_149,preheating
+recipe_16_149,baking
+recipe_16_151,beating
+recipe_16_151,rolling out
+recipe_16_151,greasing the pan
+recipe_16_151,baking
+recipe_17_009,beating
+recipe_17_009,greasing the pan
+recipe_17_009,baking
+recipe_17_013,preheating
+recipe_17_014,preheating
+recipe_17_014,baking
+recipe_17_014,melting
+recipe_17_041,folding
+recipe_17_041,sifting
+recipe_17_041,baking
+recipe_17_043,whisking
+recipe_17_043,greasing the pan
+recipe_17_043,preheating
+recipe_17_043,baking
+recipe_17_043,melting
+recipe_17_047,creaming
+recipe_17_047,whisking
+recipe_17_047,sifting
+recipe_17_047,rolling out
+recipe_17_047,preheating
+recipe_17_047,baking
+recipe_17_047,cooling
+recipe_17_065,beating
+recipe_17_065,greasing the pan
+recipe_17_065,baking
+recipe_17_081,kneading
+recipe_17_081,beating
+recipe_17_081,sifting
+recipe_17_081,greasing the pan
+recipe_17_081,baking
+recipe_17_107,kneading
+recipe_17_107,rolling out
+recipe_17_107,shaping
+recipe_17_107,preheating
+recipe_17_107,baking
+recipe_17_117,greasing the pan
+recipe_17_117,preheating
+recipe_17_117,baking
+recipe_17_117,cooling
+recipe_17_133,kneading
+recipe_17_133,whisking
+recipe_17_133,shaping
+recipe_17_133,preheating
+recipe_17_133,baking
+recipe_17_133,cooling
+recipe_17_144,rolling out
+recipe_17_144,shaping
+recipe_17_144,melting
+recipe_18_005,melting
+recipe_18_034,greasing the pan
+recipe_18_034,preheating
+recipe_18_034,baking
+recipe_18_043,proofing
+recipe_18_043,beating
+recipe_18_043,rolling out
+recipe_18_043,baking
+recipe_18_054,beating
+recipe_18_054,preheating
+recipe_18_054,baking
+recipe_18_061,creaming
+recipe_18_061,beating
+recipe_18_061,sifting
+recipe_18_061,greasing the pan
+recipe_18_061,preheating
+recipe_18_061,baking
+recipe_18_063,whisking
+recipe_18_063,beating
+recipe_18_063,greasing the pan
+recipe_18_063,preheating
+recipe_18_063,baking
+recipe_18_064,greasing the pan
+recipe_18_064,baking
+recipe_18_064,glazing and icing
+recipe_18_108,preheating
+recipe_18_108,baking
+recipe_18_108,melting
+recipe_18_131,beating
+recipe_18_131,greasing the pan
+recipe_18_131,preheating
+recipe_18_131,baking
+recipe_18_131,melting
+recipe_18_131,glazing and icing
+recipe_18_132,folding
+recipe_18_132,beating
+recipe_18_132,preheating
+recipe_18_132,baking
+recipe_18_132,cooling
+recipe_18_134,creaming
+recipe_18_134,beating
+recipe_18_134,preheating
+recipe_18_134,baking
+recipe_18_139,creaming
+recipe_18_139,beating
+recipe_18_139,shaping
+recipe_18_139,preheating
+recipe_18_139,baking
+recipe_18_139,melting
+recipe_18_139,cooling
+recipe_18_140,kneading
+recipe_18_140,sifting
+recipe_18_140,shaping
+recipe_18_140,greasing the pan
+recipe_18_140,preheating
+recipe_18_140,baking
+recipe_18_140,glazing and icing
+recipe_18_144,kneading
+recipe_18_144,rolling out
+recipe_18_163,shaping
+recipe_18_163,greasing the pan
+recipe_18_163,baking
+recipe_18_163,melting
+recipe_18_166,creaming
+recipe_18_166,greasing the pan
+recipe_18_166,preheating
+recipe_18_166,baking
+recipe_18_166,cooling
+recipe_18_176,greasing the pan
+recipe_18_176,baking
+recipe_18_176,cooling
+recipe_18_192,kneading
+recipe_18_192,sifting
+recipe_18_192,preheating
+recipe_18_192,baking
+recipe_18_192,cooling
+recipe_18_194,greasing the pan
+recipe_18_194,baking
+recipe_19_004,greasing the pan
+recipe_19_004,baking
+recipe_19_004,melting
+recipe_19_012,kneading
+recipe_19_012,proofing
+recipe_19_012,greasing the pan
+recipe_19_012,preheating
+recipe_19_012,baking
+recipe_19_012,melting
+recipe_19_013,shaping
+recipe_19_013,greasing the pan
+recipe_19_013,preheating
+recipe_19_013,baking
+recipe_19_013,cooling
+recipe_19_024,folding
+recipe_19_024,baking
+recipe_19_041,kneading
+recipe_19_041,whisking
+recipe_19_041,rolling out
+recipe_19_041,baking
+recipe_19_042,kneading
+recipe_19_042,proofing
+recipe_19_042,preheating
+recipe_19_042,baking
+recipe_19_042,melting
+recipe_19_043,kneading
+recipe_19_043,proofing
+recipe_19_043,sifting
+recipe_19_043,shaping
+recipe_19_043,preheating
+recipe_19_043,baking
+recipe_19_043,melting
+recipe_19_085,beating
+recipe_19_085,sifting
+recipe_19_085,greasing the pan
+recipe_19_085,preheating
+recipe_19_085,baking
+recipe_19_085,cooling
